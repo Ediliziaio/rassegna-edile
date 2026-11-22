@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.rassegnaedile.it/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-22T15:48:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/costi/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-22T15:48:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -60,6 +60,17 @@
     <lastmod>2026-07-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costi-condono-edilizio-pratiche-pendenti-2027/</loc>
+    <lastmod>2026-11-22T15:48:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costi-condono-edilizio-pratiche-pendenti-2027.webp</image:loc>
+      <image:title>Costi del condono edilizio: come leggere spese e preventivi mentre si discute la manovra 2027</image:title>
+      <image:caption>Calcolatrice, documenti e modello di casa su una scrivania, illustrazione della preparazione di un budget edilizio. Immagine generata con AI.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/serramenti-infissi/infissi-e-living-avvolgibili-persiane-zanzariere/</loc>
@@ -591,7 +602,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/prezzi/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
