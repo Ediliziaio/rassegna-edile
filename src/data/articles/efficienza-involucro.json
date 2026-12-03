@@ -10,7 +10,7 @@
     "author": "Redazione Rassegna Edile",
     "authorRole": "Redazione tecnica",
     "publishedAt": "2026-05-20",
-    "updatedAt": "2026-05-20",
+    "updatedAt": "2026-12-03",
     "heroAlt": "Pompa di calore aria-acqua installata all'esterno di una villetta unifamiliare",
     "pillar": false,
     "sections": [
@@ -218,6 +218,34 @@
         "paragraphs": [
           "La manutenzione ordinaria è più semplice di quella di una caldaia a gas, ma non va saltata: pulizia dei filtri e dello scambiatore esterno, controllo della pressione dell'impianto idraulico e del vaso di espansione, verifica del ciclo di sbrinamento e del drenaggio della condensa, controllo delle connessioni elettriche. Una visita annuale prima della stagione invernale costa indicativamente 100-250 euro.",
           "Sul piano normativo, per le macchine con carica di refrigerante sopra le soglie previste dalla normativa sui gas fluorurati è obbligatorio il controllo periodico delle perdite da parte di personale certificato, con cadenza legata alla carica equivalente; le taglie domestiche piccole sono in genere sotto soglia, ma la verifica va confermata sulla targhetta della macchina. La documentazione degli interventi va conservata: è richiesta anche per la validità della garanzia del produttore, che spesso si estende a 5-10 anni sul compressore solo con manutenzione documentata."
+        ]
+      },
+      {
+        "id": "scheda-prima-del-confronto",
+        "h2": "La richiesta da consegnare al tecnico prima di confrontare le offerte",
+        "paragraphs": [
+          "Prima di chiedere il prezzo di una macchina, raccogli le informazioni sull’edificio e sull’impianto esistente: locali serviti, terminali, produzione di acqua calda e documenti disponibili. Se il fabbisogno non è stato calcolato, la potenza della vecchia caldaia non deve diventare automaticamente la potenza richiesta alla nuova pompa di calore.",
+          "Prepara i consumi storici mantenendo distinti periodi, unità di misura e usi dell’energia. Un confronto di bollette con periodi diversi può portare a una conclusione sbagliata. Segnala interventi sull’involucro già eseguiti o programmati: il dimensionamento deve riguardare la situazione che il progettista sta effettivamente valutando.",
+          "Chiedi che l’offerta separi apparecchio, accessori, accumulo, adeguamenti dell’impianto, opere elettriche e avviamento. La sola differenza tra i prezzi delle macchine non rappresenta il costo complessivo dell’intervento. Le prestazioni vanno discusse rispetto alle condizioni di progetto, senza usare il solo valore di catalogo come previsione dei consumi di casa.",
+          "Prima dell’acquisto chiarisci chi verifica compatibilità dei terminali, spazi, collegamenti e condizioni di installazione, chi effettua l’avviamento e quali documenti vengono consegnati. Valutazione tecnica e accesso agli incentivi sono verifiche distinte: una simulazione economica non dimostra l’ammissibilità di una pratica e non sostituisce le verifiche aggiornate del tecnico."
+        ],
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prima di chiedere il prezzo di una macchina, raccogli le informazioni sull’edificio e sull’impianto esistente: locali serviti, terminali, produzione di acqua calda e documenti disponibili. Se il fabbisogno non è stato calcolato, la potenza della vecchia caldaia non deve diventare automaticamente la potenza richiesta alla nuova pompa di calore."
+          },
+          {
+            "type": "p",
+            "text": "Prepara i consumi storici mantenendo distinti periodi, unità di misura e usi dell’energia. Un confronto di bollette con periodi diversi può portare a una conclusione sbagliata. Segnala interventi sull’involucro già eseguiti o programmati: il dimensionamento deve riguardare la situazione che il progettista sta effettivamente valutando."
+          },
+          {
+            "type": "p",
+            "text": "Chiedi che l’offerta separi apparecchio, accessori, accumulo, adeguamenti dell’impianto, opere elettriche e avviamento. La sola differenza tra i prezzi delle macchine non rappresenta il costo complessivo dell’intervento. Le prestazioni vanno discusse rispetto alle condizioni di progetto, senza usare il solo valore di catalogo come previsione dei consumi di casa."
+          },
+          {
+            "type": "p",
+            "text": "Prima dell’acquisto chiarisci chi verifica compatibilità dei terminali, spazi, collegamenti e condizioni di installazione, chi effettua l’avviamento e quali documenti vengono consegnati. Valutazione tecnica e accesso agli incentivi sono verifiche distinte: una simulazione economica non dimostra l’ammissibilità di una pratica e non sostituisce le verifiche aggiornate del tecnico."
+          }
         ]
       }
     ],

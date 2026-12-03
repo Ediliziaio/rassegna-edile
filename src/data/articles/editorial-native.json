@@ -11,7 +11,7 @@
     "author": "Redazione Rassegna Edile",
     "authorRole": "Redazione",
     "publishedAt": "2026-11-18",
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-03",
     "heroAlt": "Finestre con persiana e avvolgibile: immagine AI illustrativa, non una realizzazione Infissi e Living.",
     "sections": [
       {
@@ -333,6 +333,34 @@
           {
             "type": "p",
             "text": "[Richiedi informazioni a Infissi e Living](https://infissieliving.com/contatti/ \"sponsored\") per scegliere avvolgibili, persiane e zanzariere per la tua casa a Roma. La richiesta arriva direttamente all’azienda e consente di organizzare il confronto sulle aperture, sulle abitudini quotidiane e sui servizi di installazione e assistenza pertinenti all’intervento che desideri realizzare."
+          }
+        ]
+      },
+      {
+        "id": "scheda-prima-del-confronto",
+        "h2": "Una scheda per confrontare le aperture prima del sopralluogo",
+        "paragraphs": [
+          "Prepara una riga per ogni apertura: stanza, tipo di passaggio, oscurante presente, zanzariera desiderata e problema osservato. Una portafinestra usata spesso richiede una valutazione diversa da una finestra aperta occasionalmente. Identificare i vani evita di attribuire a tutta la casa una soluzione pensata soltanto per una stanza.",
+          "Fotografa apertura, cassonetto e ingombri laterali mantenendo riconoscibile la stanza. Le fotografie servono a spiegare la richiesta a Infissi e Living; non sostituiscono le misure del rilievo. Se non conosci materiale, dimensione o modello del prodotto esistente, lascia il campo da verificare invece di completarlo con una supposizione.",
+          "Durante il confronto chiedi che la proposta distingua prodotto, accessori, eventuali adattamenti, posa e rimozione dell’esistente. Verifica quali lavorazioni restano a tuo carico e come vengono gestite le condizioni che il tecnico può accertare soltanto in casa. Il preventivo diventa più leggibile quando è riferito alle singole aperture.",
+          "Prima della conferma riprendi la scheda iniziale: ogni problema osservato deve avere una risposta oppure rimanere esplicitamente aperto. Conserva la versione approvata e i riferimenti dei prodotti scelti, così assistenza e interventi successivi possono partire dagli stessi dati. Per il contatto diretto usa il collegamento al sito dell’azienda già riportato nella pagina."
+        ],
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prepara una riga per ogni apertura: stanza, tipo di passaggio, oscurante presente, zanzariera desiderata e problema osservato. Una portafinestra usata spesso richiede una valutazione diversa da una finestra aperta occasionalmente. Identificare i vani evita di attribuire a tutta la casa una soluzione pensata soltanto per una stanza."
+          },
+          {
+            "type": "p",
+            "text": "Fotografa apertura, cassonetto e ingombri laterali mantenendo riconoscibile la stanza. Le fotografie servono a spiegare la richiesta a Infissi e Living; non sostituiscono le misure del rilievo. Se non conosci materiale, dimensione o modello del prodotto esistente, lascia il campo da verificare invece di completarlo con una supposizione."
+          },
+          {
+            "type": "p",
+            "text": "Durante il confronto chiedi che la proposta distingua prodotto, accessori, eventuali adattamenti, posa e rimozione dell’esistente. Verifica quali lavorazioni restano a tuo carico e come vengono gestite le condizioni che il tecnico può accertare soltanto in casa. Il preventivo diventa più leggibile quando è riferito alle singole aperture."
+          },
+          {
+            "type": "p",
+            "text": "Prima della conferma riprendi la scheda iniziale: ogni problema osservato deve avere una risposta oppure rimanere esplicitamente aperto. Conserva la versione approvata e i riferimenti dei prodotti scelti, così assistenza e interventi successivi possono partire dagli stessi dati. Per il contatto diretto usa il collegamento al sito dell’azienda già riportato nella pagina."
           }
         ]
       }
