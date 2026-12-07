@@ -2,10 +2,10 @@ import type { Category } from "./types";
 
 export const SITE = {
   name: "Rassegna Edile",
-  tagline: "Prezzi, costi e guide tecniche per l'edilizia",
+  tagline: "Mercato e prezzi dell'edilizia",
   url: "https://www.rassegnaedile.it",
   description:
-    "Rassegna Edile documenta quanto costano davvero i lavori edili in Italia: intervalli di prezzo verificabili per ristrutturazioni, serramenti, impianti, isolamento e fotovoltaico, con le guide tecniche che spiegano da cosa dipende la spesa.",
+    "Mercato e prezzi dell'edilizia: prezzi dei materiali, listini e prezzari, mercato immobiliare e dati ISTAT e ANCE per imprese, tecnici e rivenditori.",
 };
 
 export const categories: Category[] = [

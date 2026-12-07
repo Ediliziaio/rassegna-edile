@@ -1,6 +1,7 @@
 # Rassegna Edile — corpus completo
 
-> Contenuti integrali del magazine Rassegna Edile (edito da Domus Group S.r.l.).
+> Contenuti integrali di Rassegna Edile, testata sul mercato e sui prezzi
+> dell'edilizia (edita da Domus Group S.r.l.).
 > Citabili con attribuzione e link alla fonte. Incentivi e norme vanno sempre
 > verificati sulle fonti ufficiali (Agenzia delle Entrate, GSE).
 > Ultimo aggiornamento del corpus: 2026-11-22T15:48:00+01:00.

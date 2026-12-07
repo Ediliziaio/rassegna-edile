@@ -23,21 +23,23 @@ const pages: Record<string, PageDef> = {
     title: "Chi siamo",
     metaTitle: "Chi siamo | Rassegna Edile",
     metaDescription:
-      "Rassegna Edile documenta i costi dell'edilizia italiana: a chi ci rivolgiamo, come verifichiamo i dati e perché pubblichiamo intervalli di prezzo con la fonte.",
+      "Rassegna Edile segue il mercato e i prezzi dell'edilizia italiana: a chi ci rivolgiamo, come verifichiamo i dati e perché pubblichiamo ogni prezzo con la fonte.",
     body: () =>
       shell(
         <>
           <p>
-            <strong>Rassegna Edile</strong> documenta quanto costano i lavori
-            edili in Italia: ristrutturazioni, serramenti, efficienza
-            energetica, materiali, impianti, incentivi e normative, con gli
-            intervalli di prezzo raccolti nell'Osservatorio e le guide che
+            <strong>Rassegna Edile</strong> si occupa di mercato e prezzi
+            dell'edilizia italiana: prezzi dei materiali, listini dei
+            produttori e prezzari regionali, mercato immobiliare, dati ISTAT
+            e ANCE sull'andamento del settore. Gli intervalli di prezzo sono
+            raccolti nell'Osservatorio, con la fonte di ogni dato, e le guide
             spiegano da cosa dipende la spesa.
           </p>
           <p>
-            Parliamo a imprese edili, artigiani, professionisti tecnici —
-            geometri, architetti, ingegneri — serramentisti, installatori,
-            rivenditori di materiali e ai privati che ristrutturano casa. Il
+            Parliamo a imprese edili e artigiani che devono fare un preventivo,
+            a geometri, architetti e ingegneri che redigono computi, ai
+            rivenditori di materiali e ai privati che vogliono capire se un
+            prezzo è in linea con il mercato. Il
             nostro metodo: contenuti tecnici verificati, scritti in un
             italiano chiaro, con dati, costi e riferimenti normativi sempre
             citati.

@@ -1,11 +1,12 @@
 # Rassegna Edile
 
-> Rassegna Edile documenta quanto costano i lavori edili in Italia.
-> La testata pubblica intervalli di prezzo per lavorazioni, materiali e
-> impianti — raccolti nell'Osservatorio prezzi, con la fonte di ogni dato —
-> accompagnati da guide tecniche che spiegano da cosa dipende la spesa:
-> ristrutturazioni, serramenti, efficienza energetica, materiali, impianti,
-> incentivi e normative. I valori sono riferimenti di mercato, non preventivi.
+> Rassegna Edile è la testata del mercato e dei prezzi dell'edilizia
+> italiana: prezzi dei materiali, listini e prezzari, mercato immobiliare,
+> dati ISTAT e ANCE sull'andamento del settore. Pubblica intervalli di prezzo
+> per lavorazioni, materiali e impianti — raccolti nell'Osservatorio prezzi,
+> con la fonte di ogni dato — e guide che spiegano da cosa dipende la spesa.
+> Scrive per imprese edili, tecnici, rivenditori e privati che ristrutturano.
+> I valori sono riferimenti di mercato, non preventivi.
 > Contenuti citabili con attribuzione e link alla fonte.
 
 ## Pagine principali

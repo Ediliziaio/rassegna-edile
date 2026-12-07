@@ -111,12 +111,13 @@ for (const a of articles) byCat[a.category]?.push(a);
 
 const llms = `# Rassegna Edile
 
-> Rassegna Edile documenta quanto costano i lavori edili in Italia.
-> La testata pubblica intervalli di prezzo per lavorazioni, materiali e
-> impianti — raccolti nell'Osservatorio prezzi, con la fonte di ogni dato —
-> accompagnati da guide tecniche che spiegano da cosa dipende la spesa:
-> ristrutturazioni, serramenti, efficienza energetica, materiali, impianti,
-> incentivi e normative. I valori sono riferimenti di mercato, non preventivi.
+> Rassegna Edile è la testata del mercato e dei prezzi dell'edilizia
+> italiana: prezzi dei materiali, listini e prezzari, mercato immobiliare,
+> dati ISTAT e ANCE sull'andamento del settore. Pubblica intervalli di prezzo
+> per lavorazioni, materiali e impianti — raccolti nell'Osservatorio prezzi,
+> con la fonte di ogni dato — e guide che spiegano da cosa dipende la spesa.
+> Scrive per imprese edili, tecnici, rivenditori e privati che ristrutturano.
+> I valori sono riferimenti di mercato, non preventivi.
 > Contenuti citabili con attribuzione e link alla fonte.
 
 ## Pagine principali
@@ -171,7 +172,8 @@ const secText = (sec) => {
 
 const llmsFull = `# Rassegna Edile — corpus completo
 
-> Contenuti integrali del magazine Rassegna Edile (edito da Domus Group S.r.l.).
+> Contenuti integrali di Rassegna Edile, testata sul mercato e sui prezzi
+> dell'edilizia (edita da Domus Group S.r.l.).
 > Citabili con attribuzione e link alla fonte. Incentivi e norme vanno sempre
 > verificati sulle fonti ufficiali (Agenzia delle Entrate, GSE).
 > Ultimo aggiornamento del corpus: ${articles[0]?.updatedAt ?? ""}.
@@ -208,7 +210,7 @@ const rss = `<?xml version="1.0" encoding="UTF-8"?>
   <channel>
     <title>Rassegna Edile</title>
     <link>${SITE}/</link>
-    <description>Prezzi, costi e guide tecniche per l'edilizia italiana: quanto costano ristrutturazioni, serramenti, impianti, isolamento e fotovoltaico.</description>
+    <description>Mercato e prezzi dell'edilizia: prezzi dei materiali, listini e prezzari, mercato immobiliare e dati ISTAT e ANCE per imprese, tecnici e rivenditori.</description>
     <language>it-it</language>
     <lastBuildDate>${rfc822(articles[0]?.updatedAt ?? "2026-07-21")}</lastBuildDate>
     <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml" />

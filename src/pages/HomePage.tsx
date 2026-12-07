@@ -36,7 +36,7 @@ export default function HomePage() {
           this site is about, on its most important page. Visually hidden so the
           existing layout is untouched. */}
       <h1 className="sr-only">
-        Rassegna Edile: prezzi, costi e guide tecniche per l'edilizia italiana
+        Rassegna Edile: mercato e prezzi dell'edilizia italiana
       </h1>
 
 
