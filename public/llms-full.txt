@@ -6833,7 +6833,7 @@ Le analisi di mercato immobiliare indicano che le case con impianto fotovoltaico
 - URL: https://www.rassegnaedile.it/incentivi-bonus/bonus-edilizi-2026-guida-completa/
 - Categoria: incentivi-bonus
 - Autore: Redazione Rassegna Edile (Redazione tecnica)
-- Pubblicato: 2026-05-05
+- Pubblicato: 2026-05-05 · Aggiornato: 2026-12-07
 - Keyword principale: bonus edilizi 2026
 
 **In sintesi:** I bonus edilizi nel 2026 comprendono, in base alla normativa vigente, la detrazione del 50% per le ristrutturazioni sull'abitazione principale con massimale di 96.000 euro, le detrazioni per l'efficientamento energetico, il Conto Termico 3.0 gestito dal GSE, il bonus mobili, le agevolazioni per barriere architettoniche e il sismabonus. Aliquote e requisiti vanno verificati sui siti ufficiali.
@@ -6887,15 +6887,15 @@ Il pagamento deve avvenire con strumenti tracciabili — bonifico, carta di cred
 
 La detrazione per l'eliminazione delle barriere architettoniche riguarda gli interventi finalizzati a favorire la mobilità interna ed esterna delle persone con disabilità o con difficoltà motorie: rampe, ascensori, piattaforme elevatrici, montascale e adeguamento dei percorsi di accesso.
 
-Negli ultimi anni la misura è stata potenziata con aliquote elevate per gli interventi realizzati entro determinate scadenze; in base alla normativa vigente occorre verificare anno per anno l'aliquota applicabile e i limiti di spesa, che variano a seconda che l'intervento riguardi parti comuni condominiali o singole unità immobiliari, come indicato sul sito dell'Agenzia delle Entrate.
+Il bonus dedicato al 75% si è chiuso il 31 dicembre 2025 e la Legge di Bilancio 2026 non lo ha rinnovato. Nel 2026 questi lavori restano detraibili con il bonus ristrutturazioni: 50% sull'abitazione principale, 36% sugli altri immobili, tetto di 96.000 euro per unità e recupero in dieci rate. Per chi confronta preventivi conta il prezzo netto: un servoscala da 10.000 euro che nel 2025 costava 2.500 euro dopo il bonus, nel 2026 ne costa 5.000 sulla prima casa e 6.400 sulle altre.
 
 Gli interventi devono rispettare i requisiti tecnici della normativa sull'accessibilità (decreto ministeriale 236/1989 e successive integrazioni) e, nel caso di condomini, richiedono le delibere assembleari previste, agevolate dalla riforma condominiale del 2012 che ha semplificato i quorum per questi lavori.
 
 ### Sismabonus: le agevolazioni per la sicurezza antisismica
 
-Il sismabonus incentiva gli interventi di riduzione del rischio sismico sugli edifici situati nelle zone a rischio sismico 1, 2 e 3, classificate dall'ordinanza della Protezione Civile. La detrazione premia in particolare gli interventi che determinano il passaggio a una o due classi di rischio inferiori, certificato da un tecnico abilitato.
+Il sismabonus incentiva gli interventi di riduzione del rischio sismico sugli edifici situati nelle zone a rischio sismico 1, 2 e 3, classificate dall'ordinanza della Protezione Civile. Serve l'asseverazione di un tecnico abilitato sulla classe di rischio prima e dopo i lavori.
 
-In base alla normativa vigente, le aliquote e i massimali variano in funzione della zona sismica, del tipo di edificio e della destinazione d'uso, con un'attenzione particolare alle abitazioni principali e alle parti comuni condominiali. Le regole sono state più volte aggiornate dalle leggi di bilancio, per cui è indispensabile verificare le condizioni applicabili nell'anno in cui si sostiene la spesa.
+Le aliquote maggiorate legate al salto di classe di rischio (dal 70 all'85%) sono finite con il 2024. Nel 2026 il sismabonus segue le stesse aliquote del bonus ristrutturazioni, 50% sull'abitazione principale e 36% sugli altri immobili, con massimale di 96.000 euro per unità; dal 2027, salvo nuove proroghe, sono previste al 36% e al 30%.
 
 Tra gli interventi ammessi figurano il consolidamento delle strutture portanti, l'inserimento di elementi di irrigidimento, la sostituzione di solai non ammalorati e, nei casi previsti, la demolizione e ricostruzione. Tutti gli interventi richiedono la relazione di un professionista qualificato e le comunicazioni agli uffici preposti.
 
