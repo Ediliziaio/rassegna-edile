@@ -131,6 +131,16 @@
       "source": "/autore/:slug",
       "destination": "/redazione/",
       "permanent": true
+    },
+    {
+      "source": "/efficienza-energetica/come-funzionano-pannelli-solari/",
+      "destination": "/efficienza-energetica/pannelli-solari-fotovoltaico-guida-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/efficienza-energetica/come-funzionano-pannelli-solari",
+      "destination": "/efficienza-energetica/pannelli-solari-fotovoltaico-guida-completa/",
+      "permanent": true
     }
   ]
 }
