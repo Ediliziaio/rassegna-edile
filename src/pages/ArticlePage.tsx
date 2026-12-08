@@ -6,6 +6,7 @@ import ArticleCard, { formatDate } from "@/components/ArticleCard";
 import ArticleVisual from "@/components/ArticleVisual";
 import AdSlot from "@/components/AdSlot";
 import CostBox from "@/components/CostBox";
+import GooglePreferiti from "@/components/GooglePreferiti";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { useSeo, breadcrumbJsonLd } from "@/lib/seo";
 import NotFoundPage from "./NotFoundPage";
@@ -167,6 +168,8 @@ export default function ArticlePage() {
                 </a>
               </div>
             </div>
+
+            <GooglePreferiti />
 
             <figure className="mt-6">
               <ArticleVisual
