@@ -5,9 +5,18 @@
     <link>https://www.rassegnaedile.it/</link>
     <description>Mercato e prezzi dell'edilizia: prezzi dei materiali, listini e prezzari, mercato immobiliare e dati ISTAT e ANCE per imprese, tecnici e rivenditori.</description>
     <language>it-it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.rassegnaedile.it/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+    <item>
+      <title>Direttiva Case Green: l’Italia ha mancato il 29 maggio e il piano di ristrutturazione non è a Bruxelles</title>
+      <link>https://www.rassegnaedile.it/normative/case-green-recepimento-senza-data-piano-assente/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/normative/case-green-recepimento-senza-data-piano-assente/</guid>
+      <description>Al 11 dicembre 2026 manca il decreto Case Green e il piano di ristrutturazione non è a Bruxelles. Infrazioni, scadenze ed effetti sul patrimonio.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>normative</category>
+      <pubDate>Fri, 11 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Banca dati LCA di ENEA: gli inventari italiani per il carbonio dei materiali edili</title>
       <link>https://www.rassegnaedile.it/materiali-costruzione/banca-dati-lca-enea-materiali-edili/</link>
@@ -178,15 +187,6 @@
       <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
       <category>impianti</category>
       <pubDate>Sun, 05 Jul 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Detrazione ristrutturazioni al 50%: come funziona, massimali e documenti</title>
-      <link>https://www.rassegnaedile.it/incentivi-bonus/detrazione-ristrutturazioni-50-come-funziona/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/incentivi-bonus/detrazione-ristrutturazioni-50-come-funziona/</guid>
-      <description>Detrazione ristrutturazioni 50%: massimale 96.000 euro, 10 rate, interventi ammessi, bonifico parlante e documenti da conservare. Guida completa.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>incentivi-bonus</category>
-      <pubDate>Thu, 02 Jul 2026 08:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

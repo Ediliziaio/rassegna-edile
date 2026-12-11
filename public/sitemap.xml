@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.rassegnaedile.it/</loc>
-    <lastmod>2026-12-11T14:30:00+01:00</lastmod>
+    <lastmod>2026-12-11T19:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -57,9 +57,20 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/normative/</loc>
-    <lastmod>2026-07-02</lastmod>
+    <lastmod>2026-12-11T19:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/normative/case-green-recepimento-senza-data-piano-assente/</loc>
+    <lastmod>2026-12-11T19:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/case-green-recepimento-senza-data-piano-assente.webp</image:loc>
+      <image:title>Direttiva Case Green: l’Italia ha mancato il 29 maggio e il piano di ristrutturazione non è a Bruxelles</image:title>
+      <image:caption>Grafica editoriale Rassegna Edile sulla direttiva Case Green: facciata di un edificio, classi energetiche e il termine del 29 maggio 2026 senza decreto di recepimento né piano nazionale di ristrutturazione</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/materiali-costruzione/banca-dati-lca-enea-materiali-edili/</loc>
