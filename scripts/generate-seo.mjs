@@ -204,7 +204,11 @@ ${a.faq.map((f) => `**${f.q}**\n${f.a}`).join("\n\n")}`
 writeFileSync(join(root, "public/llms-full.txt"), llmsFull);
 
 /* ---------- feed.xml (RSS 2.0) ---------- */
-const rfc822 = (d) => new Date(d + "T08:00:00Z").toUTCString();
+const rfc822 = (d) => {
+  const iso = /^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T08:00:00Z` : d;
+  const dt = new Date(iso);
+  return Number.isNaN(dt.getTime()) ? "" : dt.toUTCString();
+};
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>

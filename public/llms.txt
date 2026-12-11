@@ -58,6 +58,7 @@
 
 ## Materiali da Costruzione
 
+- [Banca dati LCA di ENEA: gli inventari italiani per il carbonio dei materiali edili](https://www.rassegnaedile.it/materiali-costruzione/banca-dati-lca-enea-materiali-edili/): Comunicato ENEA del 3 dicembre 2026, pagina aggiornata il 9: inventari LCA su cemento, acciaio, vetro e serramenti. Come usarli per il GWP.
 - [CR Lodi: serramenti, pavimenti e arredo bagno a Lodi](https://www.rassegnaedile.it/materiali-costruzione/cr-lodi-serramenti-pavimenti-arredo-bagno/): Giuseppe Cinnirella e CR Lodi: visita lo showroom di Cornegliano Laudense per scegliere serramenti, pavimenti e arredo bagno.
 - [Legno lamellare: guida completa a caratteristiche, impieghi e costi nelle costruzioni](https://www.rassegnaedile.it/materiali-costruzione/legno-lamellare-costruzioni-guida/): Legno lamellare e X-lam nelle costruzioni: caratteristiche, campi d'impiego, durabilità, costi e confronto con il cemento armato.
 - [Migliori isolanti termici a confronto: conducibilità, costi e impieghi ideali](https://www.rassegnaedile.it/materiali-costruzione/migliori-isolanti-termici-confronto/): Confronto completo tra EPS, XPS, lana di roccia, sughero, fibra di legno, cellulosa e aerogel: conducibilità, costi al mq, impieghi ideali e sostenibilità.

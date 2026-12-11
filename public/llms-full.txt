@@ -4,7 +4,220 @@
 > dell'edilizia (edita da Domus Group S.r.l.).
 > Citabili con attribuzione e link alla fonte. Incentivi e norme vanno sempre
 > verificati sulle fonti ufficiali (Agenzia delle Entrate, GSE).
-> Ultimo aggiornamento del corpus: 2026-11-22T15:48:00+01:00.
+> Ultimo aggiornamento del corpus: 2026-12-11T14:30:00+01:00.
+
+---
+
+## Banca dati LCA di ENEA: gli inventari italiani per il carbonio dei materiali edili
+
+- URL: https://www.rassegnaedile.it/materiali-costruzione/banca-dati-lca-enea-materiali-edili/
+- Categoria: materiali-costruzione
+- Autore: Redazione Rassegna Edile (Redazione tecnica)
+- Pubblicato: 2026-12-11T14:30:00+01:00
+- Keyword principale: banca dati LCA edilizia
+
+**In sintesi:** Il 3 dicembre 2026 ENEA ha annunciato la prima banca dati italiana di inventario LCA, con pagina aggiornata il 9 dicembre. Per l’edilizia ci sono dataset nazionali e gratuiti su cemento, acciaio, calcestruzzo, vetro e serramenti. Servono come base di filiera per i calcoli di ciclo di vita. L’impronta del singolo prodotto resta nella dichiarazione del fabbricante.
+
+### Che cosa ha comunicato ENEA fra il 3 e il 9 dicembre 2026
+
+Il 3 dicembre 2026 l’ENEA ha comunicato che è online la prima banca dati italiana di inventario per l’analisi del ciclo di vita, in sigla LCA. La pagina del comunicato risulta aggiornata il 9 dicembre 2026. La piattaforma contiene dati nazionali sull’impatto ambientale di prodotti, servizi e processi rappresentativi del tessuto economico italiano. È stata realizzata nel progetto Arcadia, avviato a settembre 2019 e finanziato dal PON Governance e capacità istituzionale 2014-2020, e sviluppata con un accordo di collaborazione con il Ministero dell’ambiente e della sicurezza energetica.
+
+Chi si registra accede gratis ai dataset. Il comunicato indica oltre 180 dataset di 23 filiere, con un ampliamento previsto entro la fine del 2026 a 450 dataset di 30 filiere. I nomi aggiunti in quella espansione sono pane, pasta, agrumi, vino e olio d’oliva: l’incremento annunciato per quest’anno riguarda soprattutto l’agroalimentare, non un nuovo catalogo di prodotti da costruzione. In collaborazione con il CETMA, ENEA sta anche studiando filiere di eventi e luminarie. Il cuore edilizio della banca, quindi, è quello già descritto, non una promessa di centinaia di nuovi materiali da cantiere entro dicembre.
+
+Per le costruzioni il comunicato elenca cemento, acciaio, serramenti in PVC e in legno, vetro, ghisa, calcestruzzo e aggregati riciclati, calcestruzzo aerato autoclavato e i processi di gestione dei rifiuti da costruzione e demolizione. Sono inventari di filiera. Descrivono processi rappresentativi, con un metodo dichiarato. Non sono il prezzo di listino di un produttore e non sono la dichiarazione ambientale del singolo prodotto messo in commercio domani mattina.
+
+Caterina Rinaldi, responsabile scientifica dell’accordo MASE-ENEA, ricostruisce nel comunicato una dipendenza strutturale del sistema italiano dalle banche dati commerciali estere. Quella dipendenza ha reso più difficile fondare politiche su informazioni rappresentative della produzione nazionale e ha ostacolato l’accesso ai dati ambientali, in particolare per le piccole e medie imprese. Dichiarazioni ambientali di prodotto, scelte di ecodesign e strategie di miglioramento delle filiere hanno spesso usato dati europei o globali che non rispecchiano per intero il contesto italiano. La banca nazionale viene presentata come lo strumento che mette a disposizione, senza canone, dataset di inventario per studi LCA, ecoprogettazione e percorsi di certificazione.
+
+Lo stesso comunicato colloca il lavoro dentro un quadro europeo che sta convergendo sul metodo LCA: il regolamento sulla progettazione ecocompatibile e il passaporto digitale di prodotto, il regolamento batterie, il meccanismo di adeguamento del carbonio alle frontiere, il nuovo regolamento sui prodotti da costruzione e la direttiva (UE) 2024/825 sulla verificabilità delle asserzioni ambientali. A livello nazionale ENEA indica i criteri ambientali minimi, lo schema volontario Made Green in Italy, il programma VIVA per il vino e il tavolo ministeriale sull’ecodesign. Il modello di gestione della banca nel lungo periodo, parte dell’accordo con il MASE, è indicato in chiusura ad aprile 2027.
+
+### Quali filiere edili sono già studiate
+
+La pagina del settore edilizia del progetto Arcadia, aggiornata al 19 gennaio 2026, elenca gli studi di filiera per i quali esistono report e dataset. L’elenco è più preciso del sommario del comunicato e conviene usarlo quando si cerca un materiale preciso. Gli studi seguono la metodologia ISO 14040 e ISO 14044. I dataset sono caricati sulla Banca dati italiana LCA, il nodo raggiungibile all’indirizzo bancadatiitalianalca.enea.it.
+
+| Filiera indicata da Arcadia | Che cosa copre, in sintesi | Origine del dataset |
+
+| --- | --- | --- |
+
+| Acciaio per carpenteria metallica | Costruzioni in acciaio da carpenteria | Progetto Arcadia |
+
+| Calcestruzzo aerato autoclavato | Elementi per muratura | Progetto Arcadia |
+
+| Calcestruzzo e aggregati da riciclo | Calcestruzzo e aggregati riciclati | Progetto Arcadia |
+
+| Cemento | Filiera del cemento | Progetto Arcadia |
+
+| Rifiuti da costruzione e demolizione | Gestione, recupero e smaltimento | Progetto Arcadia |
+
+| Vetro per infissi e serramenti | Lastre e sistemi in vetro | Progetto Arcadia |
+
+| Pietre ornamentali | Filiera delle pietre ornamentali | Progetto Arcadia |
+
+| Telai e finestre in PVC | Telai in PVC e finestre con vetrocamera doppia o tripla | Progetto Arcadia |
+
+| Ghisa | Dataset di fonderia collegato all’edilizia | LIFE EFFIGE |
+
+| Serramenti in legno | Serramenti in legno | LIFE MAGIS |
+
+La ghisa arriva dal progetto LIFE EFFIGE e i serramenti in legno dal progetto LIFE MAGIS. Il nodo della banca li ospita insieme ai dataset Arcadia dei settori energia, edilizia, agroalimentare e legno-arredo. Il legno-arredo del progetto comprende pannelli, mobili, pavimentazioni, piallacci e lavorazioni del legno: è un settore confinante, utile a chi progetta interni, e resta distinto dalla struttura portante in legno lamellare, che in questo elenco non compare come filiera a sé.
+
+Manca, nell’elenco del 3 dicembre e in quello della pagina edilizia, il telaio in alluminio. Chi confronta serramenti in PVC, alluminio o legno sulla guida ai tre materiali trova nel nodo nazionale un inventario per il PVC, per il vetro e per il legno. Per l’alluminio deve ancora cercare una dichiarazione ambientale del produttore o un dataset diverso, e deve dirlo nel rapporto di calcolo. Tacere il buco e usare un dato europeo generico senza dichiararlo è proprio il difetto che la banca italiana vuole ridurre.
+
+Arcadia descrive anche una collaborazione fra ENEA, Green Building Council Italia, ICMQ — organismo di verifica del program operator EPDItaly — e il Dipartimento di ingegneria e scienze applicate dell’Università di Bergamo. L’obiettivo scritto sulla pagina è consolidare la raccolta dei dati per le valutazioni LCA alla scala dell’edificio e rispetto a un possibile uso futuro negli appalti verdi, coinvolgere le imprese nel popolamento della banca e contribuire a regole e linee guida per adeguare i dataset ai regolamenti EPDItaly ed Eco Platform. È un cantiere di metodo, non una certificazione automatica di chi scarica un file.
+
+### Come si legge un dataset e a che cosa non risponde
+
+Il formato scelto è l’ILCD, International Life Cycle Data System, lo schema XML promosso dalla Commissione europea per scambiare dati di inventario. La scheda della banca dati spiega che il nodo userà l’ILCD e i suoi aggiornamenti legati all’Environmental Footprint, nelle versioni EFv2 ed EFv3. Lo strumento MEdit serve a compilare i metadati in formato ILCD prima di importarli insieme al dataset prodotto da un software LCA. La documentazione dei dataset richiama la ISO/TS 14048:2002, che fissa requisiti e struttura per descrivere un’attività — processo, bene o servizio — in termini di flussi.
+
+L’uso è gratuito previa registrazione ed è regolato da un contratto di licenza con l’utente finale. La pagina del nodo lo dice in italiano e in inglese. Non risulta, nel comunicato, un listino di abbonamento. Per una PMI che ieri doveva comprare una licenza di banca dati estera anche solo per un calcolo di orientamento, la differenza pratica è l’accesso. Resta a carico di chi studia il prodotto il software di calcolo, la raccolta dei dati primari di stabilimento e, quando serve, la verifica di terza parte.
+
+ENEA ricorda che i dataset possono essere conformi al metodo europeo dell’impronta ambientale e utilizzabili per studi di Product Environmental Footprint. Il riferimento citato è la raccomandazione (UE) 2021/2279, che la nota del comunicato indica in revisione nel 2026. La raccomandazione non è un atto vincolante: è l’indirizzo tecnico con cui la Commissione ha voluto un linguaggio comune per l’impronta di prodotti e organizzazioni. La PEF è l’applicazione di quel quadro al singolo prodotto, con regole più strette per categoria, così che due prodotti analoghi si possano confrontare.
+
+Tre livelli vanno tenuti separati, altrimenti il numero che esce dal calcolo sembra più preciso di quanto sia.
+
+| Livello | Fonte tipica | Domanda a cui risponde |
+
+| --- | --- | --- |
+
+| Filiera italiana | Dataset della Banca dati italiana LCA | Qual è un inventario rappresentativo del processo nazionale, da usare come sfondo |
+
+| Prodotto in commercio | Dichiarazione ambientale di prodotto o dichiarazione di prestazione e di conformità | Qual è l’impronta del prodotto di quel fabbricante, confezionamento compreso quando la norma lo chiede |
+
+| Edificio | Calcolo del GWP sul ciclo di vita secondo la EN 15978 e l’allegato III della direttiva case green | Qual è il contributo climatico dell’opera, in kg CO2eq per metro quadrato, sulle fasi previste |
+
+Un dataset di filiera del cemento non va copiato in un capitolato come impronta del cemento che l’impresa ha ordinato. Va dichiarato come dato di sfondo, con il nome del dataset, l’anno e i confini del sistema. Se il fornitore ha una dichiarazione verificata, quella dichiarazione sostituisce il dato medio per la quota di quel prodotto. Il valore medio resta utile per le alternative ancora senza marchio, per i confronti di scenario e per le voci che il progettista non controlla, come una parte dell’energia di rete o un trasporto tipo.
+
+È prevista l’integrazione con il network internazionale GLAD, Global LCA Data Access, che consente accesso e condivisione dei dataset a livello globale. Il comunicato la descrive come integrazione prevista nelle attività dell’accordo, non come un caricamento già completato il 9 dicembre. Finché il ponte non è documentato sul nodo, un utente estero non va dato per raggiunto.
+
+### Che cosa chiede la direttiva case green sul carbonio dei materiali
+
+La direttiva (UE) 2024/1275, sulla prestazione energetica nell’edilizia, è il testo che in Italia si chiama direttiva case green. Il quadro generale, gli obblighi sugli edifici esistenti e il rapporto con l’attestato di prestazione energetica sono ricostruiti nella guida alla direttiva case green. Qui interessa la parte che trasforma i materiali in un numero da scrivere sull’attestato: il potenziale di riscaldamento globale nel corso del ciclo di vita, in sigla GWP.
+
+Il considerando 6 ricorda che gli edifici sono responsabili del 40 per cento del consumo finale di energia nell’Unione e del 36 per cento delle emissioni di gas a effetto serra associate all’energia, e che il 75 per cento degli edifici dell’Unione è ancora inefficiente. Il considerando 7 sposta lo sguardo: agli edifici si imputano emissioni prima, durante e dopo la vita utile, e la prospettiva di un parco decarbonizzato al 2050 va oltre le sole emissioni operative. Le scelte di progetto e di materiale pesano sul ciclo di vita degli edifici nuovi e di quelli ristrutturati. Il considerando 9 definisce il GWP di ciclo di vita come l’indicatore che somma le emissioni incorporate nei materiali e le emissioni dirette e indirette della fase d’uso. Il considerando 24 aggiunge che il tasso annuo di ristrutturazione energetica resta intorno all’1 per cento e che dall’85 al 95 per cento degli edifici di oggi sarà ancora in piedi nel 2050.
+
+L’articolo 7 separa due obblighi che spesso si mescolano nel dibattito. Il paragrafo 1 riguarda gli edifici a emissioni zero: dal 1° gennaio 2028 per i nuovi edifici di proprietà di enti pubblici, dal 1° gennaio 2030 per tutti i nuovi edifici. Fino a quelle date i nuovi edifici devono essere almeno a energia quasi zero. Il paragrafo 2 riguarda il calcolo del GWP e la sua indicazione nell’attestato di prestazione energetica: dal 1° gennaio 2028 per i nuovi edifici con superficie coperta utile superiore a 1.000 metri quadrati, dal 1° gennaio 2030 per tutti i nuovi edifici. Un edificio può quindi essere già tenuto a dichiarare il carbonio di ciclo di vita prima di essere tenuto a essere a emissioni zero, se è grande e privato, oppure il contrario se è un piccolo edificio pubblico. Le due scadenze non coincidono.
+
+Il paragrafo 4 consente agli Stati di non applicare i paragrafi 1 e 2 agli edifici per i quali, entro quelle date, sia già stata presentata la domanda di licenza o una domanda equivalente, anche in caso di cambio di destinazione. La data che conta, se l’Italia userà questa facoltà in sede di recepimento, è la data della domanda, non la data del cantiere. Il paragrafo 5 chiede che entro il 1° gennaio 2027 ogni Stato pubblichi e notifichi alla Commissione una tabella di marcia: introduzione di valori limite del GWP totale cumulativo di tutti i nuovi edifici, obiettivi dal 2030 con una tendenza progressiva al ribasso, valori limite massimi distinti per zone climatiche e tipologie. Quei limiti devono essere coerenti con la neutralità climatica. Al 11 dicembre 2026 quella tabella di marcia è un obbligo a tre settimane, non un’opzione accademica.
+
+Il calcolo segue l’allegato III. Il GWP totale si comunica come indicatore numerico per ciascuna fase del ciclo di vita, in chilogrammi di CO2 equivalente per metro quadrato di superficie coperta utile, su un periodo di riferimento di 50 anni. Selezione dei dati, scenari e calcoli si fanno secondo la EN 15978:2011 e le norme successive sulla sostenibilità delle costruzioni. Il perimetro di elementi edilizi e attrezzature tecniche è quello del quadro Level(s), indicatore 1.2.
+
+Il regolamento delegato (UE) 2026/52, adottato dalla Commissione il 16 dicembre 2025 e pubblicato nella Gazzetta ufficiale dell’Unione europea il 4 maggio 2026, modifica quell’allegato e fissa il quadro dell’Unione per il calcolo nazionale. Il GWP totale è la somma del GWP fossile, del GWP biogenico e del GWP da uso del suolo e cambiamento di uso del suolo. Il regolamento distingue moduli obbligatori e moduli che gli Stati possono trattare come facoltativi, lungo le fasi della EN 15978: produzione, costruzione, uso, energia in esercizio, fine vita e benefici oltre i confini del sistema, compresi riuso e riciclo. Il risultato si esprime in kg CO2eq per metro quadrato di superficie coperta utile. Gli Stati descrivono a livello nazionale come misurano quella superficie, in modo trasparente e confrontabile.
+
+La stessa direttiva lega questi numeri al piano nazionale di ristrutturazione degli edifici. L’articolo 3, paragrafo 3, in deroga, obbligava a trasmettere la prima proposta di piano entro il 31 dicembre 2025. L’articolo 3, paragrafo 7, obbliga a trasmettere il primo piano entro il 31 dicembre 2026. Il Dipartimento per gli affari europei, nell’aggiornamento pubblicato il 7 ottobre 2026, registra il parere motivato del 1° ottobre 2026 sulla procedura 2026/2024: mancata presentazione della proposta di piano nazionale di ristrutturazione degli edifici prevista dall’articolo 3, paragrafo 3, della direttiva. Questo articolo non aggiunge, oltre quelle fonti, lo stato della pratica al 11 dicembre. Aggiunge il nesso operativo: un piano che deve descrivere fabbisogni di investimento e traiettorie di ristrutturazione ha bisogno di dati sui materiali, e i dati di ciclo di vita sono una delle basi informative che il legislatore europeo ha già nominato.
+
+L’articolo 9, sul parco residenziale, fissa un calo del consumo medio di energia primaria di almeno il 16 per cento entro il 2030 e di almeno il 20-22 per cento entro il 2035, rispetto al 2020. Almeno il 55 per cento di quel calo deve arrivare dalla ristrutturazione del 43 per cento degli edifici residenziali con le prestazioni peggiori. Per il non residenziale, l’articolo 9 introduce soglie che portano a ristrutturare il 16 per cento degli edifici meno efficienti entro il 2030 e il 26 per cento entro il 2033. Sono obiettivi di energia operativa. Il GWP di ciclo di vita, oggi obbligatorio in prospettiva sui nuovi edifici, è il complemento: senza un inventario dei materiali, la ristrutturazione può abbassare la bolletta e spostare le emissioni nella produzione dei pannelli, dei leganti e dei serramenti.
+
+### Che cosa cambia con il regolamento sui prodotti da costruzione
+
+Il regolamento (UE) 2024/3110, del 27 novembre 2024, fissa norme armonizzate per la commercializzazione dei prodotti da costruzione e abroga il regolamento (UE) n. 305/2011. L’articolo 96 ne dispone l’applicazione dall’8 gennaio 2026, con un elenco di articoli e allegati applicabili già dal 7 gennaio 2025 e con l’articolo 92 applicabile dall’8 gennaio 2027. L’abrogazione del regolamento 305/2011 scatta l’8 gennaio 2026, ma una serie di suoi articoli — fra cui quelli sulla dichiarazione di prestazione — resta in vigore fino all’8 gennaio 2040. Le norme armonizzate già citate in Gazzetta secondo il vecchio regolamento e in vigore l’8 gennaio 2026 restano valide finché la Commissione non le ritira.
+
+L’articolo 15 cambia il contenuto della dichiarazione. Non è più solo dichiarazione di prestazione: è dichiarazione di prestazione e di conformità. Il paragrafo 2 stabilisce che essa comprende la prestazione di sostenibilità ambientale del prodotto durante il ciclo di vita, rispetto alle caratteristiche ambientali essenziali dell’allegato II, per le caratteristiche dichiarate. La prestazione include l’imballaggio usato o che sarà molto probabilmente usato e si calcola con l’ultima versione del software messo a disposizione gratis sul sito della Commissione. Gli aggiornamenti di quel software diventano obbligatori un anno dopo la pubblicazione e si possono applicare in via volontaria dal giorno in cui escono.
+
+L’allegato II elenca le caratteristiche ambientali. Le lettere da a) a d) sono gli effetti dei cambiamenti climatici: totale, combustibili fossili, biogenici, uso del suolo e cambiamento di uso del suolo. Sono le stesse tre componenti, più il totale, con cui il regolamento delegato 2026/52 definisce il GWP dell’edificio. Le lettere da e) a m) — ozono, acidificazione, eutrofizzazione, ozono fotochimico, impoverimento abiotico — entrano nel contenuto minimo dal 9 gennaio 2030. Le lettere da n) a s) dal 9 gennaio 2032. L’articolo 15, paragrafo 3, scrive queste date nel contenuto minimo della dichiarazione.
+
+La data scritta nell’articolo 15 non accende da sola l’obbligo per ogni sacco di cemento in commercio. L’articolo 96, paragrafo 9, e il considerando 110 precisano che i requisiti e gli obblighi dei capi I, II e III — e l’articolo 15 sta nel capo II — si applicano a una famiglia o a una categoria di prodotti solo a decorrere da un anno dall’atto di esecuzione che rende obbligatoria la relativa norma armonizzata, salvo una data successiva motivata. I fabbricanti possono applicare le nuove specifiche in via volontaria dalla loro entrata in vigore. L’articolo 4 obbliga la Commissione a pubblicare il primo piano di lavoro per le specifiche tecniche armonizzate entro l’8 gennaio 2026 e a rinnovarlo almeno ogni tre anni. Senza la specifica della famiglia, non c’è ancora il modulo ambientale obbligatorio di quella famiglia.
+
+Ne segue una lettura operativa, al 11 dicembre 2026. Un produttore di cemento, di blocchi in calcestruzzo aerato, di vetrocamera o di telai in PVC non può dedurre dal solo calendario che la nuova dichiarazione climatica sia già sanzionabile sul suo prodotto. Deve guardare se per la sua famiglia esiste una specifica armonizzata adottata sotto il regolamento 2024/3110 e se è passato l’anno, o la data successiva indicata nell’atto. Può però preparare il calcolo, perché il metodo, il software della Commissione e la richiesta di dati nazionali sono già scritti. L’articolo 14 lascia inoltre una deroga per il pezzo unico fabbricato su ordinazione, non in serie, installato in un’opera identificata sotto la responsabilità di chi lo incorpora, e per i prodotti realizzati con metodi di sola conservazione del patrimonio su opere tutelate.
+
+Il collegamento con la banca ENEA sta nei dati di sfondo che il software chiede e che lo stabilimento non misura da sé: l’estrazione e la lavorazione delle materie prime, una parte dell’energia, i trasporti tipo, il fine vita quando non c’è un dato primario. Un inventario nazionale, allineato all’Environmental Footprint e documentato in ILCD, è il candidato naturale per quelle voci. Il dato primario di stabilimento — ricetta, consumi, scarti, imballo reale — resta del fabbricante. Confondere i due piani produce dichiarazioni che sembrano precise e non si riescono a verificare.
+
+### Un esempio: un edificio nuovo sopra i 1.000 metri quadrati
+
+Si prenda un edificio nuovo a uso ufficio, con superficie coperta utile di 1.200 metri quadrati, in zona climatica E, la cui domanda di titolo abilitativo sia presentata dopo il 1° gennaio 2028. Se l’Italia avrà recepito l’articolo 7, paragrafo 2, lettera a), senza una deroga diversa, quell’edificio dovrà riportare nell’attestato il GWP di ciclo di vita calcolato secondo l’allegato III, come modificato dal regolamento delegato 2026/52. Se la domanda fosse stata presentata prima di quella data e lo Stato avesse usato la facoltà del paragrafo 4, l’obbligo di calcolo potrebbe non scattare per quel titolo. La verifica si fa sul testo di recepimento e sulla data della domanda, non su una stima di cantiere.
+
+Il progettista raccoglie le quantità per gli elementi compresi nel perimetro Level(s) 1.2: strutture, chiusure, partizioni, serramenti, impianti tecnici previsti dal metodo. Se il progetto è in un modello informativo, le quantità si estraggono da lì. La guida al BIM in edilizia descrive il modello come contenitore di geometria e dati tecnici, computi compresi: è lo strumento con cui le quantità restano legate agli oggetti, a condizione che i materiali nel modello abbiano un nome confrontabile con il dataset o con la dichiarazione di prodotto. Un modello pieno di strati chiamati «generico» non accelera il calcolo del GWP. Lo rimanda.
+
+Per il cemento e per il calcestruzzo con aggregati riciclati il progettista può partire dai dataset nazionali di filiera, dichiarandoli come dati di sfondo. La guida al cemento sostenibile spiega le famiglie di leganti a minore contenuto di clinker, i calcestruzzi con aggregati riciclati e i limiti di impiego. Quei confronti di prodotto hanno senso nel calcolo solo se ogni scenario punta a un inventario coerente: lo stesso confine del sistema, la stessa unità funzionale, la stessa versione del metodo. Sostituire un CEM I con un legante di miscela e lasciare nel modello il dataset del cemento medio annulla il beneficio sulla carta, oppure lo inventa.
+
+Per i serramenti il nodo offre telai e finestre in PVC, con vetrocamera doppia o tripla, lastre di vetro e serramenti in legno da LIFE MAGIS. Una finestra in alluminio a taglio termico, frequente negli uffici, non è in quell’elenco. In quel caso il calcolo usa la dichiarazione del produttore, se c’è, oppure un dataset esterno dichiarato come tale. Il vetro, invece, può appoggiarsi al dataset delle lastre. Anche qui il confine conta: il dataset del telaio non include da solo la posa, il controtelaio e il trasporto fino al cantiere, che stanno in altri moduli della EN 15978.
+
+Per il fine vita, il dataset sulla gestione, il recupero e lo smaltimento dei rifiuti da costruzione e demolizione serve agli scenari dei moduli C e dei benefici oltre il sistema, quando il regolamento delegato li chiede. Uno scenario che assume il 100 per cento di riciclo senza un impianto raggiungibile e senza una filiera che quel rifiuto lo prende davvero va scritto come ipotesi, non come risultato. Il periodo di studio è di 50 anni: le sostituzioni dei serramenti, delle impermeabilizzazioni e di una parte degli impianti rientrano nel conto se il metodo le prevede. Un serramento «che dura quanto l’edificio» senza una vita utile documentata è un’ipotesi di scenario, e va dichiarata.
+
+Il numero finale, in kg CO2eq per metro quadrato, si scompone per fase. Ha senso solo accanto alla lista dei dataset, alle dichiarazioni di prodotto usate al posto dei medi, e alle ipotesi di sostituzione e di fine vita. Due calcoli dello stesso edificio che differiscono del 20 per cento possono essere entrambi formalmente completi e raccontare scenari diversi. Il committente dovrebbe chiedere lo scenario, non solo il totale.
+
+#### Che cosa il progettista può consegnare senza inventare un valore
+
+1. La superficie coperta utile usata al denominatore e la regola con cui è stata misurata.
+2. L’elenco degli elementi inclusi, allineato all’indicatore 1.2 di Level(s), e gli elementi esclusi con la motivazione.
+3. Per ogni materiale rilevante: dataset nazionale di filiera oppure dichiarazione del fabbricante, con nome e versione.
+4. Le quantità e l’unità, estratte dal computo o dal modello, con la data di estrazione.
+5. Le ipotesi di trasporto, di sostituzione nei 50 anni e di fine vita, segnate come ipotesi.
+6. Il risultato per fase e il totale, in kg CO2eq per metro quadrato, con il metodo (EN 15978 e allegato III aggiornato).
+
+In questo elenco non compare un valore nazionale di chilogrammi di CO2 per tonnellata di cemento. Il comunicato ENEA del 3 dicembre 2026 non pubblica quel numero in chiaro, e questo articolo non lo ricostruisce. Chi deve citarlo apre il dataset o la dichiarazione di prodotto e riporta l’unità funzionale scritta lì.
+
+### A chi serve fra produttori, stazioni appaltanti e progettisti
+
+La scheda Arcadia della banca indica tre destinatari. Le pubbliche amministrazioni, che possono usare dati nazionali per gli acquisti verdi e per le azioni dell’articolo 21 della legge 28 dicembre 2015, n. 221, lo schema nazionale volontario per la valutazione e la comunicazione dell’impronta ambientale. Il comma 4 di quell’articolo, come lo richiama Arcadia, riguarda l’adozione del piano d’azione nazionale sul consumo e la produzione sostenibili. I decisori pubblici, che con studi di scenario possono leggere gli effetti di una scelta di filiera. Le imprese e i consulenti, che trovano dati rappresentativi del contesto italiano per i propri studi.
+
+Per un produttore di cemento, di blocchi aerati, di vetro o di serramenti in PVC la banca non sostituisce la raccolta dati in stabilimento. Gli dà il contesto: energia, trasporti, materie prime intermedie, fine vita, quando il dato primario non c’è. Gli dà anche un termine di confronto. Se la sua dichiarazione, una volta verificata, sta molto lontano dal dataset di filiera, la distanza si spiega — mix energetico diverso, ricetta diversa, confini diversi — oppure si corregge. ENEA collega esplicitamente questa infrastruttura ai criteri ambientali minimi e al Made Green in Italy, che chiede studi di impronta ambientale per il marchio. La verifica di terza parte, quando il programma la prevede, resta fuori dalla banca: ICMQ ed EPDItaly sono citati nella collaborazione di metodo, non come un bollino applicato al download.
+
+Per una stazione appaltante il punto è un altro. Un capitolato che chiede «il prodotto con il carbonio più basso» senza dire il metodo, l’unità e i moduli inclusi riceve offerte non confrontabili. Un capitolato che chiede la prestazione climatica secondo le caratteristiche dell’allegato II del regolamento 2024/3110, oppure un EPD verificato secondo le regole del programma, e che ammette i dataset nazionali solo come dati di sfondo dichiarati, può confrontare. I criteri ambientali minimi già usano la logica del ciclo di vita: la banca è un pezzo dell’infrastruttura informativa che ENEA descrive, non un nuovo decreto che fissi da solo una soglia dei criteri ambientali minimi.
+
+Per il progettista e per il consulente LCA il guadagno immediato è smettere di pagare, per ogni studio, l’accesso a un inventario estero anche sulle filiere che in Italia sono state misurate. Il guadagno successivo è la coerenza: lo stesso dataset, con lo stesso nome, in due relazioni, si può ritrovare. Il comunicato insiste sulla trasparenza dei metodi e sull’allineamento agli standard. Chi consegna un calcolo dovrebbe citare il dataset come cita una norma, con il codice e la versione, così che un altro tecnico possa rifare il percorso.
+
+C’è un limite di rappresentatività da scrivere in ogni rapporto. Un dataset di filiera nazionale non descrive lo stabilimento di Bergamo né quello di Siracusa. Descrive il processo studiato, con il campione e l’anno di quello studio. Usarlo per un prodotto importato, o per una tecnologia che nel campione non c’era, richiede una giustificazione. La pagina Arcadia dice che la banca si aggiorna man mano che nuovi studi di filiera si chiudono. La versione consultata il giorno del calcolo fa parte del risultato.
+
+### Quali limiti tenere presenti prima di citare la banca
+
+Il primo limite è di perimetro. Le filiere edili elencate coprono leganti, calcestruzzi, acciaio da carpenteria, vetro, PVC, legno dei serramenti, pietre ornamentali, ghisa e rifiuti da demolizione. Non coprono, nel materiale pubblicato il 3 dicembre, l’alluminio dei serramenti, il legno lamellare strutturale, gli isolanti in fibra minerale o polimerica, le membrane impermeabili, gli impianti meccanici nel loro insieme. Un calcolo di edificio che si ferma ai dataset disponibili e chiama «completo» il risultato sta descrivendo una parte dell’opera. Il buco va contato o colmato con altre fonti dichiarate.
+
+Il secondo limite è temporale. L’ampliamento a 450 dataset entro la fine del 2026, nel testo del comunicato, nomina filiere alimentari. Non va letto come l’arrivo, entro dicembre, di un isolante o di una pompa di calore. Il modello di gestione di lungo periodo è un lavoro dell’accordo MASE-ENEA che si chiude ad aprile 2027: fino a quella data la banca è online e gratuita, e il suo governo futuro è ancora in definizione. Chi costruisce una procedura aziendale su un nodo dovrebbe prevedere il caso in cui metadati, licenza o indirizzo cambino.
+
+Il terzo limite è giuridico. La raccomandazione 2021/2279 non obbliga. Il regolamento 2024/3110 obbliga per famiglia di prodotto solo dopo la specifica armonizzata e il periodo dell’articolo 96. La direttiva 2024/1275 obbliga gli Stati, e i suoi effetti sul singolo titolo edilizio dipendono dal recepimento, dalla data della domanda e dalle facoltà che il testo lascia, come il paragrafo 4 dell’articolo 7. Citare la banca in un ricorso, in una gara o in un annuncio commerciale come se fosse già la prova unica di conformità è un uso che né il comunicato né i regolamenti autorizzano.
+
+Il quarto limite è di comunicazione. La direttiva (UE) 2024/825, che ENEA indica fra gli atti che chiedono la verificabilità delle asserzioni ambientali, rende più costoso uno slogan non ricostruibile. «Cemento a basso carbonio grazie ai dati ENEA» è una frase che il dataset, da solo, non sostiene. Il dataset permette di calcolare. Il risultato si sostiene se si mostrano unità, confini, versione e confronto. La guida al cemento sostenibile resta il luogo in cui la testata spiega le famiglie di leganti: questo articolo non ne ripete le percentuali e non le attribuisce alla banca dati.
+
+Il quinto limite è di prezzo. L’inventario non dice quanto costa il materiale in cantiere, né il trasporto, né la posa. Risponde alla domanda sul carbonio e sugli altri indicatori ambientali contenuti nello studio. Il costo si legge sull’offerta e, per gli ordini di grandezza di mercato delle lavorazioni, negli strumenti di prezzo della testata. Mettere nello stesso foglio il kg CO2eq e l’euro, con la fonte di ciascuno, è l’unico modo per non far dire a un indicatore il lavoro dell’altro.
+
+### Che cosa fare nelle prossime settimane
+
+Entro il 31 dicembre 2026 scade il termine della direttiva per il primo piano nazionale di ristrutturazione degli edifici. Entro il 1° gennaio 2027 scade il termine per la tabella di marcia sui valori limite del GWP dei nuovi edifici. Sono scadenze dello Stato. Per un’impresa o uno studio il gesto utile, in questi giorni, è più piccolo e si può fare senza aspettare il piano: aprire un account sulla banca, scaricare il dataset della propria filiera se c’è, e scrivere in una pagina quali dati primari di stabilimento o di progetto mancano ancora.
+
+Un produttore delle filiere già coperte — cemento, calcestruzzo anche con aggregati riciclati, calcestruzzo aerato, acciaio da carpenteria, vetro, PVC, serramenti in legno, pietre, ghisa — può confrontare il proprio inventario di stabilimento con il dataset nazionale e annotare le differenze di confine. Può verificare se per la sua famiglia di prodotti è uscita una specifica armonizzata sotto il regolamento 2024/3110 e, in caso contrario, preparare comunque il calcolo con il software della Commissione, imballaggio compreso, così che l’anno di cui all’articolo 96, prima dell’obbligo sulla singola famiglia, non resti inutilizzato. Può chiedere al programma di dichiarazione ambientale quali regole EPDItaly o Eco Platform il dataset deve rispettare prima di essere citato in una EPD: la collaborazione descritta da Arcadia lavora su quelle regole, non le ha chiuse nel comunicato del 3 dicembre.
+
+Uno studio professionale che firma relazioni legge 10 e attestati può aggiungere al modello una proprietà «fonte del dato ambientale» per ogni strato: dataset ENEA, EPD del produttore, dato mancante. Dal 2028, per i nuovi edifici sopra i 1.000 metri quadrati, quella proprietà diventa il materiale dell’attestato. Prepararla nel 2026 costa meno che ricostruirla a ritroso su un esecutivo già cantierato. Il BIM serve a questo solo se i nomi dei materiali sono stabili. Un abaco esportato una volta e poi corretto a mano in un foglio perde il legame con il modello alla prima variante.
+
+Una stazione appaltante può, nelle prossime gare di edifici nuovi, chiedere che l’offerta indichi la fonte del dato di carbonio per le voci principali — struttura, involucro opaco, serramenti, finiture rilevanti — distinguendo dato di filiera e dato di prodotto. Non serve inventare una soglia numerica nazionale che la tabella di marcia del 2027 non ha ancora fissato. Serve impedire che tre offerte usino tre metodi e sembrino confrontabili.
+
+#### Quattro controlli prima di pubblicare un numero
+
+- Il dataset è quello della filiera giusta, nella versione consultata, e l’unità funzionale è la stessa del computo.
+- Il prodotto specifico, se ha una dichiarazione verificata, non è stato sostituito in silenzio dal dato medio.
+- I moduli inclusi sono quelli richiesti dal regolamento delegato 2026/52 per l’uso che se ne fa, e le esclusioni sono scritte.
+- La frase commerciale che accompagna il numero si può ricostruire dal rapporto. Se non si può ricostruire, non si pubblica.
+
+La banca dati di ENEA non chiude da sola il cantiere regolatorio del dicembre 2026. Gli dà un inventario italiano, gratuito e citabile, proprio mentre il GWP di ciclo di vita passa da tema di convegno a campo dell’attestato e della dichiarazione di prestazione. Chi progetta, produce o compra materiali ha, da questo mese, un posto ufficiale dove prendere il dato di sfondo. Il dato di prodotto e il dato di edificio restano responsabilità di chi li firma.
+
+#### Fonti
+
+- ENEA, comunicato del 3 dicembre 2026, aggiornato il 9 dicembre 2026, sulla Banca dati nazionale LCA.
+- Nodo della Banca dati italiana LCA.
+- Progetto Arcadia, scheda della banca dati e pagina del settore edilizia.
+- Direttiva (UE) 2024/1275, articoli 3, 7 e 9 e allegato III.
+- Regolamento delegato (UE) 2026/52, quadro di calcolo del GWP di ciclo di vita.
+- Regolamento (UE) 2024/3110, articoli 4, 14, 15 e 96 e allegato II.
+- Dipartimento per gli affari europei, infrazioni al 1° ottobre 2026, procedura 2026/2024.
+- Legge 28 dicembre 2015, n. 221, articolo 21, nel richiamo fatto da Arcadia allo schema volontario sull’impronta ambientale.
+
+### Domande frequenti
+
+**La banca dati LCA di ENEA è gratuita?**
+Sì. Il comunicato ENEA del 3 dicembre 2026 e la scheda del progetto Arcadia indicano l’accesso gratuito previa registrazione. L’uso del nodo è regolato dalla licenza per l’utente finale pubblicata sulla banca. Restano a carico di chi fa lo studio il software di calcolo, i dati primari e le eventuali verifiche di terza parte.
+
+**Un dataset di filiera sostituisce la EPD del prodotto?**
+No. Il dataset nazionale è un inventario rappresentativo della filiera, da usare come dato di sfondo. L’impronta del prodotto in commercio sta nella dichiarazione ambientale di prodotto o, quando la specifica armonizzata lo richiede, nella dichiarazione di prestazione e di conformità del fabbricante. Se esiste la dichiarazione del prodotto, è quella che va usata per quella quota.
+
+**Da quando il GWP di ciclo di vita va indicato sull’APE?**
+L’articolo 7, paragrafo 2, della direttiva (UE) 2024/1275 prevede l’indicazione dal 1° gennaio 2028 per i nuovi edifici con superficie coperta utile superiore a 1.000 metri quadrati e dal 1° gennaio 2030 per tutti i nuovi edifici. Il calcolo segue l’allegato III, aggiornato dal regolamento delegato (UE) 2026/52. Gli Stati possono escludere gli edifici la cui domanda di titolo era già stata presentata entro quelle date.
+
+**Il regolamento 2024/3110 obbliga già ogni produttore a dichiarare il clima?**
+Il regolamento si applica dall’8 gennaio 2026 e l’articolo 15 inserisce nel contenuto minimo, da quella data, le caratteristiche climatiche dell’allegato II, lettere da a) a d). L’articolo 96, paragrafo 9, applica però gli obblighi di quel capo a ciascuna famiglia di prodotti solo un anno dopo l’atto che rende obbligatoria la norma armonizzata della famiglia, salvo una data successiva. Fino ad allora l’applicazione delle nuove specifiche è volontaria.
+
+**Quali materiali da costruzione sono già nella banca?**
+Il comunicato ENEA indica cemento, acciaio, serramenti in PVC e in legno, vetro, ghisa, calcestruzzo e aggregati riciclati, calcestruzzo aerato autoclavato e la gestione dei rifiuti da costruzione e demolizione. La pagina edilizia di Arcadia aggiunge il dettaglio su carpenteria metallica, pietre ornamentali, finestre in PVC con vetrocamera e l’origine LIFE di ghisa e serramenti in legno. L’alluminio dei serramenti non è in quegli elenchi.
+
+**Entro quando l’Italia deve fissare i limiti di GWP per i nuovi edifici?**
+L’articolo 7, paragrafo 5, della direttiva (UE) 2024/1275 chiede che entro il 1° gennaio 2027 gli Stati pubblichino e notifichino la tabella di marcia con i valori limite del GWP totale cumulativo dei nuovi edifici e gli obiettivi dal 2030, distinti per zone climatiche e tipologie. Il primo piano nazionale di ristrutturazione degli edifici va trasmesso entro il 31 dicembre 2026.
 
 ---
 

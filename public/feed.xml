@@ -5,9 +5,18 @@
     <link>https://www.rassegnaedile.it/</link>
     <description>Mercato e prezzi dell'edilizia: prezzi dei materiali, listini e prezzari, mercato immobiliare e dati ISTAT e ANCE per imprese, tecnici e rivenditori.</description>
     <language>it-it</language>
-    <lastBuildDate>Invalid Date</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:30:00 GMT</lastBuildDate>
     <atom:link href="https://www.rassegnaedile.it/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+    <item>
+      <title>Banca dati LCA di ENEA: gli inventari italiani per il carbonio dei materiali edili</title>
+      <link>https://www.rassegnaedile.it/materiali-costruzione/banca-dati-lca-enea-materiali-edili/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/materiali-costruzione/banca-dati-lca-enea-materiali-edili/</guid>
+      <description>Comunicato ENEA del 3 dicembre 2026, pagina aggiornata il 9: inventari LCA su cemento, acciaio, vetro e serramenti. Come usarli per il GWP.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>materiali-costruzione</category>
+      <pubDate>Fri, 11 Dec 2026 13:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>Costi del condono edilizio: come leggere spese e preventivi mentre si discute la manovra 2027</title>
       <link>https://www.rassegnaedile.it/costi/costi-condono-edilizio-pratiche-pendenti-2027/</link>
@@ -15,7 +24,7 @@
       <description>Come leggere costi, preventivi e pagamenti di una pratica di condono pendente: matrice delle voci, documenti e scheda CSV. Le proposte 2027.</description>
       <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
       <category>costi</category>
-      <pubDate>Invalid Date</pubDate>
+      <pubDate>Sun, 22 Nov 2026 14:48:00 GMT</pubDate>
     </item>
     <item>
       <title>Infissi e Living: avvolgibili, persiane e zanzariere per la casa</title>
@@ -177,15 +186,6 @@
       <description>Detrazione ristrutturazioni 50%: massimale 96.000 euro, 10 rate, interventi ammessi, bonifico parlante e documenti da conservare. Guida completa.</description>
       <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
       <category>incentivi-bonus</category>
-      <pubDate>Thu, 02 Jul 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Salva casa e sanatoria edilizia: cosa prevede il decreto e come funziona</title>
-      <link>https://www.rassegnaedile.it/normative/salva-casa-sanatoria-edilizia/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/normative/salva-casa-sanatoria-edilizia/</guid>
-      <description>Decreto Salva casa e sanatoria edilizia: difformità sanabili e non sanabili, procedura, ruolo del tecnico e cautele. Guida prudente e aggiornata.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>normative</category>
       <pubDate>Thu, 02 Jul 2026 08:00:00 GMT</pubDate>
     </item>
   </channel>
