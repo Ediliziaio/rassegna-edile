@@ -1,0 +1,183 @@
+[
+  {
+    "slug": "costo-forati-laterizio-consegnati-pallet-sfuso",
+    "category": "costi",
+    "title": "Forati in laterizio: come calcolare il costo consegnato a metro quadrato",
+    "metaTitle": "Forati in laterizio: costo consegnato, pallet o sfuso",
+    "metaDescription": "Confronta forati sfusi e a pallet includendo trasporto, scarico e cauzione. Un esempio su 48 m² mostra dove il prezzo al pezzo inganna.",
+    "primaryKeyword": "costo forati in laterizio consegnati al metro quadrato",
+    "answerBox": "Per confrontare il costo dei forati in laterizio, calcola quanti pezzi devi acquistare dopo il minimo d’ordine, somma trasporto e scarico e dividi per i metri quadrati netti in progetto. Tieni i bancali a rendere separati. Confronta solo offerte per lo stesso blocco, alla stessa destinazione e con identico punto di consegna.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione",
+    "publishedAt": "2026-12-12T15:00:00+01:00",
+    "updatedAt": "2026-12-12T15:00:00+01:00",
+    "heroAlt": "Forati in laterizio impilati su un bancale in un deposito (immagine illustrativa generata con IA).",
+    "sections": [
+      {
+        "id": "unita",
+        "h2": "Il confronto corretto parte dalla stessa unità",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un forato indicato a 53 centesimi sembra meno caro di uno a 61. La conclusione cambia se il primo si vende soltanto a bancali interi, il secondo è disponibile sfuso e la quantità prevista cade appena sopra una soglia di imballo. Cambia ancora se una consegna arriva fino al piano di lavoro e l’altra termina nel punto in cui il camion può sostare. Per un ordine piccolo o irregolare il prezzo del singolo elemento è un dato utile, ma è solo il primo numero da acquisire."
+          },
+          {
+            "type": "p",
+            "text": "Il costo di cui parliamo qui è quello della fornitura resa a un preciso punto concordato. La misura di confronto è l’euro per metro quadrato netto progettato di tramezzo, non l’euro per metro quadrato di parete finita. Restano fuori la posa, i leganti, gli intonaci, le finiture e tutte le altre lavorazioni non comprese nell’offerta. Se il fornitore propone anche tali prestazioni, mantienile in un secondo prospetto: un acquisto di soli laterizi non va messo nella stessa classifica di un’opera realizzata."
+          },
+          {
+            "type": "p",
+            "text": "Metti in testa al foglio l'indirizzo di destinazione e la data di validità dell'offerta. Registra se i prezzi sono al netto o al lordo dell’IVA e confrontali sulla stessa base, senza assumere che valgano per ogni cliente o per ogni località. Anche un listino online consultabile oggi non fissa necessariamente il corrispettivo dell'ordine: disponibilità del magazzino, condizioni di consegna e acquisto minimo devono risultare dall'offerta che userai."
+          }
+        ]
+      },
+      {
+        "id": "quantita",
+        "h2": "Come passare dai metri quadrati ai pezzi ordinabili",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il punto di partenza è la superficie netta di progetto concordata, distinta per formato o tipologia. Per il conteggio degli elementi non basta una somma per appartamento: aperture importanti, pezzi speciali, tagli e zone con diverso spessore possono cambiare il numero di blocchi utilizzabili anche a parità di superficie. Usa il dato riferito alla posa prevista nel progetto, non un coefficiente trovato per un altro blocco solo perché il prezzo sembra favorevole."
+          },
+          {
+            "type": "p",
+            "text": "Cerca nella scheda tecnica la resa a metro quadrato, insieme alle condizioni a cui si riferisce. Se il dato non compare o il formato non coincide, chiedi conferma al tecnico o al fornitore prima di stimare. Dividere per l'area della faccia nominale non tiene conto automaticamente della geometria di posa: giunti, orientamento e forma dei pezzi possono alterare la relazione. Il listino non è un’istruzione di posa. In questo articolo il coefficiente che usiamo per i conti è ipotetico, non un valore attribuito alla scheda di un prodotto reale."
+          },
+          {
+            "type": "p",
+            "text": "Ottieni i pezzi teorici moltiplicando la superficie per il coefficiente concordato. Aggiungi soltanto la riserva motivata per quel lavoro e arrotonda sempre secondo la confezione o il multiplo scritto nell’offerta. Evita di sommare una riserva già contenuta nel computo e una seconda riserva standard senza accorgertene. È utile mostrare tre quantità: quella teorica, quella prevista con margine e quella da pagare. Se l'ultima supera molto le prime due, sai esattamente dove chiedere un’alternativa."
+          },
+          {
+            "type": "p",
+            "text": "La dimensione di un imballo non va ricavata per analogia. La [scheda tecnica associata all’articolo 25006095](https://www.tecnomat.it/pub/media/catalog/product/4/b/5/e/mattone_forato_x_x_cm_25006095_techsheetsup.pdf) pubblica, per uno specifico forato da 8 × 25 × 25 centimetri, 192 pezzi per pacco; una [diversa scheda da 12 × 25 × 25](https://www.tecnomat.it/pub/media/catalog/product/6/3/1/f/mattone_forato_x_x_cm_25006089_techsheetsup.pdf) riporta 128 pezzi. Questi sono esempi di documenti per articoli identificabili, non standard universali. Controlla se l'offerta usa pacco e pallet come sinonimi, se più pacchi compongono un pallet o se puoi combinare un multiplo intero con pezzi sfusi."
+          }
+        ]
+      },
+      {
+        "id": "costo",
+        "h2": "Cosa inserire nel costo consegnato",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Somma prima la quantità acquistata per il prezzo unitario, poi trasporto, scarico concordato e oneri non recuperabili di imballo. Per ciascuna voce chiedi importo, unità e condizioni. Un trasporto a viaggio non è un trasporto a bancale; l'eventuale secondo viaggio modifica molto una piccola fornitura. Se c'è una soglia oltre cui il prezzo include il trasporto, chiarisci se si calcola sul valore dei laterizi o anche sul resto dell’ordine e se cambia per zona."
+          },
+          {
+            "type": "p",
+            "text": "Una cauzione sui bancali non ha lo stesso significato di un costo definitivo. Tienila in una colonna a parte per sapere quanto uscirà al pagamento. Trattala come recuperabile soltanto se esistono condizioni scritte compatibili con il lavoro: termine, stato richiesto, indirizzo di restituzione, eventuale servizio di ritiro e spesa per riportarli. Se non hai modo di restituirli, le due colonne possono convergere nella pratica, ma occorre mostrare perché. Non togliere dal totale lo stesso rimborso che hai già escluso dal costo."
+          },
+          {
+            "type": "p",
+            "text": "Se il servizio dichiarato è diverso tra i due fornitori, non inventare un prezzo per la differenza. Chiedi due offerte sullo stesso punto di resa oppure indica un'integrazione documentata. Ad esempio, lo scarico a terra non comprende necessariamente il trasferimento dei materiali oltre il cancello o ai piani. Questo non è un confronto sull’accesso in sicurezza dei mezzi, che resta materia di organizzazione del cantiere: serve solo a descrivere il perimetro commerciale. Un preventivo è leggibile quando è chiaro dove inizia la prestazione che resta a carico di chi compra."
+          },
+          {
+            "type": "p",
+            "text": "Riservati una riga per la seconda consegna. A volte separare due lotti è indispensabile perché non c'è spazio per l'intero ordine; altre volte permette soltanto di rinviare la decisione sui pezzi eccedenti. Chiedi se il prezzo del lotto iniziale rimane valido per l'integrazione e se quest'ultima comporta una tariffa minima. Non attribuire al secondo viaggio un costo zero soltanto perché l’offerta iniziale non ne parla."
+          }
+        ]
+      },
+      {
+        "id": "caso",
+        "h2": "Esempio ipotetico: 48 metri quadrati netti",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per 48 metri quadrati netti assumiamo, solo per esercizio, che il tecnico abbia stimato 16 elementi per metro quadrato. Sono 768 pezzi teorici. Il margine motivato per i tagli è il cinque per cento: 806,4 pezzi, arrotondati a 807 necessari per l'ordine. I due fornitori offrono lo stesso codice prodotto alla stessa destinazione e allo stesso punto di scarico; i prezzi simulati sono tutti al netto dell’IVA. È un foglio di calcolo riproducibile, non una raccolta di offerte reali e non un'indicazione di prezzo corrente."
+          },
+          {
+            "type": "p",
+            "text": "Il fornitore A vende a 0,53 euro al pezzo solo su bancali da 192. Quattro bancali contengono 768 pezzi e non coprono i 39 aggiuntivi. Ne servono cinque: 960 pezzi, per 508,80 euro. Il trasporto è 95 euro e lo scarico concordato costa 35 euro. Assumendo che non ci siano altri costi, il totale dei laterizi consegnati è 638,80 euro, cioè 13,31 euro per metro quadrato netto progettato. I 153 elementi in più rispetto ai 807 previsti non spariscono dal costo dell'ordine."
+          },
+          {
+            "type": "p",
+            "text": "Il fornitore B conferma 807 pezzi a 0,61 euro, per 492,27 euro; trasporto e lo stesso scarico sono insieme 70 euro. Il totale è 562,27 euro, cioè 11,71 euro per metro quadrato netto. La differenza fra i totali è 76,53 euro. In questo esempio lo sfuso conviene non perché sia tecnicamente diverso, ma perché costa meno alla stessa destinazione per la quantità acquistata e il servizio richiesto. Se i blocchi non fossero equivalenti, il risultato aritmetico non basterebbe a scegliere."
+          },
+          {
+            "type": "p",
+            "text": "A vuole anche una cauzione ipotetica di 10 euro per ciascun bancale. L'uscita iniziale è allora 688,80 euro. Se restituisci i cinque bancali alle condizioni stabilite e senza altri costi, l'esborso netto per la fornitura torna a 638,80 euro. Se il rientro richiede un servizio a pagamento, aggiungi quel costo all'ipotesi. La caparra recuperabile è utile al piano di cassa, mentre il confronto economico richiede un'ipotesi esplicita sul recupero."
+          }
+        ]
+      },
+      {
+        "id": "soglia",
+        "h2": "Dove si ribalta il confronto",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Rifai il calcolo togliendo il margine solo per capire quale variabile cambia la risposta, non per suggerire di eliminare una riserva necessaria. Con 768 elementi esatti, A compra quattro bancali e spende 407,04 euro di materiale. Con gli stessi 130 euro di servizi arriva a 537,04 euro. B, agli stessi prezzi e condizioni, spende 468,48 euro di materiale più 70 euro: 538,48 euro. A sarebbe più economico di 1,44 euro. Passare da 768 a 769 pezzi, se non cambia la vendita a bancale intero, fa invece scattare il quinto pacco."
+          },
+          {
+            "type": "p",
+            "text": "Questo test di soglia evita una conclusione troppo generica. Il prezzo unitario più basso non è sempre svantaggioso e lo sfuso non è sempre conveniente. È sufficiente un singolo pezzo al di sopra di un multiplo perché il costo salga di un’intera unità d’ordine. Il foglio dovrebbe calcolare almeno un’ipotesi appena sotto o sulla soglia e una appena sopra. Varia in seguito la tariffa di servizio o la politica di vendita separatamente, così resta chiaro quale condizione fa cambiare il risultato."
+          },
+          {
+            "type": "p",
+            "text": "Se l'eccedenza è riutilizzabile, non sottrarre ogni blocco in più subito al prezzo nuovo come ricavo garantito. Prima bisogna sapere se il lavoro successivo impiega lo stesso prodotto, se hai un posto adatto in cui tenerlo e se il materiale sarà effettivamente integro e disponibile alla data giusta. Se esiste già un ordine successivo verificato, puoi mostrare un secondo scenario con acquisto condiviso fra due lavori. Il primo prospetto deve comunque riportare tutto il costo che pagherai oggi."
+          },
+          {
+            "type": "p",
+            "text": "La stessa logica vale in caso di reso. Un fornitore può accettare soltanto imballi originali e completi, limitare il reso a certi prodotti o richiedere un viaggio a carico del cliente. Considera il reso come scenario, non come sconto già acquisito. Scrivi quale parte della fornitura potrebbe tornare, a quale importo e con quali condizioni. Un eventuale credito è più utile quando rimane separato dal totale certo."
+          },
+          {
+            "type": "p",
+            "text": "Un modo semplice per controllare una proposta alternativa è fissare un tetto al costo di un ultimo lotto separato. Nell'esempio, i quattro bancali consegnati costerebbero 537,04 euro e il totale B è 562,27 euro: rimangono 25,23 euro per ottenere i 39 pezzi mancanti con la stessa resa. A 0,53 euro il materiale costerebbe 20,67 euro; avanzerebbero solo 4,56 euro per gli altri oneri. È un limite aritmetico, non un prezzo proposto: chiarisce perché un ritiro diretto e un altro viaggio a pagamento non sono confrontabili allo stesso modo."
+          }
+        ]
+      },
+      {
+        "id": "prezzario",
+        "h2": "Prezzario regionale e preventivo privato non sono lo stesso dato",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il [prezzario regionale dei lavori pubblici della Lombardia](https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/09-infrastrutture-trasporti-e-mobilit%C3%A0/01-acquisti-e-contratti-pubblici/02-prezzario-regionale-dei-lavori-pubblici/02-prezzario-regionale-dei-lavori-pubblici-infr/allegati/allegato-2026-unico/allegati-corretti/allegato-parte-1-analisi-prezzi-civile-urbanizzazione-difesa-suolo-agroforestale.pdf), nella documentazione dell’edizione 1/2026, distingue risorse materiali, risorse umane, risorse strumentali e opere compiute. È un riferimento metodologico utile anche per capire come non mescolare livelli diversi. Una risorsa materiale riguarda una componente; l'opera compiuta è una voce di lavorazione costruita con il proprio perimetro. La sigla, l'unità e la descrizione completa dicono quale prezzo stai leggendo, oltre alla cifra stampata accanto."
+          },
+          {
+            "type": "p",
+            "text": "Se usi una voce come riferimento, salva regione, edizione, codice e unità, e confronta dimensioni e impiego descritti. Non convertire una voce da metro quadrato di opera in un costo di laterizi consegnati senza conoscere l’analisi della voce. Non applicare automaticamente una percentuale stimata per separare la manodopera. Una voce diversa può servire a capire quali uscite mancano nel tuo foglio, ma non costituisce un preventivo applicabile al cantiere specifico."
+          },
+          {
+            "type": "p",
+            "text": "L’offerta privata dovrebbe identificare invece articolo, quantità acquistabile, luogo di consegna e durata delle condizioni. Una rilevazione di mercato che riporta solo il costo medio nazionale non risponde alla stessa domanda. Anche due negozi dello stesso distributore possono essere fonti diverse se il materiale parte da depositi differenti. Pubblicare o annotare il prezzo del tuo foglio senza la destinazione impedisce a chi legge di ripetere il confronto. Per consultare confronti editoriali su altre voci di lavoro, usa l’[Osservatorio prezzi](/prezzi/) mantenendo lo stesso controllo su perimetro e unità."
+          }
+        ]
+      },
+      {
+        "id": "richiesta",
+        "h2": "La richiesta da inviare a entrambi i fornitori",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Invia lo stesso prospetto di richiesta: codice o scheda tecnica richiesta, quantità prevista e eventuale quota sfusa, unità, indirizzo e punto di consegna, finestra proposta, numero di lotti, modalità e prezzo di trasporto, scarico, recupero bancali, validità, base imponibile e voci escluse. Chiedi il totale esplicito, non soltanto un prezzo in chat. Un preventivo che riporta i pezzi fatturati e i pezzi ordinabili elimina una delle ambiguità più costose prima del pagamento."
+          },
+          {
+            "type": "p",
+            "text": "Quando tornano le offerte, inserisci il prezzo per pezzo solo dopo aver verificato l’unità di fatturazione. Tutti i dati mancanti vanno segnati come non quotati, non come inclusi. Aggiungi in fondo il totale della fornitura e l’euro per metro quadrato netto; in una colonna vicina tieni l’uscita iniziale e le cauzioni. Se non riesci a portare i due preventivi allo stesso punto di resa, presenta al decisore l’incertezza anziché produrre comunque una classifica."
+          },
+          {
+            "type": "p",
+            "text": "Infine, salva la versione di ogni offerta con data. Se cambia la quantità in progetto, modifica solo quel parametro e verifica se hai attraversato un multiplo, se rimangono valide le consegne e se serve chiedere una nuova conferma. Il metodo evita di ricominciare da zero a ogni revisione e mostra subito quale condizione economica è cambiata. Dopo l'acquisto, l’eventuale confronto con la fattura può usare le stesse unità; la guida si ferma prima, alla decisione su quale fornitura ordinare."
+          },
+          {
+            "type": "p",
+            "text": "Su un prospetto condiviso, usa due righe distinte per «fuori offerta» e «non ancora chiarito». La prima dice che hai verificato un'esclusione, la seconda che non conosci ancora la risposta. Per esempio, un ritiro bancali espressamente escluso è diverso da una cauzione indicata senza istruzioni di rientro. Questa distinzione permette di telefonare al fornitore con una domanda precisa, senza trasformare ogni incertezza in un costo inventato. Data la risposta e conserva il nuovo documento assieme alla prima offerta."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Prezzo al pezzo o al metro quadrato?",
+        "a": "Registra entrambi: usa il prezzo al pezzo per il preventivo e il costo consegnato al metro quadrato netto per il confronto, separando la parete finita."
+      },
+      {
+        "q": "Le cauzioni vanno sommate?",
+        "a": "Nel piano di cassa sì. Nel costo a consuntivo separa la parte effettivamente recuperata dagli oneri non recuperabili."
+      }
+    ],
+    "related": [
+      "blocchi-termoisolanti-laterizi-guida",
+      "preventivo-cappotto-termico-voci-escluse"
+    ],
+    "tags": []
+  }
+]
