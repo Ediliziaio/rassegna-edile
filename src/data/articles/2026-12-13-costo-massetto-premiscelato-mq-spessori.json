@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "costo-massetto-premiscelato-mq-spessori",
+    "category": "costi",
+    "title": "Massetto premiscelato: quanto costa al m² quando cambia lo spessore",
+    "metaTitle": "Costo massetto premiscelato al m²: spessori e sacchi",
+    "metaDescription": "Calcola il costo del massetto premiscelato al m² con spessori diversi. Esempio su 48 m²: dai kg della scheda ai sacchi e al costo consegnato.",
+    "primaryKeyword": "costo massetto premiscelato al m²",
+    "answerBox": "Per stimare il costo del massetto premiscelato, moltiplica la superficie di ogni zona per lo spessore in centimetri, somma i risultati e applica il consumo della scheda tecnica. Converti i chilogrammi in sacchi, aggiungi il trasporto fino al punto concordato e dividi per i metri quadrati effettivi. Nell’esempio ipotetico di 48 m² a due spessori risultano 181 sacchi usando il consumo centrale e una scorta del 5%.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione",
+    "publishedAt": "2026-12-13T07:00:00+01:00",
+    "updatedAt": "2026-12-13T07:00:00+01:00",
+    "heroAlt": "Sacchi di premiscelato senza marchio e metro pieghevole in un interno in ristrutturazione (immagine illustrativa generata con IA).",
+    "sections": [
+      {
+        "id": "rilievo",
+        "h2": "Il dato decisivo è lo spessore di ciascuna zona",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per stimare il costo del massetto premiscelato al metro quadrato, comincia da una pianta con superficie e spessore per zona. Il risultato serve a dimensionare la fornitura, non a scegliere lo spessore tecnico del massetto. Lo spessore e la stratigrafia li conferma il tecnico incaricato; chi compra traduce quelle indicazioni in quantità ordinabili. Prima di chiudere il confronto, fatevi dire dove è misurata ciascuna quota e quale quota finale assume il rilievo. In una ristrutturazione due stanze sullo stesso piano possono richiedere quantità diverse per le differenze del supporto sottostante."
+          },
+          {
+            "type": "p",
+            "text": "Nel foglio usa una riga per ogni zona omogenea. Registra superficie netta, spessore di progetto, metodo di rilevamento, data e revisione della pianta. Una nicchia esclusa dal massetto non va nel denominatore; una soglia inclusa va attribuita una volta sola. Se una parte del fondo cambia quota lungo la stanza, chiedi che il tecnico la divida in fasce rappresentative oppure fornisca uno spessore medio per la singola zona sulla base delle misure. Fai verificare gli estremi: una media corretta come quantità non dimostra che ogni punto sia conforme al sistema previsto."
+          },
+          {
+            "type": "p",
+            "text": "Mantieni decimali e unità durante il rilievo. Moltiplicare metri quadrati per centimetri produce un indice espresso in metri quadrati moltiplicati per centimetri, ossia m² × cm; per ottenere metri cubi dividi quel numero per cento. Se usi invece una scheda con consumo espresso in kg per m² per cm, conserva direttamente l’indice in m² × cm. Le due strade possono convivere nello stesso foglio, ma la stessa conversione non va fatta due volte. Inserire 0,04 metri in una formula impostata per 4 centimetri riduce di cento volte il fabbisogno."
+          },
+          {
+            "type": "p",
+            "text": "Segna infine quali superfici sono confermate e quali si potranno misurare soltanto a demolizione terminata. Una zona non misurata resta in evidenza anche se l’offerta commerciale scade prima del sopralluogo. Chiedere oggi un prezzo a sacco con validità dichiarata, e confermare la quantità dopo il rilievo, può essere più utile che bloccare oggi un totale falsamente preciso. Fa eccezione un’offerta che fissa esplicitamente quantità, condizioni di variazione e possibilità di consegna nel giorno che serve."
+          }
+        ]
+      },
+      {
+        "id": "consumo",
+        "h2": "Dalla scheda tecnica ai chilogrammi: usa un intervallo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il consumo va preso dalla scheda del prodotto effettivamente offerto nella formulazione e nell’imballo disponibili per quella commessa. Per esempio, nella [scheda tecnica italiana di Topcem Pronto](https://cdnmedia.mapei.com/docs/librariesprovider2/products-documents/1_00209_topcem-pronto_it-it_d6d390f185d04b4b8a60309f3c9f10cf.pdf?sfvrsn=1cd05fc3_0) Mapei indica per Topcem Pronto un consumo di 18–20 kg per m² per cm in funzione del costipamento, con sacchi da 25 kg. È un riferimento concreto per capire l’unità, non una resa universale dei massetti. [Fassa Bortolo, per SC 420](https://www.fassabortolo.it/product/sc-420/), indica invece una fornitura in sacchi di circa 25 kg e rimanda alla scheda tecnica per le prestazioni. Un peso di confezione simile non basta per trasferire la resa da un prodotto all’altro."
+          },
+          {
+            "type": "p",
+            "text": "Leggi il nome completo nel preventivo. Un legante per realizzare un massetto, un premiscelato a cui aggiungere acqua e una lisciatura utilizzata come strato sottile possono essere descritti in modo sbrigativo come prodotti per fondi. Se cambia la funzione della voce, cambiano i passaggi da quotare e il confronto per sacco non regge. Verifica inoltre la revisione della scheda e controlla che il codice prodotto sia quello confermato dal fornitore: il prospetto può riportare la descrizione commerciale senza precisare il formato o usare un’unità fatturata diversa da quella di confezione."
+          },
+          {
+            "type": "p",
+            "text": "Con un intervallo tecnico disponibile calcola almeno tre scenari e indica perché scegli quello su cui impegnare l’ordine. Il punto medio è utile per discutere un preventivo, ma non dà una garanzia sulla resa. Gli estremi mostrano invece quanto può essere grande la differenza di spesa se il consumo effettivo si avvicina al limite alto o basso. Se il fornitore propone una seconda consegna, chiedi costo e tempo della piccola integrazione prima di scegliere una quantità prudente o un ordine iniziale più contenuto."
+          },
+          {
+            "type": "p",
+            "text": "Tieni separati scorta, tolleranza del rilievo e intervallo di consumo. Se l’offerta fornisce già una quantità di riserva non è necessario moltiplicare automaticamente per un altro coefficiente indistinto. Scrivi quale incertezza copre ogni margine. Una scorta esplicita per movimentazione o residui, ad esempio, non sostituisce una verifica delle quote del sottofondo. Un imprevisto di spessore in un’intera stanza può valere più del margine aggiunto per danneggiamenti o piccoli scarti."
+          }
+        ]
+      },
+      {
+        "id": "esempio",
+        "h2": "Esempio ipotetico: 48 m² e due spessori",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Supponiamo che il rilievo confermato indichi 31 m² a 4 cm e 17 m² a 6 cm. Il primo ambiente assorbe 124 m² × cm e il secondo 102; l’indice totale è 226 m² × cm, equivalente a 2,26 m³. Lo spessore medio ponderato è circa 4,71 cm, mentre la media semplice dei due spessori sarebbe 5 cm. Quest’ultima produce per 48 m² un indice di 240, cioè 14 m² × cm in più senza che il rilievo sia cambiato. Nel confronto commerciale quella differenza potrebbe sembrare maggiore consumo del prodotto quando è solo un errore nel modo di fare la media."
+          },
+          {
+            "type": "p",
+            "text": "Usiamo per l’esempio un sacco da 25 kg e lo scenario intermedio di 19 kg per m² per cm. Il fabbisogno teorico secco è 226 × 19 = 4.294 kg. Aggiungiamo il 5% come ipotesi esplicita di riserva logistica, non come regola tecnica generale: 4.508,70 kg. Dividiamo per 25 e arrotondiamo per eccesso una volta alla fine, ottenendo 181 sacchi, equivalenti a 4.525 kg di prodotto imballato. Lo stesso prodotto e lo stesso lotto servono entrambe le zone nell’esempio; se esistono prodotti incompatibili o voci diverse, ciascun gruppo va calcolato e arrotondato separatamente."
+          },
+          {
+            "type": "p",
+            "text": "Agli estremi, con consumo di 18 il conto passa da 4.068 kg teorici a 4.271,40 con la riserva, quindi 171 sacchi. Con consumo di 20 passa da 4.520 kg a 4.746, quindi 190 sacchi. Il prospetto di approvvigionamento mostra così una forchetta di diciannove sacchi. Se il limite di peso del mezzo o la disponibilità a magazzino cambiano al passaggio da una quantità all’altra, la forchetta coinvolge anche il piano di consegna. Per questo motivo riportare soltanto il numero di sacchi dello scenario medio dà un quadro economico incompleto."
+          },
+          {
+            "type": "p",
+            "text": "Ora aggiungiamo un dubbio del rilievo: negli ultimi 17 m² emerge, prima dell’ordine, un centimetro in più confermato dal tecnico. L’indice passa a 243 m² × cm. Con consumo 19 e riserva 5% il conto sale a 4.847,85 kg, ossia 194 sacchi. Sono tredici in più rispetto ai 181 originali. Se il dato cambia dopo la prima consegna, la stessa differenza assume il costo della piccola integrazione, eventualmente un secondo trasporto e un nuovo appuntamento di scarico. Questo è un rischio da mettere a budget, non un’indicazione di eseguire il massetto a una quota diversa."
+          }
+        ]
+      },
+      {
+        "id": "preventivi",
+        "h2": "Preventivo al sacco e preventivo al piano, due perimetri distinti",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Immaginiamo che entrambi i rivenditori quotino lo stesso prodotto da 25 kg, con prezzi fittizi al netto dell’IVA e nessuna cauzione. Il primo chiede 5,80 € al sacco e 90 € per consegnare a bordo strada; il secondo chiede 6,05 € al sacco e 25 € per lo stesso punto di consegna. Per 181 sacchi il primo totale è 1.139,80 €, il secondo 1.120,05 €. Dividendo per i 48 m² effettivamente lavorati otteniamo rispettivamente 23,75 €/m² e 23,33 €/m² circa, materiale consegnato a bordo strada. Non sono prezzi di mercato né includono posa e manodopera."
+          },
+          {
+            "type": "p",
+            "text": "Supponiamo ora che nessuna delle squadre possa prendere il materiale a bordo strada, e che entrambi i fornitori offrano un servizio separato di movimentazione fino allo stesso punto di deposito autorizzato: 65 € col primo, 120 € col secondo. I totali comparabili diventano 1.204,80 € e 1.240,05 €, pari a circa 25,10 €/m² e 25,83 €/m². Il risultato cambia proprio perché abbiamo aggiunto un servizio identico nel perimetro di entrambe le offerte. Questa voce potrebbe a sua volta richiedere conferma dopo la verifica della portata, degli accessi e delle regole del sito; il solo preventivo non è un via libera per movimentare o accumulare materiale."
+          },
+          {
+            "type": "p",
+            "text": "Fai indicare il punto di consegna con poche parole verificabili: deposito del rivenditore, bordo strada, area concordata al piano terra o punto di stoccaggio autorizzato. Chiedi se la tariffa presuppone che il mezzo trovi il passaggio libero, se comprende tempi di attesa e se il servizio può essere eseguito nella fascia richiesta. Se la movimentazione è a carico tuo, esplicita chi la pianifica e stimane il costo sullo stesso perimetro. Una riga di scarico può anche essere materialmente assente perché l’offerta presume un ritiro: la casella vuota non vale zero."
+          },
+          {
+            "type": "p",
+            "text": "Stabilisci inoltre il denominatore che il preventivo deve mostrare. Il materiale consegnato per 48 m² è una cosa; i metri quadrati che l’impresa contabilizza nella propria offerta di posa possono seguire un diverso elenco di lavorazioni e misure. Non sommare due costi espressi in €/m² finché non hai verificato che descrivano la stessa estensione e che nessuna prestazione sia ripetuta. Tradurre l’offerta prima in un totale per la commessa e poi in valore unitario aiuta a individuare questo errore prima dell’ordine."
+          }
+        ]
+      },
+      {
+        "id": "integrazione",
+        "h2": "Quanto costa sbagliare di pochi sacchi",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Nel caso di prima, la variazione a 194 sacchi vale 13 × 5,80 = 75,40 € di solo materiale presso il primo rivenditore. Se il supplemento comporta altri 45 € di consegna, il costo marginale dell’integrazione è 120,40 € prima di eventuale movimentazione e imposte. Se la quantità corretta viene confermata prima del primo viaggio e quel viaggio ha davvero capienza, il costo di trasporto aggiuntivo potrebbe invece essere zero. Sono condizioni da confrontare; non aggiungere al bilancio il secondo trasporto se è già compreso o non si verifica."
+          },
+          {
+            "type": "p",
+            "text": "Anche ordinare troppo costa. Prima di usare un prezzo unitario come criterio guida, calcola l’esborso per tutti i sacchi che il rivenditore fatturerà. Tratta l’eventuale riaccredito come uno scenario a parte finché non sono confermati l’integrità degli imballi, le scadenze di restituzione, il trasporto di ritorno e il valore del riaccredito. Per strumenti o mezzi condivisi con altre lavorazioni annota la quota imputata a questa fornitura, così il confronto non attribuisce l’intero onere del cantiere a un solo materiale."
+          },
+          {
+            "type": "p",
+            "text": "Un metodo rapido consiste nel chiedere un prezzo valido per 171, 181 e 190 sacchi nelle stesse condizioni di consegna e una quotazione separata per tredici sacchi a integrazione. La risposta mostra se c’è una soglia di trasporto, una quantità che richiede due viaggi o una disponibilità che cambia nel giorno previsto. Valuta il rischio operativo insieme alla differenza economica: se l’integrazione richiede una nuova finestra di accesso difficilmente ottenibile, risparmiare pochi euro sul primo ordine può ridurre la flessibilità della squadra. Se invece la disponibilità è confermata e il deposito non può accogliere tutto, suddividere può essere sensato."
+          },
+          {
+            "type": "p",
+            "text": "Confronta anche i tempi sulla base di date, senza trasferire automaticamente al programma lavori le indicazioni di una scheda tecnica. La preparazione effettiva del supporto e le condizioni del cantiere sono temi di direzione tecnica. Chi acquista può però registrare quando il fornitore garantisce la disponibilità, la validità del prezzo, l’eventuale data alternativa e il costo dell’attesa. Tenere questi dati nello stesso foglio consente di spiegare perché una proposta è stata scelta anche quando il suo costo unitario non è il minimo."
+          }
+        ]
+      },
+      {
+        "id": "ordine",
+        "h2": "Una scheda di acquisto controllabile fino al consuntivo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Nella richiesta commerciale indica le quantità alternative, il formato imballo e la destinazione precisa. Specifica che si sta quotando la fornitura di materiale e separa le opzioni di trasporto, scarico e movimentazione. Chiedi di confermare la scheda tecnica applicabile e se il prezzo indicato include tutte le voci previste o ha un minimo d’ordine. Riporta a parte l’IVA, la cauzione rimborsabile se presente e le esclusioni che devono essere coperte dall’impresa. Per le voci non confermate usa una dicitura esplicita, senza tradurle in zero nella tabella."
+          },
+          {
+            "type": "p",
+            "text": "Nel confronto con un prezzario regionale, leggi la descrizione completa prima di importare il numero. Una voce per materiale può avere unità, condizione di fornitura e formulazione diverse da quelle del preventivo. Una voce di lavorazione può comprendere manodopera o altri elementi che il rivenditore non offre. Usa il prezzario come riferimento di inquadramento se data, area e descrizione sono pertinenti; conserva comunque il preventivo datato per la decisione di acquisto. Non ricavare uno sconto percentuale dividendo una fornitura netta per un’opera composta che include prestazioni differenti."
+          },
+          {
+            "type": "p",
+            "text": "Alla consegna registra i sacchi ricevuti e riconcilia prezzo, trasporto e movimentazione con le conferme. A chiusura confronta quantità arrivate, eventualmente rese, rimaste disponibili e impiegate. Se hai registrato più materiale del previsto, prima di attribuirlo a una resa peggiore verifica che il perimetro costruito coincida col rilievo, che la quantità relativa all’altra commessa non sia stata inclusa e che le note di resa siano state registrate. Una consegna cumulativa non dovrebbe apparire come consumo integrale di una singola zona se parte dei sacchi è rimasta in deposito."
+          },
+          {
+            "type": "p",
+            "text": "La scheda finale dovrebbe permettere a un collega che non ha partecipato al sopralluogo di ricostruire numero di sacchi, costo consegnato e differenza rispetto alla stima, senza cercare una conversazione privata. Bastano la revisione delle misure, la scheda del premiscelato, l’ipotesi di scorta, il preventivo comparabile e i documenti ricevuti. A quel punto decidi se affinare per il prossimo cantiere il fattore di consumo, il rilievo preventivo oppure la logistica: agire su tutto assieme nasconderebbe quale ipotesi ha effettivamente causato lo scostamento."
+          },
+          {
+            "type": "p",
+            "text": "Prima di inviare la richiesta può bastare un controllo incrociato in coppia: chi legge la pianta indica due zone a campione, chi controlla verifica se le superfici nette e gli spessori riportati nel foglio coincidono con la revisione più recente. Fate poi una verifica al contrario: partite dai sacchi offerti, risalite ai chili e calcolate a quanti metri quadrati corrispondono alle quote di progetto. Se i due conti divergono, chiedete al fornitore su quale ipotesi è costruita la differenza. È un modo pratico per intercettare una confezione diversa prima che arrivi il DDT."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Come calcolo i sacchi di massetto con spessori diversi?",
+        "a": "Somma superficie × spessore per ogni zona, applica il consumo della scheda del prodotto e dividi per il peso del sacco. Arrotonda per eccesso solo alla fine se acquisti una sola tipologia."
+      },
+      {
+        "q": "Il costo del massetto in sacchi include anche la posa?",
+        "a": "Non automaticamente: un preventivo di fornitura comprende soltanto le voci indicate. Per confrontarlo con un’offerta di posa separa materiale, trasporto, movimentazione e lavorazione."
+      }
+    ],
+    "related": [
+      "costo-forati-laterizio-consegnati-pallet-sfuso",
+      "preventivo-cappotto-termico-voci-escluse",
+      "ristrutturare-casa-da-dove-iniziare"
+    ],
+    "tags": []
+  }
+]
