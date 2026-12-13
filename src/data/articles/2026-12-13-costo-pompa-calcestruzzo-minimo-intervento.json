@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "costo-pompa-calcestruzzo-minimo-intervento",
+    "category": "costi",
+    "title": "Costo della pompa per calcestruzzo: come leggere il minimo per intervento",
+    "metaTitle": "Costo pompa calcestruzzo: minimo e prezzo al m³",
+    "metaDescription": "Come confrontare due preventivi per il pompaggio del calcestruzzo: uscita, quota al m³, minimo fatturabile, attese ed esempio su un getto da 5 m³.",
+    "primaryKeyword": "costo pompa calcestruzzo minimo intervento",
+    "answerBox": "Per trovare il costo della pompa, parti dal diritto di intervento e dalla quota sui metri cubi pompati. Applica il minimo come indicato dal fornitore, poi somma solo gli extra esclusi. In un esempio ipotetico, fisso di 180 euro più 9 euro per ciascuno dei 5 m³ fa 225 euro; con un minimo di 260 euro il totale fatturato è 260 euro, cioè 52 €/m³.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione",
+    "publishedAt": "2026-12-13T15:00:00+01:00",
+    "updatedAt": "2026-12-13T15:00:00+01:00",
+    "heroAlt": "Mezzi per consegna e pompaggio del calcestruzzo in un cantiere urbano (immagine illustrativa generata con IA).",
+    "sections": [
+      {
+        "id": "totale",
+        "h2": "La tariffa al metro cubo non è il costo dell’intervento",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per confrontare il costo della pompa per calcestruzzo, separa quattro numeri: il diritto di intervento, la quota sui metri cubi pompati, l’eventuale minimo fatturabile e le voci extra. Se il minimo assorbe fisso e quota variabile, confronta la loro somma con la soglia e prendi il valore maggiore. Solo se il preventivo lo dice sommi altre spese dopo questo passaggio. Per un piccolo getto il costo medio della pompa al metro cubo può essere molto più alto della tariffa variabile stampata nel listino."
+          },
+          {
+            "type": "p",
+            "text": "Un preventivo può chiamare «uscita», «piazzamento» o «intervento» la cifra dovuta per portare il mezzo e predisporre il servizio. Non fermarti all’etichetta: chiedi quale attività copre, quante ore o quale operatore comprende e quando viene applicata una seconda volta. Se un’uscita è già compresa nella tariffa minima, aggiungerla nuovamente raddoppia un costo. Se è dichiarata fuori dal minimo, invece, ometterla fa sembrare più economica un’offerta che a consuntivo non lo è."
+          },
+          {
+            "type": "p",
+            "text": "Non mescolare nel costo della pompa la miscela, il trasporto in autobetoniera e il lavoro di chi esegue il getto. Se il fornitore presenta una soluzione unica, chiedi un totale per lo stesso perimetro alle due aziende e l’indicazione delle esclusioni. Se in una proposta il trasporto copre anche il secondo carico e nell’altra no, il solo confronto del pompaggio non basta per assegnare la fornitura. Conserva nel foglio sia il totale omogeneo sia il dettaglio delle singole voci."
+          },
+          {
+            "type": "p",
+            "text": "Serve anche una definizione condivisa di metro cubo fatturabile. Il volume stimato dal tecnico, quello ordinato alla centrale, quello consegnato e quello addebitato per il pompaggio non sono per forza identici. Le differenze possono dipendere dalla regola commerciale, dal frazionamento delle consegne o da quantità non utilizzate. Chiedi quale documento governa ogni misurazione e come si gestisce un reso. Dividere per il volume nominale di progetto senza dichiararlo è poco utile: il lettore scambia una stima per il prezzo contrattuale."
+          }
+        ]
+      },
+      {
+        "id": "fonti",
+        "h2": "Due listini mostrano perché bisogna leggere la formula",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il [listino 2026 di Calcestruzzi Scaligera](https://www.calcestruzziscaligera.it/wp-content/uploads/2026/03/Listino-prezzi-2026.pdf#page=3) distingue nel capitolo dedicato alla pompa la voce per l’intervento, la quota per volume pompato, lo spostamento in cantiere e la tubazione aggiunta. Le ultime due voci non hanno la stessa unità: una si legge per evento, l’altra per metro lineare. È un esempio documentato di struttura tariffaria, non un prezzo medio e non un’offerta che vale in qualunque zona. Il preventivo scritto stabilisce che cosa si applica davvero al lavoro in esame."
+          },
+          {
+            "type": "p",
+            "text": "Il [listino 2026 di Beton Eisack](https://www.beton-eisack.it/Downloads%20PDF/IT/Prezzi%2C%20Cond.%20Generali%2C%20Codice%20Etico%2C%20Missione/Beton%20Eisackl%20PRL%202026%20IT%20v2.pdf#page=10) mostra per la betonpompa un intervento, una quota per volume, scaglioni di quantità e una tariffa minima che opera se la somma non la supera. Il documento elenca separatamente vari supplementi e specifica caratteristiche dei mezzi. Non trasferire al tuo cantiere né le cifre né la capacità di un mezzo indicato nel listino. L’informazione utile qui è che perfino due formule commerciali apparentemente uguali possono calcolare diversamente le soglie."
+          },
+          {
+            "type": "p",
+            "text": "Quando compare uno scaglione, chiedi se il prezzo inferiore vale solo per i metri cubi eccedenti o per tutta la quantità una volta superato il limite. Fai riportare nel preventivo un totale calcolato sulla tua quantità prevista e, se possibile, un secondo totale su una quantità più alta. Questa verifica costa poco e rende visibile il criterio senza interpretare una tabella frettolosamente. Se il fornitore applica contemporaneamente una tariffa minima e scaglioni, chiedi anche in quale ordine esegue i calcoli."
+          },
+          {
+            "type": "p",
+            "text": "Non confondere il listino del servizio con il prezzo di una lavorazione finita nel computo. Una voce di prezzario regionale e una proposta commerciale rispondono a domande diverse; per confrontarle occorre leggere quali risorse, prestazioni e condizioni sono comprese nella singola voce. Qui si misura il servizio di pompaggio, non si valuta la corretta composizione del calcestruzzo, la progettazione o l’idoneità di una procedura esecutiva. Per il quadro di mercato e le distinzioni sulle voci, consulta anche l’[osservatorio prezzi di Rassegna Edile](/prezzi/)."
+          }
+        ]
+      },
+      {
+        "id": "esempio",
+        "h2": "Due preventivi ipotetici su cinque metri cubi",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Immagina un getto con cinque metri cubi e due preventivi per un intervento ugualmente praticabile, verificato con i fornitori. Tutti gli importi di questo esercizio sono inventati, al netto dell’IVA e riferiti alla sola pompa; non descrivono prezzi osservati in un territorio. La miscela, la consegna, il personale di posa e gli eventuali oneri del cantiere sono fuori dal confronto. Nel primo scenario non servono tubazioni aggiuntive, non si prevedono ritardi e l’intervento avviene in una sola uscita."
+          },
+          {
+            "type": "p",
+            "text": "Nell’offerta A il fisso è di 180 euro, la quota è di 9 euro al metro cubo e il minimo è di 260 euro, che sostituisce la somma quando quest’ultima è inferiore alla soglia. Su cinque metri cubi, 180 più 45 fa 225: si fatturano 260 euro, non 485. Il costo medio della pompa è dunque 52 euro per metro cubo, benché la quota variabile sia di soli 9. I 35 euro di differenza derivano dalla clausola di minimo, non da maggiore quantità consegnata."
+          },
+          {
+            "type": "p",
+            "text": "Nell’offerta B il fisso è di 240 euro, la quota è di 6 euro al metro cubo e non c’è un minimo aggiuntivo. Su cinque metri cubi il totale è 270 euro, ossia 54 euro al metro cubo. A è più economica di 10 euro nonostante esponga una quota variabile di 3 euro al metro cubo più alta. La differenza è troppo piccola per trascurare un’esclusione: basta un extra di 15 euro a carico della sola A perché B diventi più conveniente di 5 euro."
+          },
+          {
+            "type": "p",
+            "text": "Con dieci metri cubi, ipotizzando ancora un unico intervento autorizzato alle stesse condizioni e contando il volume complessivo pompato, A costa 270 euro e B ne costa 300. Il minimo di A non opera più perché 180 più 90 supera 260. Il caso non presuppone che un singolo mezzo trasporti dieci metri cubi: la logistica deve essere confermata e può cambiare del tutto il confronto. Scrivere questa ipotesi accanto al totale evita che una simulazione venga interpretata come un programma di consegna."
+          },
+          {
+            "type": "p",
+            "text": "Fai un’ultima prova di sensibilità senza cambiare il volume. Nel caso da cinque metri cubi, se l’offerta A applica un supplemento concordato di 64 euro per un’attesa oltre la franchigia e la B include quel periodo nell’intervento, i totali passano a 324 e 270 euro. L’attesa è parte del rischio economico, non un dettaglio da considerare solo dopo. Non supporre però che una franchigia si applichi automaticamente: servono l’orario di partenza del conteggio e la regola di arrotondamento dichiarati per iscritto."
+          }
+        ]
+      },
+      {
+        "id": "logistica",
+        "h2": "Prima della conferma, identifica le tre condizioni che cambiano il costo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La prima condizione è il punto di arrivo effettivo. Fornisci al servizio di pompaggio indirizzo, informazioni sul percorso e una planimetria o fotografie che consentano di riconoscere ingresso, punto di stazionamento e area del getto. Chiedi al fornitore di confermare la fattibilità e il tipo di intervento sulla base di quei dati. Non ricavare da solo la scelta della macchina dalla lunghezza nominale del braccio. Distanza in pianta, ostacoli e possibilità di posizionamento non sono sostituibili con un unico numero letto in un catalogo."
+          },
+          {
+            "type": "p",
+            "text": "La seconda condizione è l’ordine delle persone e dei mezzi. Chi conferma che il cantiere è pronto? Chi avvisa la centrale se una fase slitta? A quale orario devono trovarsi sul posto pompa, autobetoniera e squadra? Le risposte non autorizzano manovre o improvvisazioni: servono a ottenere una finestra di consegna verificabile e a stabilire che cosa accade se le finestre non coincidono. Annota anche la procedura di rinvio e chiedi se l’annullamento dopo una certa ora comporta un costo."
+          },
+          {
+            "type": "p",
+            "text": "La terza condizione è il numero di piazzamenti o interventi. Una seconda zona può richiedere soltanto una movimentazione ammessa, oppure un turno distinto con un’altra uscita. In un preventivo una riga di spostamento può avere un prezzo autonomo; in un altro il nuovo appuntamento ricomincia dal minimo. Fai descrivere entrambi i punti nella stessa richiesta. Se la decisione dipende da un accesso non ancora verificato, richiedi due totali condizionati invece di firmarne uno con una generica nota «eventuali extra»."
+          },
+          {
+            "type": "p",
+            "text": "Conserva una conferma del referente che può accettare un extra e del modo in cui l’accettazione viene registrata. Un operatore sul posto può segnalare un problema ma non necessariamente ha l’autorità commerciale per approvare una variazione. Le decisioni operative e di sicurezza spettano a chi ne è responsabile; un costo più basso non giustifica un assetto non confermato. Scrivere a chi rivolgersi in caso di variazione riduce il rischio che le persone scoprano soltanto in fattura che due interventi erano stati intesi in modo diverso."
+          }
+        ]
+      },
+      {
+        "id": "documenti",
+        "h2": "Come leggere preventivo, documento di consegna e fattura",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prepara un foglio con righe distinte per miscela, consegna, diritto di intervento, quota pompata, minimo, attese e altre voci espressamente previste. Accanto a ogni riga riporta l’unità, la quantità e il riferimento alla conferma ricevuta. Inserisci il minimo come condizione di calcolo e non come una riga positiva aggiunta indiscriminatamente. Metti IVA e totale finale in campi separati: se confronti una proposta al netto e una al lordo, l’ordine dei prezzi perde ogni significato."
+          },
+          {
+            "type": "p",
+            "text": "Il giorno della consegna associa alla stessa commessa il riferimento dell’ordine, l’orario e i documenti del servizio o delle consegne. Non dare per scontato che l’ora di emissione del documento coincida con l’inizio dell’attesa: è il preventivo a definire da quale evento parte il conteggio. Le registrazioni utili possono essere semplici, purché siano concordate. Se approvi un extra dopo una variazione, conserva insieme motivo, quantità, prezzo applicabile e conferma della persona autorizzata."
+          },
+          {
+            "type": "p",
+            "text": "Al ricevimento della fattura fai una verifica mirata: confronta i metri cubi addebitati con il documento previsto dal contratto, il numero degli interventi con il calendario reale e gli extra con le conferme. Non basta constatare che il totale è vicino a quanto preventivato: due righe sbagliate in direzioni opposte si possono compensare. Se un importo non si spiega, chiedi un chiarimento puntuale indicando data e voce senza modificare il quantitativo tecnico del lavoro a posteriori per far quadrare il conto."
+          },
+          {
+            "type": "p",
+            "text": "Una distinzione utile è fra costo medio e costo di un metro cubo aggiuntivo nello stesso intervento. Nell’esempio A, salire da cinque a sei metri cubi lascia invariato il servizio della pompa a 260 euro se tutto il resto rimane identico: 180 più 54 resta sotto il minimo. Questo non significa che il materiale aggiuntivo sia gratuito, né che convenga ordinare un volume inutile. Misura il volume con chi lo deve confermare e applica il prezzo all’ordine reale. La simulazione serve solo a leggere l’effetto della soglia."
+          }
+        ]
+      },
+      {
+        "id": "decisione",
+        "h2": "Cosa scrivere nell’ordine prima di dire sì",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Una richiesta chiara può essere breve: «Preventivo per un intervento, volume stimato da confermare, accesso e punto di stazionamento concordati. Indicare il totale del solo pompaggio, la formula del minimo, l’unità dei supplementi e il costo in caso di ritardo, spostamento o secondo intervento». Se il fornitore offre anche trasporto e miscela, chiedi una cifra unica consegnata e il riepilogo delle componenti. Il valore della richiesta è far emergere le differenze prima della prenotazione, non imporre una formula al fornitore."
+          },
+          {
+            "type": "p",
+            "text": "Se ricevi soltanto un prezzo al metro cubo, non trattarlo come totale. Chiedi se resta valido sul volume stimato, se è applicabile all’unico intervento e quale somma minima potrebbe apparire in fattura. Se invece ricevi un prezzo unico, chiedi quali quantità e tempi copre. In entrambi i casi conta la stessa cosa: poter rifare il calcolo con il preventivo in mano e capire quali fatti del cantiere lo farebbero cambiare. Così un prezzo più alto, ma completo, può risultare la proposta meno incerta."
+          },
+          {
+            "type": "p",
+            "text": "Per un ordine imminente, assegna a ogni dubbio un responsabile e una scadenza. La scelta non si chiude mentre restano aperti la fattibilità del piazzamento o il criterio con cui verrà fatturato un secondo intervento. Quando entrambi sono chiariti, confronta le cifre per il caso base, una situazione di ritardo plausibile e l’eventuale rinvio. La proposta migliore è quella che copre lo stesso lavoro, con costi riconducibili a condizioni verificabili e una ripartizione chiara delle attività."
+          }
+        ]
+      },
+      {
+        "id": "confronto",
+        "h2": "Il controllo finale, quando le offerte non rispondono alla stessa domanda",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quando una proposta arriva da chi fornisce sia il calcestruzzo sia la pompa e l’altra da due imprese separate, valuta non soltanto il prezzo ma anche chi risponde del coordinamento. Con un unico fornitore può esserci una sola conferma degli orari; con due, chiedi che le finestre e i riferimenti concordino. Non attribuire automaticamente un vantaggio economico a una struttura o all’altra. Se il costo di una seconda uscita dipende da chi provoca il rinvio, la regola va scritta nello stesso foglio in cui confronti le cifre."
+          },
+          {
+            "type": "p",
+            "text": "Puoi annotare tre importi per ogni proposta: totale certo alle condizioni concordate, totale in un caso plausibile ma non garantito e importo ancora da chiedere. Non sostituire l’ultimo con zero: una voce senza prezzo è un’incognita, non uno sconto. Se il dubbio riguarda il trasporto, consulta anche la [guida ai costi di consegna materiali in cantiere](/costi/consegna-materiali-cantiere-costi-servizi/). L’eventuale differenza tra un preventivo oggi e il consuntivo di domani sarà più facile da spiegare se tutti hanno visto le stesse ipotesi prima di confermare l’ordine."
+          },
+          {
+            "type": "p",
+            "text": "Infine registra la validità della proposta e la data in cui hai confrontato le condizioni. Un preventivo scaduto può aiutare a capire il metodo di calcolo, ma non dimostra l’importo che pagherai per una consegna futura. Quando cambia una condizione, chiedi soltanto il ricalcolo delle righe coinvolte e conserva traccia di entrambe le versioni. Anche a distanza di settimane potrai distinguere un supplemento concordato da una voce che non era mai stata quotata."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Il prezzo al metro cubo comprende sempre l’uscita della pompa?",
+        "a": "No. Chiedi se il fisso di intervento, il minimo e le eventuali attese sono inclusi nella cifra o calcolati a parte."
+      },
+      {
+        "q": "Il minimo della pompa si somma sempre alla quota a volume?",
+        "a": "No. Se il contratto lo definisce come soglia che assorbe fisso e volume, confronta il totale ordinario con il minimo e prendi il maggiore."
+      }
+    ],
+    "related": [
+      "consegna-materiali-cantiere-costi-servizi",
+      "costo-forati-laterizio-consegnati-pallet-sfuso",
+      "costo-massetto-premiscelato-mq-spessori"
+    ],
+    "tags": []
+  }
+]
