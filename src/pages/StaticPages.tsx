@@ -97,7 +97,7 @@ const pages: Record<string, PageDef> = {
           <h2 className="font-display mb-3 mt-8 text-2xl font-bold text-primary">Correzioni e segnalazioni</h2>
           <p>
             Se trovi un dato inesatto o superato, scrivi a{" "}
-            <strong>redazione@rassegnaedile.it</strong>: le correzioni sostanziali
+            <a className="font-semibold underline" href="mailto:redazione@rassegnaedile.it">redazione@rassegnaedile.it</a>: le correzioni sostanziali
             vengono applicate all'articolo e la data di aggiornamento cambia di
             conseguenza, così resta visibile quando un contenuto è stato rivisto.
           </p>
@@ -122,14 +122,14 @@ const pages: Record<string, PageDef> = {
         <>
           <p>
             Per segnalazioni, correzioni e comunicati stampa:{" "}
-            <strong>redazione@rassegnaedile.it</strong>
+            <a className="font-semibold underline" href="mailto:redazione@rassegnaedile.it">redazione@rassegnaedile.it</a>
           </p>
           <p>
             Per proposte commerciali e pubblicità:{" "}
-            <strong>advertising@rassegnaedile.it</strong>
+            <a className="font-semibold underline" href="mailto:advertising@rassegnaedile.it">advertising@rassegnaedile.it</a>
           </p>
           <p>
-            Per assistenza ai lettori: <strong>info@rassegnaedile.it</strong>
+            Per assistenza ai lettori: <a className="font-semibold underline" href="mailto:info@rassegnaedile.it">info@rassegnaedile.it</a>
           </p>
           <p>
             Rispondiamo in genere entro 2 giorni lavorativi. Per la
@@ -176,7 +176,7 @@ const pages: Record<string, PageDef> = {
           <p>
             Tutti gli slot sono serviti con dimensioni riservate per non
             penalizzare la velocità delle pagine. Per il media kit completo e
-            le tariffe: <strong>advertising@rassegnaedile.it</strong>
+            le tariffe: <a className="font-semibold underline" href="mailto:advertising@rassegnaedile.it">advertising@rassegnaedile.it</a>
           </p>
         </>
       ),

@@ -108,6 +108,11 @@ export default function ArticlePage() {
             </div>
 
             {/* Costi documentati: il tratto distintivo della testata */}
+            {article.slug === "case-prefabbricate-prezzi-guida" && (<aside className="my-7 border-l-4 border-current pl-5 py-2" aria-labelledby="esempio-operativo">
+              <h2 id="esempio-operativo" className="text-2xl font-bold leading-tight">Casa prefabbricata da 120 m², la prova sul preventivo</h2>
+              <p className="my-4 leading-relaxed">Esempio di calcolo con importi ipotetici, al netto IVA e senza terreno. Se il prezzo è 1.500 €/m² su 120 m² lordi, la casa costa 180.000 €. Aggiungi 22.000 € per le fondazioni, 6.000 € per gli allacci e 12.000 € per le prestazioni tecniche solo se esclusi. Il totale parziale è 220.000 €.</p><p className="my-4 leading-relaxed">Chiedi la superficie usata per il prezzo. Se dai disegni risultano 100 m² utili, quei 220.000 € equivalgono a 2.200 € per metro utile. Per confrontare un secondo fornitore usa la stessa superficie e controlla trasporto, gru, sistemazioni esterne e imposte prima di stimare il budget finale.</p>
+              <a className="font-semibold underline underline-offset-4" href="/costi/preventivo-corpo-misura-confronto-costi/">Confronta le voci a corpo e a misura</a>
+            </aside>)}
             <CostBox slug={article.slug} />
 
             {/* Byline E-E-A-T */}
