@@ -1,0 +1,171 @@
+[
+  {
+    "slug": "costo-lastre-cartongesso-formato-consegna",
+    "category": "costi",
+    "title": "Cartongesso: quanto incide il formato sul costo delle lastre consegnate?",
+    "metaTitle": "Costo lastre di cartongesso: formato e consegna",
+    "metaDescription": "Confronta lastre di cartongesso da 2 e 2,8 m: da piano di taglio e pezzi interi al costo consegnato per m² di rivestimento, con un caso simulato.",
+    "primaryKeyword": "costo lastre cartongesso formato",
+    "answerBox": "Per confrontare il costo delle lastre, calcola quanti pezzi interi servono per ciascun formato con il piano di taglio approvato. Aggiungi la consegna e dividi per gli stessi metri quadrati netti da rivestire. Nel caso simulato, la lastra lunga costa meno per metro quadrato nominale, ma l’ordine corto costa 212,40 euro consegnato contro 234,80.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione",
+    "publishedAt": "2026-12-14T07:00:00+01:00",
+    "updatedAt": "2026-12-14T07:00:00+01:00",
+    "heroAlt": "Due pile di lastre di cartongesso senza marchio, con un metro e un ritaglio di lastra in un deposito (immagine illustrativa generata con IA).",
+    "sections": [
+      {
+        "id": "confronto-1",
+        "h2": "Prima scegli il metro quadrato che stai contando",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Nel preventivo del cartongesso la superficie di parete, la superficie da rivestire e la superficie di lastra comprata non coincidono. Una parete lunga 7,20 metri e alta 2,65 misura 19,08 metri quadrati sul piano della parete. Con una lastra per ciascun lato, senza aperture, servono 38,16 metri quadrati di rivestimento netto. I metri quadrati fatturati arrivano invece dai pezzi interi disponibili e dal piano di taglio. Chiedere al rivenditore il solo prezzo al metro quadrato, senza il numero di pezzi che finirà sul documento di consegna, lascia fuori proprio il passaggio in cui due formati possono divergere."
+          },
+          {
+            "type": "p",
+            "text": "Stabilisci anche se stai facendo il confronto per una singola parete o per tutte le pareti del cantiere. Un ritaglio da quindici centimetri che non serve nel primo locale può tornare utile in un altro punto solo se coincide con un pezzo realmente previsto, se i bordi sono compatibili e se il materiale rimane integro fino all’uso. Se lo accrediti prima di avere una destinazione, riduci il costo su carta, non quello dell’acquisto. Per un ordine cumulativo conviene tenere separati i pezzi attribuiti a ciascun vano e i pezzi interi di scorta comuni."
+          },
+          {
+            "type": "p",
+            "text": "Nel confronto economico qui sotto il denominatore è 38,16 metri quadrati netti di rivestimento. Se il capitolato usa invece il metro quadrato di parete finita, la superficie di riferimento è 19,08 metri quadrati. Puoi usare l’una o l’altra misura, ma non alternarle tra preventivi. Uno stesso totale diviso per la superficie della parete darà esattamente il doppio rispetto alla divisione per le due facce. Non è un sovrapprezzo del rivenditore: stai misurando oggetti diversi e attribuendo allo stesso metro quadrato due strati invece di uno."
+          }
+        ]
+      },
+      {
+        "id": "confronto-2",
+        "h2": "Confronta il formato solo dopo aver verificato il sistema",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il primo controllo non è il prezzo: è l’identità della lastra e la sua compatibilità con il sistema previsto. Riporta nella richiesta la famiglia e il codice prodotto, lo spessore, la larghezza e la lunghezza, oltre alle caratteristiche richieste dal progetto. Due fogli apparentemente uguali e con lo stesso spessore non sono automaticamente intercambiabili. Le esigenze di una parete con requisiti dichiarati, di un rivestimento vicino a una zona umida o di un vano in cui ci sono carichi sospesi non si deducono dalla sola misura nominale. Se una proposta sostituisce il prodotto, falla valutare a chi segue il sistema prima di confrontare i totali."
+          },
+          {
+            "type": "p",
+            "text": "La [scheda ufficiale di Gyproc Wallboard FLY](https://www.gyproc.it/products/gyproc-wallboard-fly) mostra, nella stessa famiglia di lastre standard, due codici di larghezza 1.200 millimetri e lunghezze di 2.000 e 2.800 millimetri, entrambi da 12,5 millimetri. Nella stessa pagina compaiono anche i metri quadrati per pallet e il numero di lastre per pallet: sono due colonne diverse. Una [scheda Knauf GKB](https://knauf.com/api/download-center/v1/assets/96f8d3d7-8a3a-4ced-b8a2-ad39bac5cef5?country=it&download=true&locale=it-IT) presenta a sua volta dimensioni e spessori per codice. Questi documenti servono a verificare formati e unità: non attestano che il prodotto sia adatto a ogni parete né garantiscono che il commerciante venda pezzi sfusi o abbia i formati a magazzino."
+          },
+          {
+            "type": "p",
+            "text": "Se nella prima offerta leggi «cartongesso standard» e nella seconda un codice preciso, chiedi lo stesso livello di dettaglio a entrambe. È utile farsi confermare per iscritto se un ricambio arriverebbe dello stesso codice e formato, soprattutto quando esiste una finestra di consegna unica. Per lo stesso motivo, non trasformare un risparmio tra due misure in un confronto tra marchi: qui si misura l’effetto dell’ingombro e dell’imballo tenendo ferma la specifica, non il prezzo generale del cartongesso di ciascun produttore."
+          }
+        ]
+      },
+      {
+        "id": "confronto-3",
+        "h2": "Fai il conto per pezzi, non con una percentuale di scarto generica",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Supponiamo che il piano approvato ammetta entrambe le taglie, con moduli verticali larghi 1,20 metri. Il caso è volutamente regolare: una parete diritta, nessuna porta, un solo strato per faccia. Su ogni lato risultano sei moduli. Con la lastra da 2,80 metri, nel modello serve una lastra per modulo: la differenza geometrica di 0,15 metri in altezza resta disponibile come ritaglio, non come parte utile della parete. Sulle due facce ordini quindi dodici lastre. Ciascuna misura 3,36 metri quadrati nominali: acquisti 40,32 metri quadrati per rivestirne 38,16."
+          },
+          {
+            "type": "p",
+            "text": "Con il formato da 2 metri il solo pezzo intero non copre l’altezza. Nello scenario semplificato, ciascuna faccia richiede sei elementi da 2 metri e sei porzioni nominali da 65 centimetri. In astratto tre porzioni entrano nella lunghezza di una lastra intera, perché 65 per tre equivale a 195 centimetri. Due lastre aggiuntive per faccia basterebbero quindi per le sei porzioni: sedici lastre complessive e 38,40 metri quadrati nominali. È un minimo geometrico: non include pezzi di riserva, difetti, eventuali limiti di bordo o modifiche richieste dal piano effettivo. Non è uno schema di posa da replicare."
+          },
+          {
+            "type": "p",
+            "text": "Il dettaglio conta. La differenza fra 38,40 metri quadrati comprati e 38,16 utili è di soli 0,24 metri quadrati per il formato corto nel conto geometrico; il margine è concentrato nelle lastre da cui si ricavano le porzioni. Basta che un pezzo utile non si possa recuperare da uno degli scarti, oppure che i tagli richiesti non si possano distribuire così, perché il conteggio salga. Perciò è più utile chiedere al posatore di segnare quali ritagli potrà realmente usare che applicare subito la stessa percentuale a entrambi i formati."
+          },
+          {
+            "type": "p",
+            "text": "Lo schema lungo richiede meno pezzi nella simulazione, ma compra 2,16 metri quadrati eccedenti il netto. Questo dimostra perché una regola come «la lastra più grande spreca sempre meno» non risponde al problema. Una lastra grande può ridurre il numero di elementi e di giunti previsti, senza ridurre l’area totale acquistata. Una lastra corta può aderire meglio al fabbisogno aritmetico, ma può aumentare lavorazioni o scorte. Il risultato dipende dalla pianta e dalla disposizione ammessa, non da una graduatoria permanente dei formati."
+          }
+        ]
+      },
+      {
+        "id": "confronto-4",
+        "h2": "Due offerte simulate a parità di superficie rivestita",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prendiamo due proposte ipotetiche, al netto dell’IVA e con le stesse condizioni dello scarico concordato. Nella proposta A ogni lastra corta costa 10,90 euro: sedici pezzi fanno 174,40 euro di materiale. Aggiungendo 38 euro per consegnare l’ordine, il totale diventa 212,40 euro. Nella proposta B la lastra lunga costa 14,40 euro: dodici pezzi fanno 172,80 euro. Con 62 euro di consegna, il totale è 234,80 euro. Le cifre sono costruite per mostrare il metodo, non sono prezzi rilevati, raccomandazioni di acquisto o quotazioni dei produttori citati."
+          },
+          {
+            "type": "p",
+            "text": "Il formato lungo appare più conveniente se guardi la sola superficie nominale comprata: 172,80 diviso 40,32 equivale a circa 4,29 euro per metro quadrato di lastra, contro circa 4,54 per il formato corto. Ma nei due preventivi simulati il costo consegnato per metro quadrato netto è circa 5,57 euro con A e 6,15 con B. Il divario sul totale è 22,40 euro. Invertire il denominatore a metà del calcolo, oppure mettere la consegna di una proposta nel costo e quella dell’altra fuori, produrrebbe un confronto impossibile da ripetere."
+          },
+          {
+            "type": "p",
+            "text": "Chiedi cosa succede se serve una lastra corta in più e si aggiunge allo stesso viaggio. A parità di tariffa di consegna, A sale a 223,30 euro: rimane 11,50 euro sotto B. Con due lastre in più A arriverebbe a 234,20 euro, appena 60 centesimi meno di B. Con tre arriverebbe a 245,10 euro. Il margine non è abbastanza ampio da ignorare il rischio di un ordine di integrazione. Se invece i pezzi si comprano in seguito e richiedono un secondo viaggio, aggiungi il costo effettivo della nuova consegna: non usare automaticamente il prezzo del primo trasporto."
+          }
+        ]
+      },
+      {
+        "id": "confronto-5",
+        "h2": "Preventivo di materiale e costo della parete non sono la stessa cosa",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In questo confronto non sono compresi orditura, accessori, isolante, stuccatura, posa, protezione del vano o smaltimento. È importante dirlo esplicitamente perché i formati possono spostare lavoro e movimentazione anche a specifica identica. Chiedi alla squadra che cosa cambia nelle operazioni necessarie, senza stimare a priori tempi di posa o attribuire un prezzo nazionale a un giunto. Se le due proposte prevedono diversi punti di consegna, registra quale parte delle operazioni resta in capo al cantiere, anziché confrontare offerte che terminano una al cancello e una davanti al locale."
+          },
+          {
+            "type": "p",
+            "text": "Un utile criterio di decisione è la soglia già calcolata. Con le quantità iniziali, il formato lungo deve compensare 22,40 euro di differenza, prima di altre variazioni. Se il costo complessivo che eviti con quel formato, tra lavoro e servizi effettivamente stimati, supera 22,40 euro, può diventare più conveniente a parità di perimetro. Se evita costi minori, non cambia l’ordine economico delle proposte. Questo è un pareggio del caso simulato, non un invito a modificare il piano tecnico. Se il percorso di accesso non consente il formato lungo, il pareggio non serve: quell’opzione non è comparabile."
+          },
+          {
+            "type": "p",
+            "text": "Verifica il percorso dal mezzo al locale prima di chiedere il prezzo definitivo: punto di scarico, rampe, ascensore disponibile, allargamenti agli angoli, spazio per far passare il materiale senza danneggiarlo e possibilità di deposito. Le misure della porta non bastano se il corridoio piega subito dopo. La richiesta utile al fornitore e al posatore è una conferma di praticabilità, non una deduzione dalla diagonale di un disegno semplificato. Ferma il confronto se una proposta dipende da un mezzo, una fascia di accesso o una movimentazione che nessuno ha ancora confermato."
+          }
+        ]
+      },
+      {
+        "id": "confronto-6",
+        "h2": "Quando un formato riduce i costi senza cambiare il prezzo del materiale",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Se lo stesso fornitore consegna entrambe le taglie allo stesso prezzo di trasporto, sostituisci 62 con 38 nell’offerta B. Il formato lungo allora costa 210,80 euro consegnato contro i 212,40 euro di A. Il vantaggio cambia segno senza modificare né la scheda tecnica né i prezzi per lastra. È un promemoria utile per chi usa un foglio preventivi storico: non copiare il trasporto da una vecchia fattura senza chiedere se le condizioni del nuovo lotto corrispondono. Il metodo serve anche a capire quale singola informazione manca per chiudere una scelta."
+          },
+          {
+            "type": "p",
+            "text": "Quando valuti più pareti, separa inoltre le misure confermate dalle superfici ancora provvisorie. In due stanze simili puoi trattare il materiale insieme, ma rileva a parte il vano con impianti, aperture o altezze diverse. Una misura generica che va bene per fare un primo budget non è abbastanza per ordinare i pannelli. Inventaria i ritagli destinati alla seconda stanza solo dopo che chi li usa conferma che la sequenza, i bordi e la geometria sono adatti. Non serve scomporre tutto in un programma complesso: molte volte bastano una pianta numerata e un prospetto con una riga per ciascun lato."
+          },
+          {
+            "type": "p",
+            "text": "Una provvista più ampia può essere sensata quando la consegna successiva non è garantita, ma falla apparire come una scelta separata dal fabbisogno. Indica quante lastre intere rappresentano la scorta e in quale punto saranno conservate. Se a fine cantiere rimangono integre, potrai attribuirle al deposito o alla commessa successiva senza confondere il denaro speso quel giorno con il materiale effettivamente entrato nella parete."
+          }
+        ]
+      },
+      {
+        "id": "confronto-7",
+        "h2": "Che cosa annotare nella richiesta prima di ordinare",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per la parte materiale riporta quantità di pezzi interi, codice, spessore e taglia, prezzo per pezzo, eventuale vendita a pallet o multipli, e data di disponibilità. Chiedi se per una quantità sotto pallet è previsto un supplemento o se il fornitore quota solo il collo intero. I metri quadrati per pallet della scheda sono un dato logistico: il minimo commerciale lo dice il venditore. Un prezzo al pezzo calcolato dividendo il prezzo di un pallet smette di essere una quotazione utilizzabile se poi quel grossista non vende la quantità che hai scritto nel foglio."
+          },
+          {
+            "type": "p",
+            "text": "Per la parte consegna indica il punto preciso di arrivo. La nostra [guida ai servizi di consegna](/costi/consegna-materiali-cantiere-costi-servizi/) aiuta a distinguere dove termina la fornitura. Nel riepilogo indica anche la finestra utile, il nominativo di chi riceve e cosa è compreso fra trasporto, scarico, trasferimento al piano e deposito. Fissa validità e imposte per tutte le alternative, separando gli importi non ancora confermati. Fai quotare anche il riordino minimo se il materiale mancante fermerebbe la chiusura del vano, e chiedi se il venditore accetta il reso dei pezzi integri, entro quando e con quale eventuale trattenuta. Il reso non deve ridurre il preventivo finché la condizione è soltanto un’ipotesi."
+          },
+          {
+            "type": "p",
+            "text": "Una volta ricevute le lastre, confronta i codici e le quantità consegnate con la conferma prima di distribuire i pezzi tra i locali. Registra eventuali danni secondo le condizioni concordate, distinguendo un pezzo sostitutivo da un acquisto aggiuntivo. A fine lavoro tieni distinti ritagli recuperati, lastra intera rimasta e scarto non riutilizzabile: finché li chiami tutti «sfrido» non capisci se lo scostamento è nato dal disegno, dalla disponibilità o dalla movimentazione. Per la prossima commessa aggiorna l’ipotesi che si è rivelata sbagliata, non un unico coefficiente indistinto per ogni lastra."
+          },
+          {
+            "type": "p",
+            "text": "Prima della conferma fate infine una prova a ritroso con chi ha eseguito il rilievo: dal numero di lastre indicate dal venditore risalite alle porzioni che servono nei due lati e annotate da quale pezzo intero proviene ogni porzione fuori altezza. Rifate il conteggio se la revisione introduce un’apertura, una parete irregolare o un secondo strato. Questo controllo richiede poco rispetto alla gestione di un ordine correttivo e restituisce una decisione tracciabile: quale formato è stato scelto, con quali quantità e per quale costo effettivamente confrontabile."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Come si confrontano due lastre con lunghezze diverse?",
+        "a": "Identifica i pezzi che la parete richiede, verifica i ritagli utilizzabili e conta le lastre intere di ogni formato. Usa lo stesso perimetro di consegna e la stessa superficie netta."
+      },
+      {
+        "q": "Una lastra da 2,80 metri fa sempre risparmiare?",
+        "a": "No. Può ridurre la quantità di pezzi da gestire, ma vanno verificati il fabbisogno del layout, il costo consegnato, il percorso di accesso e le lavorazioni."
+      }
+    ],
+    "related": [
+      "consegna-materiali-cantiere-costi-servizi",
+      "costo-massetto-premiscelato-mq-spessori"
+    ],
+    "tags": [
+      "cartongesso",
+      "costi materiali",
+      "acquisti di cantiere"
+    ]
+  }
+]
