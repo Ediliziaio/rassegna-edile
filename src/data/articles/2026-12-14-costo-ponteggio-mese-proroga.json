@@ -1,0 +1,171 @@
+[
+  {
+    "slug": "costo-ponteggio-mese-proroga",
+    "category": "costi",
+    "title": "Quanto costa una proroga del ponteggio? Primo mese e mesi successivi",
+    "metaTitle": "Costo ponteggio: primo mese, rinnovo e proroga",
+    "metaDescription": "Calcola il costo del ponteggio quando il cantiere slitta: primo mese, frazioni, date di fine e due preventivi simulati per 180 m².",
+    "primaryKeyword": "costo ponteggio primo mese e proroga",
+    "answerBox": "Controlla prezzo e periodo iniziale, regola delle estensioni, quantità fatturata e evento che ferma il conteggio. Nel prezzario FVG 2026 la specifica voce a telai prefabbricati distingue 16,42 €/m² per il primo mese e 3,95 €/m² per mese o frazione dopo il primo; non sono prezzi di mercato.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione",
+    "publishedAt": "2026-12-14T15:00:00+01:00",
+    "updatedAt": "2026-12-14T15:00:00+01:00",
+    "heroAlt": "Ponteggio davanti a una facciata residenziale osservata dalla strada (immagine illustrativa generata con IA).",
+    "sections": [
+      {
+        "id": "ponteggio-1",
+        "h2": "Il costo del primo mese non è il costo di ogni mese",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per capire quanto pesa una proroga del ponteggio, chiedi il costo complessivo alla data prevista di smontaggio e alle date alternative, sempre per la stessa superficie e gli stessi servizi. La tariffa iniziale può comprendere operazioni che non si ripetono; l’estensione invece può essere calcolata per giorno, settimana o periodo intero, secondo il preventivo. Una proroga di pochi giorni può quindi avere un costo marginale molto diverso da quello che si ottiene dividendo il prezzo iniziale per trenta. Se l’offerta indica solo un importo al metro quadrato, manca almeno il periodo a cui si riferisce."
+          },
+          {
+            "type": "p",
+            "text": "Il problema si vede bene quando il ponteggio serve a più lavorazioni. I ripristini della facciata possono terminare venerdì, ma la stessa struttura può essere necessaria per completare un controllo o un intervento già programmato la settimana dopo. La fine della prima lavorazione non stabilisce automaticamente il fine nolo. Prima di firmare, chiedi quali date incidono sul costo e chi comunica ciascuna data. Un’offerta che fissa la regola per iscritto è confrontabile; una che rinvia a un accordo successivo non consente ancora di calcolare il costo della settimana in più."
+          },
+          {
+            "type": "p",
+            "text": "La distinzione è utile anche quando nessuno prevede ritardi. Venti giorni di attività e venti giorni di presenza della struttura sono due quantità diverse. Montaggio, consegna alla squadra, lavorazioni, controlli e smontaggio non sono sempre sulla stessa riga del programma. Scrivi la finestra in cui hai bisogno della struttura installata in modo da non confondere il tempo produttivo con la base del corrispettivo. La forma del costo dipende da ciò che è scritto nel contratto, non dalla semplice conta dei giorni in cui vedi operai in quota."
+          }
+        ]
+      },
+      {
+        "id": "ponteggio-2",
+        "h2": "Che cosa misura il metro quadrato del preventivo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Non partire dai metri quadrati dell’appartamento o dal totale dei muri da tinteggiare: chiedi la base di misura del ponteggio. Per la famiglia specifica a telai prefabbricati nel prezzario del Friuli Venezia Giulia, la misura è la proiezione verticale utile, con lunghezza effettiva e altezza dalle basette alla sommità del parapetto dell’ultimo impalcato. È un esempio di descrizione verificabile, non una definizione da applicare a ogni offerta privata. Considera anche se il piano comprende un risvolto su una seconda parete o un fronte separato che resterà in opera per meno tempo."
+          },
+          {
+            "type": "p",
+            "text": "Immagina che il computo indichi 180 metri quadrati di installazione sul fronte principale, mentre la ditta propone 210 includendo un tratto laterale. Non è possibile stabilire il prezzo più conveniente dividendo i due totali per numeri diversi. Prima va confermato se il tratto laterale è necessario, con gli stessi elaborati disponibili per entrambi i concorrenti. Poi si ricompongono le cifre per fronti omogenei. Se il tratto laterale resta fuori da una delle offerte, segnalo come voce da integrare invece di ridurre arbitrariamente l’altra offerta alla superficie inferiore."
+          },
+          {
+            "type": "p",
+            "text": "Conviene anche conservare la quantità di partenza e quella effettivamente verificata dopo l’installazione. Una clausola a misura può portare in fattura un valore diverso da quello preventivato, senza che sia cambiato il prezzo unitario. In questo caso la riconciliazione richiede il rilievo e il criterio di misura pattuito. Viceversa, se cambiano i giorni ma non i metri quadrati, il motivo del maggior importo è da cercare nelle condizioni temporali. Tenere separati i due fattori riduce la discussione sul totale quando intervengono contemporaneamente misure aggiornate e nuove date."
+          }
+        ]
+      },
+      {
+        "id": "ponteggio-3",
+        "h2": "Un calcolo ripetibile dal prezzario, non un prezzo di mercato",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il [prezzario 2026 del Friuli Venezia Giulia, famiglia 99.3.AH2.15](https://www.regione.fvg.it/rafvg/cms/RAFVG/infrastrutture-lavori-pubblici/lavori-pubblici/prezzario-2026/?cod=99.3.AH2.15), distingue la voce A per il primo mese, a 16,42 euro per metro quadrato, e la B per ogni mese o frazione dopo il primo, a 3,95 euro per metro quadrato al mese. Sono valori ufficiali di quella edizione per una configurazione specifica, non una quotazione commerciale valida ovunque. La descrizione della famiglia esplicita, tra l’altro, nolo, trasporti, manutenzione periodica e disfacimento; le mensole specificate dalla voce si valorizzano separatamente con altre righe della stessa famiglia."
+          },
+          {
+            "type": "p",
+            "text": "Per una superficie ipotetica e invariata di 180 metri quadrati, il primo mese vale 2.955,60 euro per la sola combinazione di voci qui considerata, perché 180 moltiplicato per 16,42 dà quel risultato. L’ingresso in un periodo successivo aggiunge 711,00 euro, pari a 180 moltiplicato per 3,95. La somma per il primo mese e un periodo successivo è 3.666,60 euro; se si entra anche in un secondo periodo successivo si arriva a 4.377,60 euro. L’esempio non comprende mensole né altre voci fuori perimetro e non è il totale di un intervento di facciata."
+          },
+          {
+            "type": "p",
+            "text": "Il confronto significativo non è tra i due prezzi unitari di 16,42 e 3,95 presi come prodotti alternativi. Sono parti di una sola sequenza temporale. Inoltre, se si sfora il primo periodo con pochi giorni e la regola applicabile conteggia l’intera frazione, non si può riscrivere il valore della voce come importo giornaliero. Qui non serve assumere che il mese duri trenta giorni: la simulazione ragiona sul superamento di un termine già identificato. In un caso reale devi leggere le date e la convenzione applicabili, anche quando il foglio di calcolo consente di dividere per qualunque numero."
+          },
+          {
+            "type": "p",
+            "text": "Il [prezzario dei lavori pubblici della Lombardia, sezione documenti 2026](https://www.regione.lombardia.it/infrastrutture-trasporti-e-mobilita/opere-pubbliche/prezzario-regionale-dei-lavori-pubblici/ser-prezzario-infr), illustra nel documento Parte 1 un’impostazione in cui, per i lavori provvisionali oltre il periodo iniziale ove previsto, si ricorre alla relativa risorsa strumentale secondo l’unità pertinente. La lezione non è che le due regioni abbiano le stesse tariffe o lo stesso calendario. È che la fine del periodo iniziale può cambiare voce e modalità di misurazione. Non unire valori presi da due prezzari per inventare la tariffa di un fornitore e non usare la simulazione per decidere la contabilizzazione di un appalto senza il relativo quadro documentale."
+          }
+        ]
+      },
+      {
+        "id": "ponteggio-4",
+        "h2": "Quando il preventivo con l’avvio più basso diventa più caro",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In due offerte commerciali completamente simulate, la superficie resta 180 metri quadrati, le inclusioni sono uguali e il primo periodo termina lo stesso giorno. L’offerta Alfa vale 3.100 euro per l’intero primo periodo e aggiunge 630 euro per ogni mese o frazione successiva. L’offerta Beta vale 3.340 euro per il primo periodo e aggiunge 58 euro per ciascun giorno successivo. Si ipotizzano prezzi netti ai soli fini del confronto; non sono proposte di fornitori né valori ricavati dal prezzario. In pratica, l’equivalenza delle inclusioni andrebbe confermata, non presunta."
+          },
+          {
+            "type": "p",
+            "text": "Se non sfori, Alfa costa 240 euro in meno. Se servono cinque giorni dopo la soglia, Alfa sale a 3.730 euro, mentre Beta arriva a 3.630 euro, grazie ai 290 euro di estensione. A dieci giorni Alfa resta 3.730 euro, nell’ipotesi che quei dieci giorni ricadano tutti nella stessa frazione, e Beta arriva a 3.920 euro. Il primo giorno di proroga cambia bruscamente un importo, mentre l’altro cresce un giorno alla volta. Non esiste un vincitore stabile guardando una sola colonna; la risposta cambia al variare della data effettiva."
+          },
+          {
+            "type": "p",
+            "text": "Per trovare il punto di incrocio in quel solo periodo supplementare, sottrai 3.340 da 3.730 e dividi la differenza di 390 per 58. Ottieni circa 6,72 giorni. Con unità giornaliere intere, Beta è più bassa fino al sesto giorno dopo la scadenza, e Alfa è più bassa a partire dal settimo dentro la stessa frazione. Non estendere questo risultato al periodo seguente: all’inizio della frazione dopo, Alfa ha un altro scatto. Dal lato acquisti, la tabella migliore ha date vere e importi a ciascuna data, non una singola percentuale di ricambio."
+          }
+        ]
+      },
+      {
+        "id": "ponteggio-5",
+        "h2": "Le due date che possono cambiare la fattura",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "All’inizio chiedi se il conteggio parte dal primo arrivo del materiale, dall’inizio del montaggio, da una consegna operativa concordata o da un’altra data descritta. Alla fine chiedi se il conteggio si ferma con il preavviso di disdetta, con la disponibilità allo smontaggio, con lo smontaggio o con il ritiro. Non tutte queste ipotesi sono previste da tutte le offerte: sono domande per trasformare una frase ambigua in un evento verificabile. Una data senza il relativo evento non è sufficiente; due persone possono riportare lo stesso venerdì pensando a fasi diverse."
+          },
+          {
+            "type": "p",
+            "text": "Supponi che l’impresa comunichi venerdì che lo smontaggio può cominciare e il fornitore confermi di arrivare il martedì successivo. Chiedi come è trattato il divario, distinguendo se è dovuto a preavviso, disponibilità della squadra, mancato accesso al cantiere o a una richiesta del committente. Non attribuire automaticamente i giorni a una delle parti. Identificare causa, eventuale prova e condizioni della quotazione serve anche a contestare un addebito senza scambiare le date degli scambi per la prova che il contratto si sia chiuso venerdì."
+          },
+          {
+            "type": "p",
+            "text": "Nel registro operativo annota la data prevista di termine delle lavorazioni servite, l’ultima data utile per dare il preavviso, l’eventuale conferma scritta e il giorno effettivo in cui avviene l’evento di fine conteggio. Collega l’avviso al preventivo e al fronte interessato. Se il cantiere inizia a cambiare programma, aggiorna la stima con le nuove date senza cancellare la previsione precedente. In questo modo chi paga può controllare il salto di costo prima che avvenga e chi dirige i lavori resta libero di valutare quali lavorazioni richiedano ancora la struttura."
+          }
+        ]
+      },
+      {
+        "id": "ponteggio-6",
+        "h2": "Separare le proroghe dagli accessori e dalle fasi",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Reti, schermature, protezioni aggiuntive, corpi speciali, trasporti particolari o occupazione degli spazi possono avere durate o condizioni indipendenti, quando rientrano nel progetto e nel preventivo. Fatti indicare per ciascuna voce il responsabile, l’unità e se si ripete durante l’estensione. L’appunto «ponteggio completo» non dimostra che tutte queste voci siano comprese e non va usato per dedurre che siano indispensabili in ogni cantiere. La verifica è economica: le protezioni effettivamente necessarie si determinano con i professionisti e secondo le condizioni del cantiere, non scegliendo la riga che costa meno."
+          },
+          {
+            "type": "p",
+            "text": "Se il fronte A può essere liberato mentre il fronte B serve ancora una squadra, verifica prima con chi ha la responsabilità tecnica se la dismissione parziale è fattibile e con quale progetto. Soltanto dopo chiedi se il fornitore riconosce in tariffa la riduzione della quantità e da quando. Un costo di intervento o un minimo residuo possono assorbire il vantaggio teorico; una configurazione che non può essere modificata in sicurezza non è un’alternativa economica. Richiedi la contabilizzazione separata prima della firma, se il programma prevede già due scadenze distinte."
+          },
+          {
+            "type": "p",
+            "text": "Un caso comune di confronto sbilanciato è mettere affiancati un’offerta che include ritiro e manutenzione e un’offerta che riporta solo il nolo dei componenti. Sulla carta la seconda può avere un importo iniziale più basso, ma mancano ancora operazioni da quantificare. Non applicare un’aggiunta forfettaria inventata per rendere comparabili le due offerte: chiedi una revisione a perimetro identico e conserva, a parte, le voci opzionali. Se una prestazione non si può quotare subito, indica la variabile necessaria per ottenerla e non promettere che rientrerà nel totale."
+          }
+        ]
+      },
+      {
+        "id": "ponteggio-7",
+        "h2": "Che cosa chiedere prima di ordinare",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per la richiesta economica prepara un caso base con data di fine, un caso breve oltre il termine e un caso che superi la soglia successiva. Fornisci ai concorrenti le stesse misure preliminari, i medesimi fronti e lo stesso programma, distinguendo i dati da verificare in sopralluogo. Chiedi di restituire tre totali netti, con quantità, periodo iniziale, regola delle estensioni, eventuale preavviso e prestazioni comprese. Se ci sono costi a parte, fai indicare cosa li innesca e chi li quantifica. Così puoi confrontare anche un’offerta che struttura diversamente le sue righe senza costringerla a usare il tuo stesso listino."
+          },
+          {
+            "type": "p",
+            "text": "Una volta ricevute le risposte, evidenzia ogni differenza con un’etichetta: quantità, durata, inclusioni, evento di chiusura o ipotesi non risolta. Se scopri che un prezzo copre soltanto alcuni fronti o che nella seconda offerta il ritiro si paga a parte, chiedi una correzione prima di discutere uno sconto. Uno sconto sull’importo iniziale non mette al riparo da una frazione ulteriore, mentre un testo chiaro sull’evento che ferma il conteggio rende verificabile il costo in fattura. La richiesta non è riempire il preventivo di note: è evitare che la parte più incerta resti proprio quella senza prezzo."
+          },
+          {
+            "type": "p",
+            "text": "Rivedi il confronto quando una data nota può passare oltre la soglia: per esempio una consegna critica slitta, oppure il controllo necessario dopo la finitura non può entrare nella finestra originaria. Aggiorna il programma e la previsione del costo con la tariffa già scritta. Se il totale cambia, annota quale soglia è stata superata e quale lavoro resta da fare. Questo è diverso dal fare pressione per smontare prima: il calendario economico deve aiutare a scegliere consapevolmente, non togliere il tempo o le protezioni necessari al completamento sicuro."
+          },
+          {
+            "type": "p",
+            "text": "Per un intervento più ampio, usa anche la [guida alle voci escluse dal preventivo cappotto](/costi/preventivo-cappotto-termico-voci-escluse/) per controllare che il computo delle finiture non nasconda costi organizzativi. Ma mantieni la verifica della durata come esercizio separato: a parità di facciata e di squadra, il solo cambio di soglia può cambiare l’ordine delle offerte. Il documento finale più utile non è il preventivo con il numero iniziale più piccolo, bensì quello in cui puoi ricostruire la fattura nei tre scenari e spiegare su quale evento verificabile si basa ciascuno."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Pochi giorni di proroga equivalgono sempre a un mese?",
+        "a": "No. Dipende dalla voce e dal contratto: chiedi se il periodo aggiuntivo è a giornata, a settimana o per mese e frazione."
+      },
+      {
+        "q": "Il prezzo del primo mese si può moltiplicare per tutti i mesi?",
+        "a": "Non se il preventivo distingue il costo iniziale dalle proroghe. Usa la base di misura e la tariffa previste per ciascun periodo."
+      }
+    ],
+    "related": [
+      "preventivo-cappotto-termico-voci-escluse",
+      "preventivo-corpo-misura-confronto-costi"
+    ],
+    "tags": [
+      "ponteggio",
+      "costi di cantiere",
+      "preventivi"
+    ]
+  }
+]
