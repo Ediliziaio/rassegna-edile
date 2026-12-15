@@ -1065,11 +1065,11 @@
     "metaDescription": "Come confrontare preventivi per demolizioni e rimozioni: quantità, accessi, protezioni, materiali ed esclusioni. Una scheda CSV senza prezzi presunti.",
     "category": "costi",
     "primaryKeyword": "preventivo demolizioni",
-    "answerBox": "Un preventivo per demolizioni e rimozioni è confrontabile quando descrive le parti interessate, il criterio di quantità, le attività accessorie e i limiti della proposta. Accessi, protezioni, movimentazione e gestione dei materiali possono cambiare il perimetro del lavoro. Prima di leggere il totale, occorre quindi controllare che le imprese abbiano valutato la stessa richiesta e conoscano le medesime condizioni.",
+    "answerBox": "Per confrontare due preventivi di demolizione, separa il costo per metro quadrato dalle spese per il trasporto dei materiali. Verifica dove termina il servizio di ciascuna impresa.",
     "author": "Redazione Rassegna Edile",
     "authorRole": "Redazione",
     "publishedAt": "2026-11-17",
-    "updatedAt": "2026-11-17",
+    "updatedAt": "2026-12-15",
     "heroAlt": "Scena illustrativa generata con IA: stanza prima della ristrutturazione e documenti per il confronto dei preventivi. La copertina originale generata con intelligenza artificiale mostra una scena illustrativa di pianificazione. Non documenta un cantiere reale né rappresenta una procedura di demolizione.",
     "sections": [
       {
@@ -1093,6 +1093,14 @@
             "type": "p",
             "text": "La richiesta “quanto costa demolire il bagno?” lascia aperte molte interpretazioni. Può riferirsi soltanto a rivestimenti, oppure comprendere apparecchi, impianti, parti da verificare e ripristini. Una descrizione iniziale ordinata non elimina gli imprevisti, ma rende riconoscibile che cosa sia stato valutato. È anche la base per capire se una differenza di prezzo derivi dalle condizioni considerate anziché dalla sola convenienza dell'impresa."
           }
+        ]
+      },
+      {
+        "id": "esempio-confronto-costi",
+        "h2": "Quanto incide il trasporto sul costo di una demolizione?",
+        "paragraphs": [
+          "Esempio ipotetico per 32 m² di pavimento. La prima offerta costa 18 €/m² e comprende la rimozione e il deposito al piano. La seconda costa 24 €/m² e include anche la discesa al cortile. La differenza iniziale è di 192 €.",
+          "Se la prima impresa chiede 220 € per portare il materiale in cortile, il suo totale passa da 576 a 796 €. La seconda si ferma a 768 €. A parità di punto di consegna, il vantaggio si inverte di 28 €. Restano da confrontare il ritiro dal cortile e le eventuali spese successive."
         ]
       },
       {
@@ -1391,11 +1399,11 @@
     "metaDescription": "Confronta le protezioni previste nel cantiere di una casa abitata: ambienti, passaggi, fasi e ripristini. Una scheda per leggere le offerte.",
     "category": "costi",
     "primaryKeyword": "protezioni cantiere in casa abitata",
-    "answerBox": "Confronta le protezioni previste nel cantiere di una casa abitata: ambienti, passaggi, fasi e ripristini. Una scheda per leggere le offerte.",
+    "answerBox": "In una casa abitata chiedi quante volte le protezioni saranno posate, rimosse e ripristinate. Una tariffa al metro quadrato da sola non indica quanto pagherai per riaprire i passaggi tra una fase e la successiva.",
     "author": "Redazione Rassegna Edile",
     "authorRole": "Redazione",
     "publishedAt": "2026-11-08",
-    "updatedAt": "2026-11-08",
+    "updatedAt": "2026-12-15",
     "heroAlt": "Schema illustrativo: Protezioni cantiere in casa abitata: preventivo",
     "sections": [
       {
@@ -1414,6 +1422,20 @@
         "paragraphs": [
           "Ristrutturare mentre una parte della casa rimane utilizzata cambia l’organizzazione del lavoro. Il preventivo delle protezioni di cantiere dovrebbe rendere riconoscibili ambienti, percorsi, fasi e attività comprese. Una frase come “protezioni incluse” non spiega da sola quali superfici verranno interessate né come saranno gestiti i passaggi fra una lavorazione e l’altra.",
           "Questa guida propone una scheda per confrontare le offerte con impresa e tecnico. Non definisce misure di sicurezza o soluzioni di separazione da adottare autonomamente: accessi, presenza degli occupanti e organizzazione delle aree devono essere valutati da chi segue il cantiere. Il confronto economico viene dopo quella valutazione."
+        ]
+      },
+      {
+        "id": "esempio-confronto-costi",
+        "h2": "Quanto costa liberare il corridoio ogni sera?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Immagina che il corridoio colleghi le camere all’unico bagno disponibile. Un’offerta da 260 € copre la posa iniziale e la rimozione finale. Per ogni riapertura intermedia seguita da una nuova posa, il preventivo aggiunge 35 €. Una seconda impresa propone 390 € per lo stesso servizio, con quattro ripristini inclusi."
+          },
+          {
+            "type": "p",
+            "text": "Con tre ripristini intermedi spendi 365 € nella prima ipotesi. Con quattro arrivi a 400 €, cioè 10 € in più della seconda. Segna sul calendario i giorni in cui il passaggio deve tornare disponibile e chiedi alle imprese di indicare il prezzo di un eventuale quinto ripristino. Le cifre servono solo a mostrare il calcolo."
+          }
         ]
       },
       {
@@ -1758,7 +1780,8 @@
     "related": [
       "consegna-materiali-cantiere-costi-servizi",
       "preventivo-cappotto-termico-voci-escluse",
-      "ristrutturazione-chiavi-in-mano-guida"
+      "ristrutturazione-chiavi-in-mano-guida",
+      "preventivo-demolizioni-quantita-accessi-materiali"
     ],
     "tags": [
       "preventivi",
@@ -1772,11 +1795,11 @@
     "metaDescription": "Confronta preventivi a corpo e a misura con quantità, unità, inclusioni e ipotesi esplicite. Esempio illustrativo e tabella di controllo.",
     "category": "costi",
     "primaryKeyword": "preventivo a corpo o a misura",
-    "answerBox": "Confronta preventivi a corpo e a misura con quantità, unità, inclusioni e ipotesi esplicite. Esempio illustrativo e tabella di controllo.",
+    "answerBox": "Per confrontare un prezzo a corpo e uno a misura, calcola la quantità alla quale le due offerte costano uguale. Prima verifica che includano le stesse lavorazioni e che il prezzo a corpo resti valido nell’intervallo considerato.",
     "author": "Redazione Rassegna Edile",
     "authorRole": "Redazione",
     "publishedAt": "2026-11-07",
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-15",
     "heroAlt": "Schema illustrativo: Preventivo a corpo o a misura: confronto costi",
     "sections": [
       {
@@ -1795,6 +1818,20 @@
         "paragraphs": [
           "Un preventivo a corpo e uno a misura possono descrivere lo stesso intervento e risultare difficili da confrontare. Il problema nasce quando il totale nasconde quantità, esclusioni o ipotesi diverse. Prima di chiedere uno sconto, conviene ricostruire che cosa viene effettivamente acquistato e quali informazioni potrebbero cambiare durante il lavoro.",
           "Questa guida propone un metodo di lettura delle offerte. Non stabilisce le condizioni di un contratto specifico: prezzo, modalità di misurazione e gestione delle modifiche vanno verificati nei documenti concordati. L’obiettivo è arrivare al confronto con una scheda comune, leggibile dal committente e dai tecnici coinvolti."
+        ]
+      },
+      {
+        "id": "esempio-confronto-costi",
+        "h2": "A quale quantità cambia l’offerta più conveniente?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Esempio ipotetico. Per la stessa finitura hai una proposta a corpo da 1.500 € e una a misura da 20 €/m² più 200 € di allestimento. Sottrai la quota fissa e dividi per il prezzo unitario. Ottieni (1.500 − 200) ÷ 20 = 65 m²."
+          },
+          {
+            "type": "p",
+            "text": "A 60 m² il totale a misura è 1.400 €. A 70 m² diventa 1.600 €. Prima della firma fai riportare nella proposta come si misurano le aperture. Se il rilievo è vicino a 65 m², anche una piccola differenza nel conteggio può cambiare la scelta."
+          }
         ]
       },
       {
@@ -2129,7 +2166,9 @@
     ],
     "related": [
       "preventivo-cappotto-termico-voci-escluse",
-      "ristrutturazione-chiavi-in-mano-guida"
+      "ristrutturazione-chiavi-in-mano-guida",
+      "preventivo-demolizioni-quantita-accessi-materiali",
+      "protezioni-cantiere-casa-abitata-preventivo"
     ],
     "tags": [
       "preventivi",
@@ -2143,11 +2182,11 @@
     "metaTitle": "Preventivo cappotto termico: inclusioni ed esclusioni",
     "metaDescription": "Come rendere confrontabili le offerte del cappotto: supporto, ponteggio, raccordi e finiture. Una matrice delle inclusioni, senza listini inventati.",
     "primaryKeyword": "preventivo cappotto termico",
-    "answerBox": "Un’offerta di cappotto va letta insieme al progetto e alle esclusioni. Prima di confrontare il prezzo al mq, uniforma superfici, sistema proposto, preparazione del supporto, accessi e raccordi: un totale basso può riferirsi a un lavoro più ristretto.",
+    "answerBox": "Nel preventivo del cappotto termico controlla superficie, durata del ponteggio e prezzo delle proroghe. Riporta le due offerte alla stessa durata prima di confrontare il totale per metro quadrato.",
     "author": "Redazione Rassegna Edile",
     "authorRole": "Redazione",
     "publishedAt": "2026-10-22",
-    "updatedAt": "2026-10-22",
+    "updatedAt": "2026-12-15",
     "heroAlt": "Campioni illustrativi di isolamento e finitura per confrontare le offerte del cappotto",
     "sections": [
       {
@@ -2161,6 +2200,20 @@
         ],
         "paragraphs": [
           "L'offerta arriva con una superficie e un prezzo unitario. Il totale sembra chiaro, finché non compaiono domande su davanzali, pluviali o vecchio intonaco. Non tutte queste voci sono necessariamente escluse; il problema è non sapere come siano state trattate. Il confronto diventa utile quando ogni impresa risponde a una richiesta costruita sullo stesso perimetro."
+        ]
+      },
+      {
+        "id": "esempio-confronto-costi",
+        "h2": "Come confrontare due offerte con ponteggio separato?",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Esempio ipotetico per 120 m². L’impresa A propone 95 €/m² e 1.800 € per il ponteggio del primo mese. L’impresa B propone 112 €/m² con due mesi inclusi. A costa 13.200 € per il primo mese, B costa 13.440 € per il periodo compreso nella proposta."
+          },
+          {
+            "type": "p",
+            "text": "Se il secondo mese di A costa 360 €, il totale sale a 13.560 €. Su due mesi B costa 120 € in meno. Chiedi da quale giorno decorre il noleggio e se una frazione di mese viene addebitata per intero. Riporta separatamente montaggio e smontaggio se una delle due offerte li esclude."
+          }
         ]
       },
       {
@@ -2375,7 +2428,9 @@
     ],
     "related": [
       "cappotto-termico-esterno-guida",
-      "migliori-isolanti-termici-confronto"
+      "migliori-isolanti-termici-confronto",
+      "preventivo-corpo-misura-confronto-costi",
+      "costo-ponteggio-mese-proroga"
     ],
     "tags": [
       "costi"
