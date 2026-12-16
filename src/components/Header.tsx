@@ -72,6 +72,9 @@ export default function Header() {
             <Link to="/redazione/" className="hover:underline">
               Redazione
             </Link>
+            <Link to="/diventa-autore/" className="hover:underline">
+              Diventa autore
+            </Link>
             <Link to="/pubblicita/" className="hover:underline">
               Pubblicità
             </Link>

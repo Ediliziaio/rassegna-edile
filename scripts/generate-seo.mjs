@@ -73,7 +73,7 @@ const urls = [
     image: { loc: `/images/articles/${a.slug}.webp`, title: a.title, caption: a.heroAlt },
   })),
   { loc: "/prezzi/", priority: "0.9", changefreq: "weekly", lastmod: pricesLastmod },
-  ...["chi-siamo", "redazione", "contatti", "pubblicita", "privacy", "cookie-policy", "mappa-del-sito"].map(
+  ...["chi-siamo", "redazione", "diventa-autore", "contatti", "pubblicita", "privacy", "cookie-policy", "mappa-del-sito"].map(
     (p) => ({ loc: `/${p}/`, priority: "0.3", changefreq: "monthly" })
   ),
 ];
@@ -124,6 +124,7 @@ const llms = `# Rassegna Edile
 
 - [Home](${SITE}/): ultimi articoli e sezioni
 - [Redazione](${SITE}/redazione/): firma redazionale, metodo e fonti
+- [Diventa autore](${SITE}/diventa-autore/): candidature per scrivere sulla testata
 - [Mappa del sito](${SITE}/mappa-del-sito/): indice completo dei contenuti
 - [Corpus completo](${SITE}/llms-full.txt): testo integrale di tutti gli articoli
 - [Osservatorio prezzi](${SITE}/prezzi/): intervalli di costo per lavorazioni, materiali e impianti edili, con la fonte di ogni dato

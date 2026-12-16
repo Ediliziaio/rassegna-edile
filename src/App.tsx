@@ -5,6 +5,7 @@ import HomePage from "@/pages/HomePage";
 import CategoryPage from "@/pages/CategoryPage";
 import ArticlePage from "@/pages/ArticlePage";
 import StaticPage, { SitemapPage } from "@/pages/StaticPages";
+import DiventaAutorePage from "@/pages/DiventaAutorePage";
 import SearchPage from "@/pages/SearchPage";
 import PricesPage from "@/pages/PricesPage";
 import NotFoundPage from "@/pages/NotFoundPage";
@@ -28,6 +29,7 @@ export default function App() {
           <Route path="/prezzi/" element={<PricesPage />} />
           <Route path="/chi-siamo/" element={<StaticPage pageKey="chi-siamo" />} />
           <Route path="/redazione/" element={<StaticPage pageKey="redazione" />} />
+          <Route path="/diventa-autore/" element={<DiventaAutorePage />} />
           <Route path="/contatti/" element={<StaticPage pageKey="contatti" />} />
           <Route path="/pubblicita/" element={<StaticPage pageKey="pubblicita" />} />
           <Route path="/privacy/" element={<StaticPage pageKey="privacy" />} />

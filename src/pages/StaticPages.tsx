@@ -72,6 +72,16 @@ const pages: Record<string, PageDef> = {
             i testi a profili che il lettore non può controllare.
           </p>
 
+          <p>
+            Fanno eccezione le analisi degli autori esterni, che riportano nome
+            e qualifica di chi le ha scritte, verificati da noi. Chi vuole
+            proporne una può farlo dalla pagina{" "}
+            <Link to="/diventa-autore/" className="text-accent hover:underline">
+              Diventa autore
+            </Link>
+            .
+          </p>
+
           <h2 className="font-display mb-3 mt-8 text-2xl font-bold text-primary">Come lavoriamo</h2>
           <p>
             Ogni guida parte dalle fonti primarie della materia trattata —

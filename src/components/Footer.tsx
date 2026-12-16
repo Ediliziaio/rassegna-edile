@@ -45,6 +45,7 @@ export default function Footer() {
               ["Osservatorio prezzi", "/prezzi/"],
               ["Chi siamo", "/chi-siamo/"],
               ["Redazione e autori", "/redazione/"],
+              ["Diventa autore", "/diventa-autore/"],
               ["Contatti", "/contatti/"],
               ["Pubblicità e Media Kit", "/pubblicita/"],
               ["Mappa del sito", "/mappa-del-sito/"],

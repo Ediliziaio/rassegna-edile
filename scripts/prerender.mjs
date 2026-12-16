@@ -36,6 +36,7 @@ const categorySlugs = [
 const staticPages = [
   "chi-siamo",
   "redazione",
+  "diventa-autore",
   "contatti",
   "pubblicita",
   "privacy",
