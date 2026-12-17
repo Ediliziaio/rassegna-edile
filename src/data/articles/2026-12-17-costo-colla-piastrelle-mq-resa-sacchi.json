@@ -1,0 +1,203 @@
+[
+  {
+    "slug": "costo-colla-piastrelle-mq-resa-sacchi",
+    "category": "costi",
+    "title": "Quanto costa la colla per piastrelle al m²? Dalla resa ai sacchi consegnati",
+    "metaTitle": "Costo colla per piastrelle al m²: resa e sacchi",
+    "metaDescription": "Calcola il costo della colla per piastrelle al m²: resa in kg, spessore medio, sacchi realmente ordinabili, trasporto e un confronto numerico.",
+    "primaryKeyword": "costo colla per piastrelle al m²",
+    "answerBox": "Il costo della colla per piastrelle al m² si calcola sulla superficie da posare. Usa la resa della scheda e lo spessore medio verificato per stimare i chilogrammi, arrotonda ai sacchi realmente disponibili e aggiungi la consegna. Nell’esempio ipotetico, 60 kg di fabbisogno su 18 m² costano €4,44 o €4,22/m² consegnati secondo i formati.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione",
+    "publishedAt": "2026-12-17T15:00:00+01:00",
+    "updatedAt": "2026-12-17T15:00:00+01:00",
+    "heroAlt": "Sacchi anonimi di adesivo in polvere, con piastrella, bilancia da banco e spatola. Immagine illustrativa generata con IA.",
+    "sections": [
+      {
+        "id": "colla-1",
+        "h2": "Il costo della colla va diviso per la superficie servita",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per stimare il costo della colla per piastrelle al metro quadrato, parti dall’area che verrà effettivamente posata. Applica la resa della scheda tecnica a uno spessore medio verificato per quella lavorazione, aggiungi l’eventuale margine motivato e traduci il risultato nei formati effettivamente ordinabili. Il conto si chiude confrontando i prezzi dei sacchi, il trasporto e gli eventuali oneri dichiarati, sempre sulla stessa superficie. Dividere per i metri quadrati teoricamente coperti da tutti i sacchi comprati farebbe sembrare economica una quantità che il cantiere non userà."
+          },
+          {
+            "type": "p",
+            "text": "L’adesivo va tenuto separato dal prezzo delle piastrelle. Una [scatola di gres](/costi/quante-scatole-gres-pavimento-costo-sfrido-scorta/) si acquista per coprire una geometria, con tagli e una possibile scorta coerente con il lotto; un adesivo in polvere si dimensiona in funzione del sistema di posa e del consumo effettivo. Anche partire dallo stesso pavimento non rende uguali questi due conti. Si può ordinare materiale ceramico di riserva senza dover incollare oggi quella metratura, mentre un sottofondo o una prova che richiedono più adesivo cambiano il fabbisogno anche a numero di piastrelle invariato."
+          },
+          {
+            "type": "p",
+            "text": "Prima di chiedere il prezzo, scrivi se la riga da confrontare include solo la polvere consegnata o un pacchetto di materiali e lavorazioni. Se un preventivo include primer, ripristini e manodopera e l’altro propone soltanto i sacchi, il totale più basso non identifica il costo minore della stessa prestazione. Chiedi gli importi in righe separabili, con indicazione esplicita dell’imposta inclusa o esclusa e delle condizioni di consegna. Per un ordine piccolo, una [soglia di trasporto gratuita](/costi/consegna-materiali-cantiere-costi-servizi/) o un secondo viaggio può pesare più di una modesta differenza nel prezzo a chilogrammo."
+          }
+        ]
+      },
+      {
+        "id": "colla-2",
+        "h2": "Dalla scheda tecnica al fabbisogno della singola commessa",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quando la scheda riporta un coefficiente in chilogrammi per metro quadrato per millimetro, il calcolo preliminare è area per spessore medio ipotizzato per coefficiente. Per esempio, la [pagina ufficiale di Kerakoll](https://it.kerakoll.com/p/h40-no-limits) indica per H40 No Limits una resa di circa 1,25 kg per metro quadrato per millimetro e formati da 25, 5 e 2 kg. La [scheda Mapei attuale di Keraflex Maxi S1](https://cdnmedia.mapei.com/docs/librariesprovider2/products-documents/1_00056_keraflex-maxi-s1-%28fo%29_it-it_93deff55982942f3a4286b15e758860a.pdf?sfvrsn=51033b55_0#page=5) riporta circa 1,2 kg con la stessa unità e distingue il formato della versione grigia da quello della bianca. Sono dati attribuiti a quei prodotti, non valori generali della categoria."
+          },
+          {
+            "type": "p",
+            "text": "Non inserire nella formula l’altezza del dente della spatola come se fosse lo spessore medio risultante. La forma del dente descrive l’utensile; il consumo dipende anche da come viene impiegato, dalla posa prevista e dal rapporto tra supporto e retro della piastrella. Allo stesso modo, lo spessore dichiarato della piastrella non è lo spessore dell’adesivo. Se lo spessore effettivo non è noto, usa un intervallo concordato per il preventivo e verifica il consumo con una prova rappresentativa prima di fissare la quantità, quando fattibile."
+          },
+          {
+            "type": "p",
+            "text": "Quando la scheda esprime invece consumi indicativi per lavorazione o tipo di spatola, conserva quella base di misura. Non inventare uno spessore per far entrare a forza un secondo prodotto nello stesso foglio. Due alternative possono essere confrontate solo dopo che chi è responsabile della posa ha verificato che ciascuna sia adatta al supporto, al rivestimento e alle condizioni previste. E anche allora, il coefficiente più piccolo non dichiara da solo quale opzione costi meno: formati disponibili, cifra pagata per il sacco e metodo previsto devono entrare nella stessa verifica."
+          },
+          {
+            "type": "p",
+            "text": "Se le condizioni cambiano tra le zone, non fare una media a occhio tra due valori. Calcola ogni area a parte e somma i chilogrammi pertinenti: un tratto regolare e un tratto con supporto diverso non pesano allo stesso modo quando hanno metrature molto diverse. Non conteggiare due volte le superfici di passaggio. Soprattutto, non attribuire all’adesivo la funzione di correggere un sottofondo che richiede una preparazione separata. Il preventivo diventa più utile se mostra dove finisce la stima dell’adesivo e dove inizia un’altra voce di lavorazione."
+          }
+        ]
+      },
+      {
+        "id": "colla-3",
+        "h2": "Una prova separa il consumo utile dalla quantità preparata",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un controllo pratico può partire da una zona nota, con formato, supporto e modalità previsti per il lavoro reale. Registra quanta polvere secca è stata prelevata, quale superficie è stata completata e quanta miscela è rimasta da scartare. Non cambiare in prova metodo o prodotto rispetto a ciò che vuoi stimare. La verifica riguarda il consumo, non autorizza a ridurre il materiale necessario a ottenere la posa prevista. Se l’area campione non rappresenta una parte più impegnativa dell’intervento, quest’ultima richiede un valore distinto."
+          },
+          {
+            "type": "p",
+            "text": "Per un confronto contabile usa sempre la stessa unità: chilogrammi di polvere secca. Pesare solo il secchio con la miscela bagnata e confrontarlo direttamente con il peso dei sacchi produce una cifra diversa perché comprende l’acqua. Puoi registrare la polvere prelevata prima della preparazione, separando ciò che hai eventualmente lasciato nel sacco da ciò che è stato miscelato e non utilizzato. Un dato raccolto in questo modo è utile anche al preventivo successivo: spiega come hai ottenuto il consumo dichiarato e su quale superficie."
+          },
+          {
+            "type": "p",
+            "text": "Tieni distinte tre quantità: quella che serve alla lavorazione, quella preparata ma non utilizzabile in seguito e quella ancora disponibile come materiale secco. Non trattare tutte come sfrido. Il residuo di un sacco aperto non ha per forza il valore di un sacco integro; dipende dalle condizioni applicabili e da un uso successivo realmente previsto. Anche un sacco chiuso non vale come rimborso se il venditore non accetta il reso. Nel confronto iniziale, conteggia l’intero importo da pagare e annota a parte l’eventuale recupero verificato."
+          },
+          {
+            "type": "p",
+            "text": "Un margine separato per l’incertezza ha senso solo se si capisce che cosa copre. Può dipendere da un consumo campione poco rappresentativo o da una piccola zona misurata più tardi, ma non deve contare di nuovo uno scarto già incluso nel consumo misurato. Se il fabbisogno registrato dalla prova comprende tutto quello che è stato effettivamente prelevato, compresa la miscela non usata, distingui quel risultato da quello ottenuto solo con la resa teorica. Le due stime possono coesistere, purché non siano sommate come due materiali diversi."
+          }
+        ]
+      },
+      {
+        "id": "colla-4",
+        "h2": "Esempio: sessanta chilogrammi su diciotto metri quadrati",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prendiamo diciotto metri quadrati e un coefficiente illustrativo di 1,25 kg per metro quadrato per millimetro, preso dalla scheda del prodotto dell’esempio. Con spessore medio effettivo di 2,5 millimetri, qui ipotizzato e non consigliato come valore di posa, la stima è 56,25 kg. Si aggiungono 3,75 kg di margine documentato nello scenario, per arrivare a 60 kg da coprire. La cifra finale serve a simulare l’ordine, non a sostituire la verifica sulla posa. Manteniamo identici cantiere, adesivo e condizioni di fornitura tra le alternative."
+          },
+          {
+            "type": "p",
+            "text": "Supponiamo che l’offerta A venda soltanto il sacco da 25 kg, a 24 euro, con consegna a 8 euro. Per coprire 60 kg occorre comprare tre sacchi, cioè 75 kg. Il totale consegnato è 80 euro: 72 di prodotto più 8 di trasporto. Sui diciotto metri quadrati utili fa 4,44 euro al metro quadrato, arrotondato ai centesimi. I quindici chili che superano il fabbisogno ipotizzato non sono automaticamente scarto: sono eccedenza dell’ordine, il cui eventuale utilizzo va valutato separatamente."
+          },
+          {
+            "type": "p",
+            "text": "Nell’offerta B sono disponibili i sacchi da 25 kg allo stesso prezzo e quelli da 5 kg a 7 euro, con consegna a 14 euro. I due sacchi grandi e i due piccoli coprono esattamente i 60 kg preventivati. Il totale è 76 euro: 48 più 14 di merce e 14 di trasporto. Sulla medesima superficie il costo consegnato è 4,22 euro al metro quadrato. In B il formato da 5 kg costa più al chilogrammo rispetto a quello da 25, eppure il totale pagato è minore. Questi sono importi ipotetici su una base omogenea, non quotazioni di mercato."
+          },
+          {
+            "type": "p",
+            "text": "Prova poi a far salire il fabbisogno a 62 kg dopo una nuova misurazione. Se per B è disponibile nello stesso ordine un sacco da 2 kg a 4 euro e la consegna resta invariata, il totale sale a 80 euro. A quel punto non c’è più differenza di prezzo consegnato rispetto ad A; cambia invece la quantità che rimane in cantiere. Se non esiste la confezione da 2 kg e B aggiunge un altro sacco da 5 kg, il totale sale a 83 euro con le condizioni ipotizzate. Il vantaggio iniziale dipende quindi dalla soglia di acquisto, non da una graduatoria permanente tra rivenditori."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Offerta ipotetica",
+              "Sacchi",
+              "Merce",
+              "Consegna",
+              "Totale",
+              "Per 18 m²"
+            ],
+            "rows": [
+              [
+                "A",
+                "3 × 25 kg",
+                "€72",
+                "€8",
+                "€80",
+                "€4,44/m²"
+              ],
+              [
+                "B",
+                "2 × 25 kg + 2 × 5 kg",
+                "€62",
+                "€14",
+                "€76",
+                "€4,22/m²"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "colla-5",
+        "h2": "Chiedi due prezzi che rimangano confrontabili al momento dell’ordine",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Invia al rivenditore una sola riga tecnica comune con prodotto, variante e quantità netta che deve poter coprire. Chiedi di risponderti con combinazione di formati, quantità disponibile nella data utile, valore della merce e trasporto. Se è previsto un minimo d’ordine o il ritiro al banco, indica come viene gestito. L’eventuale viaggio di ritiro non sparisce perché manca dalla fattura del fornitore: nel confronto economico puoi tenerlo visibile come costo separato, senza attribuirgli un importo che non hai rilevato."
+          },
+          {
+            "type": "p",
+            "text": "Verifica anche se i formati piccoli sono davvero disponibili nello stesso canale e nello stesso momento di consegna. Il catalogo del produttore può indicare che un formato esiste senza promettere che un rivenditore lo tenga a magazzino. Chiedi se il prezzo cambia quando la consegna viene divisa o quando una parte dell’ordine arriva dopo. Un sacco piccolo acquistato in un secondo momento non ha più necessariamente le condizioni del preventivo iniziale. Prima dell’ordine chiedi anche le condizioni di restituzione se la possibilità di reso è essenziale per scegliere."
+          },
+          {
+            "type": "p",
+            "text": "Se il fornitore propone una sostituzione, non applicare il nuovo prezzo ai chilogrammi stimati per il prodotto precedente. Riapri la verifica tecnica e controlla la resa, il formato reale e le condizioni del sistema. La differenza fra un prodotto disponibile oggi e un prodotto specificato che arriva domani è una decisione sulla commessa, non una scusa per considerarli equivalenti senza conferma. Per mantenere il prospetto leggibile annota in una riga il motivo della variante e usa la stessa definizione di area servita per entrambe le alternative."
+          },
+          {
+            "type": "p",
+            "text": "Se dopo l’ordine arriva una variante di metratura, riparti dal fabbisogno aggiornato e attribuisci quanto è già in cantiere solo dopo aver verificato che sia utilizzabile. Un sacco non ancora consegnato non è scorta disponibile sul posto. Un avanzo promesso a un altro intervento non può essere assegnato due volte. Conserva nel foglio il preventivo iniziale e l’ordine aggiornato, con la data di ciascuno, così puoi spiegare se la differenza deriva dai chilogrammi, dai formati, dal trasporto o dal prezzo unitario."
+          },
+          {
+            "type": "p",
+            "text": "Una colonna utile, accanto ai prezzi, è la data entro cui l’offerta è valida. Se la merce verrà acquistata per fasi, non usare una tariffa scaduta per imputare il costo di un ordine che non puoi più fare alle stesse condizioni. Puoi riportare una base provvisoria e sostituirla in seguito con il valore confermato, mantenendo visibile il motivo del cambiamento. Registra anche chi sostiene l’onere della movimentazione finale: una consegna al cancello non equivale necessariamente alla consegna presso il punto concordato per iniziare i lavori."
+          },
+          {
+            "type": "p",
+            "text": "Il formato del sacco incide anche su come controlli il residuo, ma non autorizza a stimare un risparmio di tempo senza una misura. Se una parte della lavorazione è prevista per un secondo accesso, tieni separato ciò che aprirai nel primo turno. Un mix di grandi e piccoli può acquistare il peso giusto e comunque essere scomodo se il prodotto serve in un altro momento o luogo. Viceversa, una confezione grande integra può risolvere una parte del fabbisogno futuro se esiste un impiego già previsto. Sono condizioni da annotare, non motivi per abbassare il costo teorico dell’ordine già pagato."
+          }
+        ]
+      },
+      {
+        "id": "colla-6",
+        "h2": "Il confronto resta utile anche dopo la posa",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A fine lavoro registra i chilogrammi ordinati, quelli effettivamente prelevati, gli eventuali resi e i sacchi integri rimasti. Riporta il costo di consegna senza confonderlo con il materiale consumato. Se una parte della scorta è stata trasferita a un’altra commessa, annota che quel materiale resta disponibile altrove, invece di chiamarlo perdita o di presentarlo come risparmio già realizzato. Questa separazione serve anche quando un preventivo successivo usa la commessa precedente come riferimento: la quantità in fattura e il consumo specifico rispondono a domande diverse."
+          },
+          {
+            "type": "p",
+            "text": "Per leggere rapidamente il risultato, tieni due indicatori su due righe. Il primo è il costo consegnato diviso per la superficie realmente servita, adatto a confrontare due decisioni d’acquisto alla stessa data e a pari prestazione. Il secondo è il consumo registrato di polvere secca per la superficie verificata, utile per riconoscere quando la futura stima richiede una prova nuova. Nessuno dei due indicatori decide da solo se siano state incluse le lavorazioni di preparazione, se il materiale sia adatto o se le condizioni del cantiere siano rimaste identiche."
+          },
+          {
+            "type": "p",
+            "text": "Infine, se il tuo preventivo include anche piastrelle e posa, conserva una voce distinta per i sacchi, una per ciò che è compreso nella consegna e una per la prestazione del posatore. In questo modo chi rilegge l’offerta può capire perché la spesa cambia senza attribuire la differenza a un prodotto sbagliato. La cifra per metro quadrato è utile quando permette di tornare ai numeri che l’hanno generata: area, consumo, ordine, trasporto e condizioni effettive. Senza questi passaggi, due importi apparentemente confrontabili possono ancora descrivere acquisti diversi."
+          },
+          {
+            "type": "p",
+            "text": "Copertina: fotografia illustrativa generata con intelligenza artificiale; i sacchi non rappresentano le confezioni del produttore."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Un sacco da 25 kg copre sempre lo stesso numero di metri quadrati?",
+        "a": "No. Dipende da prodotto, modalità e spessore effettivi. Usa la resa riferita alla lavorazione e verifica il consumo su una zona rappresentativa."
+      },
+      {
+        "q": "Conviene comprare soltanto i sacchi con prezzo al chilo più basso?",
+        "a": "Non necessariamente. Confronta il totale dei formati in grado di coprire lo stesso fabbisogno, inclusa la consegna, senza presumere un reso o un impiego dell’avanzo."
+      }
+    ],
+    "related": [
+      "quante-scatole-gres-pavimento-costo-sfrido-scorta",
+      "consegna-materiali-cantiere-costi-servizi",
+      "costo-massetto-premiscelato-mq-spessori"
+    ],
+    "tags": [
+      "costi e preventivi",
+      "posa piastrelle",
+      "adesivi"
+    ]
+  }
+]
