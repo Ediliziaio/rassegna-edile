@@ -1,0 +1,169 @@
+[
+  {
+    "slug": "costo-noleggio-torre-faro-cantiere",
+    "category": "costi",
+    "title": "Quanto costa noleggiare una torre faro da cantiere? Canone, trasporto e consumi",
+    "metaTitle": "Costo noleggio torre faro da cantiere: canone e consumi",
+    "metaDescription": "Confronta il costo di noleggio di una torre faro: canone, trasporto, consumi, ore effettive e proroghe. Esempio a quattro giornate.",
+    "primaryKeyword": "costo noleggio torre faro cantiere",
+    "answerBox": "Somma canone per i giorni fatturati, consegna e ritiro, consumi e servizi accessori. Confronta solo offerte che coprono gli stessi punti negli stessi orari. Nell’esempio ipotetico di 32 ore utili, una torre autonoma costa €421,04 e un’elettrica €403,14, con una fonte idonea già disponibile.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione",
+    "publishedAt": "2026-12-17T07:00:00+01:00",
+    "updatedAt": "2026-12-17T07:00:00+01:00",
+    "heroAlt": "Torre faro mobile che illumina un piazzale di cantiere al crepuscolo. Immagine illustrativa generata con IA.",
+    "sections": [
+      {
+        "id": "torre-faro-1",
+        "h2": "Prima definisci dove e quando deve arrivare la luce",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La tariffa giornaliera di una torre faro non è il costo dell’illuminazione in cantiere. Confronta il totale delle giornate fatturate, della consegna e del ritiro, dell’energia o carburante e degli accessori richiesti. Ma confrontalo solo fra offerte che coprono gli stessi punti di lavoro, negli stessi orari, con le condizioni di alimentazione e installazione già verificate. Nel caso ipotetico di questa guida quattro giorni di nolo per 32 ore utili costano €421,04 con una torre autonoma e €403,14 con una torre elettrica alimentata da un quadro esistente e idoneo. Non sono prezzi di mercato né un confronto fra prodotti commerciali."
+          },
+          {
+            "type": "p",
+            "text": "Il primo dato sta sulla pianta, non sul preventivo. Evidenzia la zona in cui si lavora, il tragitto per arrivarci e il punto di carico effettivamente usato. Segna anche gli ostacoli che cambiano durante il turno: un mezzo in sosta, una barriera provvisoria, il materiale che arriva a metà serata. Due offerte possono citare la stessa superficie illuminata e risolvere due problemi diversi: una copre bene una distesa libera, l’altra deve servire una zona spezzata da ostacoli. Per confrontarle descrivi il risultato richiesto, non il numero di lampade."
+          },
+          {
+            "type": "p",
+            "text": "Abbina alla pianta una tabella con giorno, fascia in cui serve luce e attività prevista. Distingui preparazione, lavorazione e uscita: se il lavoro dura sei ore ma una squadra entra prima ed esce dopo, il periodo da coprire può essere più lungo. Sull’altra colonna scrivi quando la macchina deve essere fisicamente presente. Una settimana di disponibilità e quattro accensioni serali sono due cose diverse. Senza queste informazioni arriva un prezzo apparentemente preciso ma riferito a un calendario che non hai chiesto."
+          },
+          {
+            "type": "p",
+            "text": "Nella [spiegazione del produttore su lumen e lux](https://www.atlascopco.com/it-it/construction-equipment/resources/blog/understanding-the-fundamentals-behind-our-light-towers), i primi descrivono l’emissione della sorgente e i secondi la luce che raggiunge una superficie. Dunque non basta ordinare il modello con più lumen o dividere un dato di targa per l’area del cantiere. Un disegno con copertura dichiarata serve a fare la prima scrematura, non a dimostrare la resa sul posto. Chiedi come è ottenuto il dato della scheda e fai validare da chi è incaricato del cantiere sia i punti da servire sia le prestazioni necessarie per le lavorazioni effettive."
+          }
+        ]
+      },
+      {
+        "id": "torre-faro-2",
+        "h2": "Giorni di nolo, ore di utilizzo e servizi sono grandezze diverse",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per il canone trascrivi le date di inizio e fine con gli orari, senza sostituirle con il numero delle notti. L’accordo può legare la decorrenza alla consegna, alla disponibilità per il ritiro o a una fascia concordata. Fatti scrivere se cambia il conteggio quando il mezzo è pronto ma il noleggiatore non può passare, oppure quando lo rinvii tu. Se le due offerte si riferiscono a inizi o fini diversi, il prezzo unitario non può dirti quale costa meno a parità di calendario."
+          },
+          {
+            "type": "p",
+            "text": "Domanda poi cosa comprende un canone base. Il trasporto di andata e quello di ritorno sono entrambi nel totale? È incluso il servizio necessario per mettere la macchina a disposizione nel punto concordato o il vettore si ferma dove può accedere? Non aggiungere automaticamente una cifra per ogni voce: annota per ciascuna «inclusa», «esclusa» o «da confermare». Lasciare un costo ignoto nella terza categoria è più utile che trasformarlo in uno zero. Per questa parte aiuta la guida ai [costi di consegna in cantiere](/costi/consegna-materiali-cantiere-costi-servizi/)."
+          },
+          {
+            "type": "p",
+            "text": "Se la scheda commerciale riporta un limite di ore, chiedi qual è il dato che farà fede e come viene consegnato il riscontro al ritiro. Nel caso di un mezzo che resta fermo molto tempo, il costo maggioritario può essere il canone, non il combustibile. Se invece i turni si allungano, un tetto alle ore comprese può far crescere il conto oltre alla maggiore energia. Non è detto che esista una soglia in ogni contratto; per mettere due proposte sullo stesso piano, serve sapere se esiste in ciascuna delle due."
+          },
+          {
+            "type": "p",
+            "text": "Fai una distinzione anche fra deposito e costo. Una cauzione rimborsabile impegna liquidità ma non si somma al prezzo atteso del servizio; una quota non restituita, se pattuita, è altra cosa. Nella stessa tabella registra separatamente eventuali franchigie o addebiti subordinati a un evento, senza presentarli come costi certi. La comparazione avrà un totale ordinario determinato e una riga di esposizione a condizioni particolari. Il responsabile acquisti potrà così confrontare anche il flusso di cassa senza confonderlo con il prezzo."
+          }
+        ]
+      },
+      {
+        "id": "torre-faro-3",
+        "h2": "Quando rete e autonomia sono offerte confrontabili",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Una torre elettrica senza motore a bordo non significa che l’energia sia già disponibile. La [gamma di torri elettriche Atlas Copco](https://www.atlascopco.com/it-it/construction-equipment/products/light-towers/electric) è un esempio di equipaggiamenti alimentati da una fonte esterna. Prima di attribuire all’offerta solo una spesa per chilowattora, accerta che il punto previsto sia utilizzabile nelle fasce richieste, con la soluzione già valutata dai responsabili competenti. Non contare su una presa qualsiasi o sull’ipotesi che la fonte resterà accesa quando chiude un altro reparto. Se quella premessa non regge, si torna a confrontare servizi diversi."
+          },
+          {
+            "type": "p",
+            "text": "Per l’offerta autonoma usa un dato di consumo applicabile alla configurazione effettivamente proposta. Moltiplica le ore stimate per il consumo orario adottato e per il prezzo unitario del combustibile a tuo carico. Verifica prima se il servizio include un quantitativo iniziale, se il livello va reintegrato al ritiro e se il fornitore applica un prezzo o una voce diversi in caso di rimborso a fine noleggio. Non sommare un pieno al consumo calcolato se stai già contabilizzando lo stesso combustibile come fornitura inclusa."
+          },
+          {
+            "type": "p",
+            "text": "Per l’elettrico la formula teorica è potenza assorbita media in chilowatt per ore, moltiplicata per un costo dell’energia confrontabile. Non sostituire la potenza assorbita dichiarata per quella configurazione con il solo numero ricavato sommando i watt nominali incisi sui proiettori. E non attribuire al quadro già disponibile un secondo costo fisso che pagheresti comunque, salvo che il lavoro comporti un servizio aggiuntivo. Se è previsto un addebito separato, inserisci l’importo di offerta e specifica se include anche consumo e servizio."
+          },
+          {
+            "type": "p",
+            "text": "Anche una torre ibrida richiede una descrizione del servizio, non una detrazione forfettaria sul gasolio. La [scheda della HiLight MI+ 6](https://www.atlascopco.com/it-it/construction-equipment/products/light-towers/hybrid-portable-light-tower/hilight-mi-plus-6) distingue copertura e autonomia in funzione della modalità e del livello di emissione considerato. Questo esempio spiega perché un’offerta con una dicitura come «uso a batterie» va accompagnata dalla durata richiesta e dalle condizioni a cui si riferisce. Non trasferire i dati di un dispositivo ad altri, né stimare che tutto il turno sarà coperto in una modalità se la soluzione proposta non lo documenta."
+          }
+        ]
+      },
+      {
+        "id": "torre-faro-4",
+        "h2": "Esempio: quattro sere, stesso servizio, costi diversi per diciotto euro",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il caso è inventato per mostrare il calcolo, non riproduce le condizioni di un’impresa o un listino. Lavorazione serale per quattro giornate, otto ore di luce per giornata compresa la fase di accesso e fine turno: 32 ore complessive. Il sopralluogo ipotizzato ha già confermato che entrambe le configurazioni coprono lo stesso percorso e la stessa zona operativa. Per l’offerta elettrica esiste già una fonte idonea, disponibile nel periodo. Nessuna seconda macchina o fornitura di emergenza fa parte dello scenario. Per leggibilità i valori sono tutti al netto IVA."
+          },
+          {
+            "type": "p",
+            "text": "**Offerta A, autonoma.** Canone di €74 al giorno per quattro giorni, quindi €296. Consegna più ritiro: €96. Consumo assunto 0,55 litri per ora e prezzo ipotetico del carburante €1,65 al litro. Sono 17,60 litri equivalenti, cioè €29,04 per il funzionamento. Il totale è €296 + €96 + €29,04 = €421,04. Nell’esempio non ci sono oneri aggiuntivi per gli accessori indispensabili a quella configurazione, perché l’ipotesi li considera inclusi. Il rapporto per ora utile è €421,04 diviso 32, pari a circa €13,16."
+          },
+          {
+            "type": "p",
+            "text": "**Offerta B, elettrica.** Canone di €58 al giorno per quattro giorni, cioè €232. Trasporto complessivo €108; servizio accessorio di connessione concordato €52 una tantum. L’assorbimento medio ipotizzato è 1,20 chilowatt e il costo del chilowattora €0,29: 38,40 chilowattora per €11,14, arrotondati solo al centesimo finale. Totale €232 + €108 + €52 + €11,14 = €403,14, pari a circa €12,60 per ora utile. Non vengono aggiunte tariffe fisse già sostenute per la fonte esistente e non viene imputato alcun gruppo elettrogeno."
+          },
+          {
+            "type": "p",
+            "text": "La differenza è €17,90 in favore dell’offerta B nella configurazione descritta. Un extra elettrico di €18 da aggiungere a B, a parità di tutto il resto, porterebbe il totale a €421,14 contro €421,04: un cambio di ordine di appena dieci centesimi. Non è una previsione sulla convenienza generale del gasolio o della rete. È un modo per misurare quanto sia fragile il vantaggio rispetto a una voce ancora da confermare e per decidere quale domanda fare per prima al fornitore."
+          }
+        ]
+      },
+      {
+        "id": "torre-faro-5",
+        "h2": "Una proroga cambia il preventivo anche quando non accendi la torre",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Nel caso ipotetico, se una quinta giornata di nolo è addebitata ma non c’è un altro turno, A sale a €495,04 e B a €461,14, perché si aggiunge solo un giorno di canone e non viene ipotizzato un secondo trasporto. Il divisore resta 32 ore utili. Se invece lavori davvero la quinta sera per otto ore, aggiungi anche €7,26 di carburante ad A e circa €2,78 di energia a B: i totali diventano €502,30 e €463,92 per 40 ore. Le due simulazioni non sono intercambiabili."
+          },
+          {
+            "type": "p",
+            "text": "Prima di firmare, calcola personalmente entrambe le eventualità con la tariffa di proroga scritta, che può essere diversa da quella del prezzo base. Un giorno senza luce aggiuntiva ma con consegna o ritiro riprogrammati potrebbe generare un costo logistico e non soltanto un canone. Se il ritardo deriva dal vettore, verifica cosa hai concordato sulla comunicazione di fine uso e su chi è tenuto a ritirare. L’articolo sul [nolo mensile del ponteggio e sulle proroghe](/costi/costo-ponteggio-mese-proroga/) mostra un altro caso in cui disponibilità del mezzo e durata delle lavorazioni non coincidono."
+          },
+          {
+            "type": "p",
+            "text": "C’è poi un caso in cui il confronto numerico va proprio rifatto: al sopralluogo non si conferma la fonte prevista per B. Non mettere il gasolio della torre autonoma in una riga e nella riga B solo il prezzo di una torre elettrica senza fonte. Se una nuova configurazione prevede un gruppo separato, quantifica il suo noleggio, rifornimento e trasporto evitando doppi conteggi, e falla valutare per il luogo specifico. Oppure escludi B dal confronto e chiedi un’altra proposta completa. Un prezzo per una soluzione inutilizzabile non è un prezzo basso."
+          },
+          {
+            "type": "p",
+            "text": "Anche il maltempo o lo slittamento della sequenza possono spostare la priorità dei servizi. Per ciascuna offerta chiedi se puoi concordare un ritiro anticipato, come viene gestito un guasto durante la fascia operativa e con quali tempi è prevista una sostituzione. Evita di attribuire un valore inventato a un’ora di fermo: se hai un costo interno documentato, mettilo in uno scenario distinto e non nel conto ordinario. La possibilità di rispettare l’orario va verificata prima, non dopo che l’impresa ha organizzato persone e accessi."
+          }
+        ]
+      },
+      {
+        "id": "torre-faro-6",
+        "h2": "La richiesta da mandare ai noleggiatori e il controllo a fine nolo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prepara una scheda unica con la pianta, i punti in cui serve luce, le fasce reali, il tipo di disponibilità richiesto e chi ha verificato la fonte prevista. Trasmetti gli stessi dati ai fornitori e chiedi due importi separati: servizio completo alle condizioni date e costo di un giorno di estensione senza secondo trasporto. Invitali a indicare esplicitamente le ipotesi e le voci non comprese. Se qualcuno propone un modello alternativo, la proposta è utile a condizione che dichiari quale prestazione offre e che il cantiere ne possa verificare l’idoneità."
+          },
+          {
+            "type": "p",
+            "text": "In risposta chiedi una data precisa di consegna, la modalità di riconsegna e una descrizione di energia, carburante ed eventuali accessori a tuo carico. Fai riportare separatamente il prezzo della configurazione ordinaria, ciò che pagheresti solo in caso di proroga o altri eventi e l’importo che devi solo anticipare. Prima di ordinare, incrocia le risposte con il programma della squadra; una disponibilità a partire da metà sera non è equivalente a una consegna prima che il sito perda la luce naturale."
+          },
+          {
+            "type": "p",
+            "text": "Alla consegna registra, nei moduli previsti, gli orari effettivi, la dotazione ricevuta, le eventuali condizioni particolari già segnalate e le letture utilizzate per il rendiconto se fanno parte dell’accordo. Non improvvisare verifiche tecniche sul mezzo: chiedi la documentazione e segui le verifiche di cantiere con le persone incaricate. Conserva conferma di fine utilizzo e ritiro insieme al preventivo: ti permettono di riconciliare il consuntivo senza confondere le sere di lavoro con il periodo di disponibilità fatturato."
+          },
+          {
+            "type": "p",
+            "text": "Quando chiudi la commessa, confronta il totale a preventivo con quello addebitato per voce, non solo il prezzo finale. Scopri così se lo scarto è una sera aggiunta, un accessorio non incluso o una condizione di ritiro diversa da quella iniziale. Registra le ore effettivamente servite a fianco delle giornate di nolo: la prossima volta potrai stimare un cantiere simile con un dato interno comparabile. La scelta resta legata allo stesso criterio: prima il servizio verificabile, poi il prezzo che lo rende utilizzabile."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Il costo orario della torre coincide con il canone diviso per otto?",
+        "a": "No. Dividi il costo completo per le ore effettivamente servite; giorni di disponibilità e ore di luce non coincidono sempre."
+      },
+      {
+        "q": "Una torre faro elettrica conviene sempre?",
+        "a": "No. Confrontala solo se la fonte elettrica idonea è disponibile nelle fasce richieste e se entrambi i preventivi coprono lo stesso servizio."
+      }
+    ],
+    "related": [
+      "consegna-materiali-cantiere-costi-servizi",
+      "costo-ponteggio-mese-proroga"
+    ],
+    "tags": [
+      "costi e preventivi",
+      "cantiere",
+      "noleggio"
+    ]
+  }
+]
