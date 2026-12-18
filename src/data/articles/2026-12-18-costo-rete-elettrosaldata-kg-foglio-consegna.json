@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "costo-rete-elettrosaldata-kg-foglio-consegna",
+    "category": "costi",
+    "title": "Quanto costa la rete elettrosaldata? Dal prezzo al chilo al costo consegnato",
+    "metaTitle": "Costo rete elettrosaldata: al kg, a foglio e al m²",
+    "metaDescription": "Confronta il costo della rete elettrosaldata al kg e a foglio: peso reale in offerta, minimo ordinabile, scarico e costo al m² con un esempio.",
+    "primaryKeyword": "costo rete elettrosaldata al kg e a foglio",
+    "answerBox": "Per confrontare la rete elettrosaldata al kg e a foglio, parti dai pezzi della distinta, usa la base di peso dichiarata e aggiungi trasporto e scarico equivalenti. Dividi il totale per la superficie dell’opera, non per l’area comprata. In un esempio ipotetico su 42 m², le forniture costano €4,10 e €3,86/m² consegnate.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione",
+    "publishedAt": "2026-12-18T07:00:00+01:00",
+    "updatedAt": "2026-12-18T07:00:00+01:00",
+    "heroAlt": "Pannelli rettangolari di rete elettrosaldata accatastati in deposito, con metro accanto. Immagine illustrativa generata con IA.",
+    "sections": [
+      {
+        "id": "rete-costo-1",
+        "h2": "Il costo corretto si misura sulla superficie da servire",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per confrontare il costo della rete elettrosaldata, fissa prima la quantità di fogli prevista dalla distinta e il luogo esatto di consegna. Poi converti il prezzo al chilo nel costo di quei fogli, aggiungi le voci logistiche e dividi per i metri quadrati dell’opera servita. Se un preventivo si ferma al prezzo dell’acciaio e l’altro comprende lo scarico, i due numeri non descrivono ancora lo stesso acquisto. E quando ci sono tagli, giunzioni o pannelli interi non frazionabili, l’area acquistata può essere più grande dell’area di progetto senza che la differenza sia tutta materiale buttato."
+          },
+          {
+            "type": "p",
+            "text": "Qui confrontiamo la sola fornitura di reti in fogli. Assemblaggio, posa, distanziatori, legature e lavorazioni speciali restano fuori, salvo una riga esplicita nella richiesta. La classe dell’acciaio, il diametro, la maglia, le dimensioni utilizzabili e la quantità approvata sono dati di partenza, non leve per ridurre il costo. Se una scuola, un capannone o una piccola opera privata hanno indicazioni diverse, l’ufficio acquisti lavora sulla propria distinta. Questa guida non stabilisce quale armatura installare, come sovrapporla o come sostituire quella prevista."
+          },
+          {
+            "type": "p",
+            "text": "Il dato che vale la pena salvare a fine confronto è un totale replicabile: quantità, base di tariffazione, costi fissi e servizi inclusi. È più utile di un appunto con scritto soltanto “rete a un euro e qualcosa”. Alla prossima revisione il fornitore potrebbe cambiare soltanto il costo della consegna; senza le voci distinte, il preventivista non saprebbe se deve aggiornare il prezzo del metallo, il ricarico per l’ordine piccolo o entrambi."
+          }
+        ]
+      },
+      {
+        "id": "rete-costo-2",
+        "h2": "Identifica il foglio e il peso della sua scheda",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La [tabella italiana di Pittini](https://www.pittini.com/prodotti/edilizia/reti-elettrosaldate-standard/rete-elettrosaldata-italia/) riporta per il tipo 620 HD 2×3 in B450C, con fili da 6 mm e maglia 20 × 20 cm, 13,32 kg per il pannello 200 × 300 cm. La riga 620 HD da 225 × 400 cm riporta 20,65 kg. Le superfici geometriche sono rispettivamente 6 e 9 m². I rapporti ricavati da quelle righe sono circa 2,22 e 2,29 kg per metro quadrato: non usare il primo rapporto per ricostruire il peso del secondo formato. La [scheda di Ferriera Lamifer](https://www.lamifer.it/rete-elettrosaldata-distanziatori/) conferma che entrambe le taglie fanno parte delle misure commerciali del settore, ma per il conteggio serve il dato del prodotto effettivamente offerto."
+          },
+          {
+            "type": "p",
+            "text": "Nel preventivo tieni distinte tre cose: il peso unitario dichiarato, il peso usato per fatturare e il peso che il mezzo dovrà portare. Possono partire dalla stessa scheda, ma non hanno automaticamente lo stesso valore. Chiedi se il venditore fattura il peso teorico concordato, il peso netto alla bilancia o un altro criterio dichiarato e come gestisce le differenze. L’imballo può avere rilievo logistico; non presumere che faccia parte dei chilogrammi fatturati come acciaio. Se la riga è un prezzo a foglio, il peso resta utile per controllare che codice e formato corrispondano e per organizzare l’arrivo."
+          },
+          {
+            "type": "p",
+            "text": "Una conferma leggibile riporta codice, dimensioni e quantità in pezzi. Due righe con la stessa dicitura abbreviata possono appartenere a formati diversi: se il riferimento non li distingue, non tentare di sciogliere il dubbio dal solo prezzo. Fai riportare la scheda sul preventivo con un riferimento scritto e conserva la revisione della distinta a cui quella offerta risponde. È una piccola accortezza che evita un confronto rifatto da zero quando arriva la conferma d’ordine."
+          }
+        ]
+      },
+      {
+        "id": "rete-costo-3",
+        "h2": "Dalla superficie del progetto ai fogli ordinabili",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il numero da comprare viene dalla distinta, non dall’area totale divisa per la superficie commerciale e arrotondata per eccesso. Quella divisione dà, al più, un controllo preliminare. Può non vedere due zone separate che esigono pezzi diversi, una porzione che consuma un foglio per ricavarne un solo elemento utile oppure il fatto che gli sfridi di una zona non siano utilizzabili nell’altra. Controlla che l’elaborato distingua i pezzi necessari, l’impiego già previsto di eventuali ritagli e le quantità che il venditore impone per la sua confezione commerciale."
+          },
+          {
+            "type": "p",
+            "text": "Nella richiesta d’offerta puoi allegare distinte già controllate per due formati dello stesso prodotto solo se entrambe rispondono alle prescrizioni del progetto. Scrivi quale revisione e quale formato stai quotando. Non chiedere al venditore di convertire il totale dei metri quadrati in una quantità “equivalente” senza documentare ciò che cambia. Se il formato alternativo resta da verificare, contrassegnalo come alternativa non ordinabile e lascia l’acquisto sulla soluzione già approvata. Il risparmio è un dato comparativo, non una conferma tecnica."
+          },
+          {
+            "type": "p",
+            "text": "Chiedi poi quale quantità è effettivamente vendibile. I pannelli per pacco indicati in un catalogo descrivono una confezione, non dimostrano che il rivenditore la apra o che pretenda la confezione intera. Un minimo di otto pannelli può non coincidere con il pacco di fabbrica e non rappresenta una raccomandazione di scorta. In un foglio acquisti separa fabbisogno approvato, minimo commerciale e pezzi ordinati: così sai perché compaiono pannelli aggiuntivi. Non togliere il valore dei residui dal totale se non c’è un impegno di reso o un impiego già documentato altrove."
+          }
+        ]
+      },
+      {
+        "id": "rete-costo-4",
+        "h2": "Chiarisci che cosa comprende il prezzo al chilo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La [pagina commerciale di Tem Sider](https://temsider.com/pages/prezzi-e-misure-rete-elettrosaldata) distingue un importo base franco magazzino di partenza da un extra dimensionale e spiega che i valori esposti per l’extra sono indicativi. È un esempio di quotazione scomposta, non una rilevazione del prezzo finale nella tua zona. Se il rivenditore ti offre già un prezzo unitario complessivo, non aggiungere di nuovo un extra per il diametro se è compreso. Se invece espone soltanto una maggiorazione, chiedi quale base si sommi e fino a quando l’offerta è valida."
+          },
+          {
+            "type": "p",
+            "text": "Per portare le offerte sullo stesso piano, compila due colonne con la stessa sequenza. Scrivi il numero di pannelli ordinati, il peso unitario se rilevante e il prezzo della merce. Sotto indica maggiorazioni fisse, trasporto, scarico fino al punto convenuto e altre prestazioni richieste. Attribuisci alla fornitura una sola quota di un’eventuale consegna condivisa, con un criterio esplicito, anziché imputare per intero il viaggio a ciascun materiale. La [guida ai costi di consegna](/costi/consegna-materiali-cantiere-costi-servizi/) aiuta a distinguere corriere, mezzo con scarico e movimentazione oltre il punto pattuito."
+          },
+          {
+            "type": "p",
+            "text": "Non sostituire il prezzo della merce con una voce di prezzario regionale che comprende lavorazione e posa. Il prezzario può servire a verificare come il computo descriva la prestazione e che cosa dovrebbe contenere, non certifica il prezzo consegnato di un piccolo ordine commerciale. Se acquisto e computo hanno unità diverse, mantieni il collegamento tra riga d’ordine e riga di costo senza sommare due volte le medesime lavorazioni. Prima dei confronti decidi anche se gli importi sono tutti al netto o tutti al lordo dell’IVA; qui gli importi ipotetici sono al netto."
+          }
+        ]
+      },
+      {
+        "id": "rete-costo-5",
+        "h2": "Esempio ipotetico: la riga merce costa meno, la consegna no",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Immaginiamo una consegna a un solo cantiere per due zone che insieme hanno una superficie di progetto di 42 m². Due distinte già verificate, riportate qui soltanto per illustrare il conto economico, indicano nove fogli da 2 × 3 m oppure sei fogli da 2,25 × 4 m. Entrambe acquistano 54 m² geometrici. La differenza fra 54 e 42 m² non si può chiamare tutta sfrido senza distinguere i pezzi utili, le aree coperte più di una volta secondo quanto previsto dalla distinta e gli scarti. Non ricavare da questo esempio quantità da ordinare per un altro cantiere."
+          },
+          {
+            "type": "p",
+            "text": "Nella prima offerta il venditore accetta nove fogli e fattura il peso teorico pattuito: 9 × 13,32 = 119,88 kg. Il prezzo complessivo dichiarato di €1,12/kg porta la merce a €134,27, arrotondando il totale della riga ai centesimi. Servono €38 per la consegna con lo scarico concordato: totale €172,27, ossia €4,10/m² sui 42 m² dell’opera. Il valore al pezzo della sola merce, poco meno di €15, non è il costo finito del pezzo consegnato e non va usato come se lo fosse."
+          },
+          {
+            "type": "p",
+            "text": "La seconda offerta accetta sei fogli, a €23 l’uno: €138 di merce. Il peso indicativo dei sei pezzi è 6 × 20,65 = 123,90 kg, ma la fattura segue il prezzo a foglio. Con €24 per trasporto e identico scarico, il totale è €162,00, ossia €3,86/m² sui 42 m² dell’opera. Il secondo acquisto costa €10,27 meno pur avendo una riga merce superiore di €3,73. Dividerli entrambi per i 54 m² comprati cambierebbe l’indicatore: non risponderebbe più alla domanda sul costo della superficie da servire."
+          },
+          {
+            "type": "p",
+            "text": "La soglia è semplice da spiegare a chi deve approvare l’ordine: con la merce ferma a €138 e la prima offerta a €172,27, la seconda può arrivare a €34,27 di oneri equivalenti prima di pareggiare. A €24 c’è margine; se emergono più di €10,27 di oneri aggiuntivi esclusivi della seconda, la graduatoria cambia. Con un minimo commerciale di otto fogli e la medesima consegna la seconda diventerebbe invece €208,00, cioè circa €4,95/m². I due fogli oltre la distinta sono scorta da gestire, non motivo per aumentare il denominatore."
+          }
+        ]
+      },
+      {
+        "id": "rete-costo-6",
+        "h2": "Quando formato e scarico rendono inservibile il confronto",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prima di usare una tariffa più conveniente, verifica che il servizio arrivi davvero al punto di consegna concordato. “Scarico incluso” può descrivere il rilascio del materiale accanto al mezzo e non il suo spostamento in una zona di deposito interna. Chiarisci per iscritto indirizzo, contatto, finestra, mezzo previsto, punto d’arresto e responsabilità di ricezione. Il presente confronto non assegna attrezzature né modalità di sollevamento: sono verifiche del fornitore e dei referenti competenti, da coordinare secondo le condizioni reali. Se un formato non è gestibile nel sito, resta fuori dal confronto anche se il file mostra il totale minore."
+          },
+          {
+            "type": "p",
+            "text": "Per un ordine da ricevere in due tornate, non raddoppiare un costo fisso a intuito e non presumerlo incluso. Indicando quantità e date per ciascuna consegna, chiedi se il venditore applica un prezzo per tratta, una tariffa di zona o una maggiorazione per la seconda uscita. Verifica anche cosa succede se il deposito non può ricevere nella finestra pattuita. Una condizione non scritta non si trasforma in un sovrapprezzo certo da inserire a preventivo; resta una domanda aperta da risolvere o una riserva esplicita prima di scegliere."
+          },
+          {
+            "type": "p",
+            "text": "Se il trasporto viene affidato separatamente, allinea ancora una volta il punto di partenza e quello d’arrivo. Ritirare al deposito vuol dire togliere un servizio del venditore, non eliminare il costo di trasportare i fogli. Il confronto interno può includere una voce di ritiro, ma deve distinguere un preventivo esterno verificabile da una valorizzazione ipotetica del mezzo e del personale dell’impresa. La qualità del dato conta soprattutto quando pochi euro separano le due offerte."
+          },
+          {
+            "type": "p",
+            "text": "Per una consegna in Lombardia, annota il comune e il punto di scarico nella riga del confronto, non soltanto la provincia. Due indirizzi nello stesso comune possono richiedere servizi diversi. Un preventivo adeguato alla propria officina, dove si riceve abitualmente acciaio, può non essere replicabile su un cantiere con spazio limitato e accessi vincolati. Se un’offerta riporta condizioni di scarico da confermare e l’altra le ha già definite, mostra entrambi i totali come ancora non direttamente confrontabili. Mettere provvisoriamente a zero l’importo ignoto trasformerebbe un’informazione mancante in un vantaggio economico che nessuno ha offerto."
+          }
+        ]
+      },
+      {
+        "id": "rete-costo-7",
+        "h2": "Ordine, ricezione e controllo della fattura",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Una richiesta pronta da inviare a un fornitore contiene la distinta approvata, codice e formato, quantità in fogli, base di prezzo, criterio di peso, contesto di consegna e data richiesta. Chiede di evidenziare quantità minima, eventuale extra, oneri per la consegna, scarico compreso o escluso e validità del prezzo. Nella stessa richiesta puoi chiedere quale documentazione accompagni la fornitura. Non è necessario pubblicare dati di un cantiere per fare il calcolo: bastano luogo di consegna, specifiche e quantità nella comunicazione operativa riservata al venditore."
+          },
+          {
+            "type": "p",
+            "text": "Quando arriva il materiale, il riferimento contabile va collegato ai pezzi ordinati e al documento di consegna. Se la fattura segue le pesate, il responsabile degli acquisti confronta la base dichiarata e quella applicata prima di registrare una differenza come rincaro dell’acciaio. Una consegna parziale va annotata separatamente, non chiusa soltanto perché la fattura sembra tornare. La verifica della conformità dell’armatura è distinta dal riscontro commerciale e resta a chi ne ha la responsabilità: la corrispondenza dei totali in euro non dimostra l’idoneità tecnica."
+          },
+          {
+            "type": "p",
+            "text": "A fine acquisto annota due risultati: costo effettivo della fornitura ricevuta e metri quadrati d’opera usati come denominatore. Tieni in una riga separata gli eventuali pannelli rimasti a magazzino; aggiorna poi l’imputazione solo secondo le regole aziendali se li usi davvero altrove. Il vantaggio di questo metodo è che il conto sopravvive al cambio di formato o di venditore: sai ricostruire taglia, quantità, prezzo e consegna senza spacciare un ordine locale per un prezzo nazionale della rete elettrosaldata."
+          },
+          {
+            "type": "p",
+            "text": "Se hai una sola offerta, puoi applicare lo stesso controllo senza simulare un rivale. Fai prima il conto sulla quantità richiesta, poi sulla quantità minima effettivamente venduta. Se il salto è rilevante, ha senso chiedere una seconda offerta a parità di specifiche o verificare se una consegna già programmata possa essere condivisa senza ritardare il cantiere. Non aggiungere materiale al carrello solo per raggiungere una soglia di trasporto se il costo incrementale della merce supera il servizio che verrebbe risparmiato."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Come passare dal prezzo al kg al prezzo del foglio?",
+        "a": "Moltiplica il prezzo complessivo al kg per il peso unitario usato per la fatturazione. Tieni separati trasporto, scarico e minimi di acquisto prima di confrontare i totali consegnati."
+      },
+      {
+        "q": "Posso dividere il costo per i metri quadrati dei fogli acquistati?",
+        "a": "Sì, se vuoi un indicatore sulla superficie lorda acquistata. Per misurare il costo dell’opera usa invece la superficie servita e annota separatamente ritagli e residui."
+      }
+    ],
+    "related": [
+      "consegna-materiali-cantiere-costi-servizi",
+      "costo-profilo-idroespansivo-riprese-getto",
+      "costo-pompa-calcestruzzo-minimo-intervento"
+    ],
+    "tags": [
+      "costi e preventivi",
+      "rete elettrosaldata",
+      "acquisti di cantiere"
+    ]
+  }
+]
