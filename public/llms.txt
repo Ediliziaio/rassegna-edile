@@ -13,6 +13,7 @@
 
 - [Home](https://www.rassegnaedile.it/): ultimi articoli e sezioni
 - [Redazione](https://www.rassegnaedile.it/redazione/): firma redazionale, metodo e fonti
+- [Diventa autore](https://www.rassegnaedile.it/diventa-autore/): candidature per scrivere sulla testata
 - [Mappa del sito](https://www.rassegnaedile.it/mappa-del-sito/): indice completo dei contenuti
 - [Corpus completo](https://www.rassegnaedile.it/llms-full.txt): testo integrale di tutti gli articoli
 - [Osservatorio prezzi](https://www.rassegnaedile.it/prezzi/): intervalli di costo per lavorazioni, materiali e impianti edili, con la fonte di ogni dato
@@ -27,6 +28,17 @@
 
 ## Costi d'impresa
 
+- [Quanto costa la rete elettrosaldata? Dal prezzo al chilo al costo consegnato](https://www.rassegnaedile.it/costi/costo-rete-elettrosaldata-kg-foglio-consegna/): Confronta il costo della rete elettrosaldata al kg e a foglio: peso reale in offerta, minimo ordinabile, scarico e costo al m² con un esempio.
+- [Quanto costa la colla per piastrelle al m²? Dalla resa ai sacchi consegnati](https://www.rassegnaedile.it/costi/costo-colla-piastrelle-mq-resa-sacchi/): Calcola il costo della colla per piastrelle al m²: resa in kg, spessore medio, sacchi realmente ordinabili, trasporto e un confronto numerico.
+- [Quanto costa noleggiare una torre faro da cantiere? Canone, trasporto e consumi](https://www.rassegnaedile.it/costi/costo-noleggio-torre-faro-cantiere/): Confronta il costo di noleggio di una torre faro: canone, trasporto, consumi, ore effettive e proroghe. Esempio a quattro giornate.
+- [Quanto costa il geotessile per un vialetto in ghiaia? Rotoli, tagli e posa](https://www.rassegnaedile.it/costi/costo-geotessile-vialetto-ghiaia-rotoli/): Come confrontare il costo del geotessile sotto ghiaia per metro quadrato utile: disegno di taglio, sormonti, rotoli, consegna e posa.
+- [Quanto costa un profilo idroespansivo per riprese di getto?](https://www.rassegnaedile.it/costi/costo-profilo-idroespansivo-riprese-getto/): Calcola il costo del profilo idroespansivo per riprese di getto: metri utili, rotoli, consegna, posa e controlli. Due offerte a confronto.
+- [Quante scatole di gres comprare? Costo, sfrido e scorta](https://www.rassegnaedile.it/costi/quante-scatole-gres-pavimento-costo-sfrido-scorta/): Calcola le scatole di gres, separa sfrido e riserva e confronta il materiale consegnato. Esempio verificabile per 31,70 m² di pavimento.
+- [Quanto costa una proroga del ponteggio? Primo mese e mesi successivi](https://www.rassegnaedile.it/costi/costo-ponteggio-mese-proroga/): Calcola il costo del ponteggio quando il cantiere slitta: primo mese, frazioni, date di fine e due preventivi simulati per 180 m².
+- [Cartongesso: quanto incide il formato sul costo delle lastre consegnate?](https://www.rassegnaedile.it/costi/costo-lastre-cartongesso-formato-consegna/): Confronta lastre di cartongesso da 2 e 2,8 m: da piano di taglio e pezzi interi al costo consegnato per m² di rivestimento, con un caso simulato.
+- [Costo della pompa per calcestruzzo: come leggere il minimo per intervento](https://www.rassegnaedile.it/costi/costo-pompa-calcestruzzo-minimo-intervento/): Come confrontare due preventivi per il pompaggio del calcestruzzo: uscita, quota al m³, minimo fatturabile, attese ed esempio su un getto da 5 m³.
+- [Massetto premiscelato: quanto costa al m² quando cambia lo spessore](https://www.rassegnaedile.it/costi/costo-massetto-premiscelato-mq-spessori/): Calcola il costo del massetto premiscelato al m² con spessori diversi. Esempio su 48 m²: dai kg della scheda ai sacchi e al costo consegnato.
+- [Forati in laterizio: come calcolare il costo consegnato a metro quadrato](https://www.rassegnaedile.it/costi/costo-forati-laterizio-consegnati-pallet-sfuso/): Confronta forati sfusi e a pallet includendo trasporto, scarico e cauzione. Un esempio su 48 m² mostra dove il prezzo al pezzo inganna.
 - [Costi del condono edilizio: come leggere spese e preventivi mentre si discute la manovra 2027](https://www.rassegnaedile.it/costi/costi-condono-edilizio-pratiche-pendenti-2027/): Come leggere costi, preventivi e pagamenti di una pratica di condono pendente: matrice delle voci, documenti e scheda CSV. Le proposte 2027.
 - [Preventivo demolizioni: quantità, accessi e gestione dei materiali](https://www.rassegnaedile.it/costi/preventivo-demolizioni-quantita-accessi-materiali/): Come confrontare preventivi per demolizioni e rimozioni: quantità, accessi, protezioni, materiali ed esclusioni. Una scheda CSV senza prezzi presunti.
 - [Consegna dei materiali in cantiere: costi, servizi e condizioni da chiarire](https://www.rassegnaedile.it/costi/consegna-materiali-cantiere-costi-servizi/): Leggi il costo della consegna materiali in cantiere: punto di arrivo, lotti, appuntamenti e servizi. Con esempio e scheda di confronto.
@@ -81,6 +93,7 @@
 
 ## Tecnologie e Innovazione
 
+- [DIHCUBE 2.0 è partito: cosa possono chiedere le PMI su AI, OpenBIM e modello IFC](https://www.rassegnaedile.it/tecnologie-innovazione/dihcube-2-0-ai-openbim-ifc-pmi-edili/): Kick-off di DIHCUBE 2.0 il 16 dicembre 2026: hub ANCE da 5,6 milioni per l'AI. Numeri del primo triennio, servizi alle PMI e modello IFC.
 - [Stampa 3D in edilizia: come si costruiscono le case, costi e stato dell'arte](https://www.rassegnaedile.it/tecnologie-innovazione/stampa-3d-edilizia-case/): Stampa 3D in edilizia: come si costruiscono case con la stampa 3D, tempi, costi, casi reali, limiti normativi e prospettive per l'Italia.
 - [Case prefabbricate: prezzi al mq, tipologie e come scegliere il produttore](https://www.rassegnaedile.it/tecnologie-innovazione/case-prefabbricate-prezzi-guida/): Case prefabbricate: prezzi al mq, tipologie in legno, cemento e steel frame, tempi di consegna, pratiche edilizie e consigli per scegliere.
 - [Intelligenza artificiale in edilizia: applicazioni reali nei cantieri italiani](https://www.rassegnaedile.it/tecnologie-innovazione/intelligenza-artificiale-cantieri-edili/): Intelligenza artificiale in edilizia: progettazione generativa, sicurezza in cantiere, manutenzione predittiva e computi. Applicazioni e limiti.

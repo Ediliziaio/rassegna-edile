@@ -1,0 +1,385 @@
+[
+  {
+    "slug": "dihcube-2-0-ai-openbim-ifc-pmi-edili",
+    "category": "tecnologie-innovazione",
+    "title": "DIHCUBE 2.0 è partito: cosa possono chiedere le PMI su AI, OpenBIM e modello IFC",
+    "metaTitle": "DIHCUBE 2.0: AI, OpenBIM e IFC per le PMI",
+    "metaDescription": "Kick-off di DIHCUBE 2.0 il 16 dicembre 2026: hub ANCE da 5,6 milioni per l'AI. Numeri del primo triennio, servizi alle PMI e modello IFC.",
+    "primaryKeyword": "DIHCUBE 2.0",
+    "answerBox": "Il 16 dicembre 2026 l'ANCE ha avviato DIHCUBE 2.0, nuova fase dell'hub europeo per il digitale nelle costruzioni. Il progetto vale 5,6 milioni di euro in tre anni, è cofinanziato da Unione europea e MIMIT e concentra i servizi sull'intelligenza artificiale. Per una PMI il banco di prova è il modello IFC ancora leggibile dopo il cantiere.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione tecnica",
+    "publishedAt": "2026-12-18T18:30:00+01:00",
+    "updatedAt": "2026-12-18T18:30:00+01:00",
+    "heroAlt": "Copertina editoriale di Rassegna Edile su DIHCUBE 2.0: edificio stilizzato collegato a una rete di nodi, con il titolo AI, OpenBIM e modello IFC.",
+    "pillar": false,
+    "sections": [
+      {
+        "id": "kick-off-16-dicembre",
+        "h2": "Che cosa è partito il 16 dicembre, e perché molti lo hanno letto il 18",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il 16 dicembre 2026, nella sede nazionale dell'ANCE a Roma, si è tenuto il kick-off di DIHCUBE 2.0. La sigla, per esteso Digital and AI Italian Hub for Construction and Built Environment, è il nome con cui l'associazione dei costruttori ha presentato la nuova fase dell'European Digital Innovation Hub dedicato alle costruzioni. Il coordinamento resta dell'ANCE. Il finanziamento è congiunto: Unione europea e Ministero delle Imprese e del Made in Italy. La [nota ufficiale dell'ANCE](https://ance.it/2026/12/dihcube-2-0-al-via-la-nuova-fase-dellhub-per-la-digitalizzazione-e-lai-nelle-costruzioni/) porta la data del 16 dicembre e colloca l'avvio in quel pomeriggio."
+          },
+          {
+            "type": "p",
+            "text": "La stessa notizia è uscita sul sito dell'hub il 17 dicembre e su BIMportale il 18. Chi ha incontrato il titolo il 18 dicembre non ha quindi di fronte un secondo evento. Ha di fronte il resoconto di un incontro già svolto. La distinzione serve a chi deve decidere se iscriversi a un servizio: un kick-off apre il lavoro del consorzio. Nei tre resoconti pubblici di quella giornata — la nota ANCE, la news su [dihcube.eu](https://www.dihcube.eu/) e la ripresa della stampa di settore — non compare un nuovo avviso con scadenze, importi per singola prestazione o quote regionali."
+          },
+          {
+            "type": "p",
+            "text": "Ad aprire i lavori è stato Antonio Ciucci, presidente dell'ANCE. Massimo Angelo Deldossi, vicepresidente dell'associazione e presidente del consiglio direttivo di DIHCUBE, ha ricostruito i risultati della fase precedente e la linea del triennio che si apre. Nel resoconto dell'associazione, la linea ha tre accenti: l'adozione dell'intelligenza artificiale, lo sviluppo delle competenze digitali e la possibilità, per le imprese, di arrivare alle infrastrutture europee dell'innovazione. Deldossi ha descritto il passaggio dell'hub da progetto a infrastruttura del sistema associativo. È una formula politica, utile se poi si traduce in un servizio prenotabile. Da sola non dice quale software, quale regione o quale impegno di ore."
+          },
+          {
+            "type": "p",
+            "text": "Per il Ministero delle Imprese e del Made in Italy era in sala Raffaele Spallone. L'ANCE riferisce che ha richiamato la scelta del ministero di sostenere dieci hub a carattere verticale, specializzati per settore o per tema, e che ha indicato le costruzioni come ambito da continuare nel triennio, dopo il lavoro già fatto nella prima fase. Marco Iuorio, segretario generale di DIHCUBE, ha illustrato l'esperienza del primo ciclo e gli obiettivi operativi della fase nuova. Il resto della riunione è andato alle sinergie con la rete europea degli EDIH, all'evoluzione della piattaforma dei servizi e agli interventi dei partner, concentrati sulle soluzioni di intelligenza artificiale per imprese e pubbliche amministrazioni."
+          },
+          {
+            "type": "p",
+            "text": "C'è anche una differenza di nome che conviene notare, perché circoleranno entrambe le diciture. In home page l'hub si presenta ancora come Digital Italian Hub for Construction and Built Environment. Nella nota del 16 dicembre l'ANCE inserisce «and AI» nell'esteso di DIHCUBE 2.0. L'acronimo non cambia. Cambia l'oggetto dichiarato del secondo ciclo: l'intelligenza artificiale entra nel nome, non solo nell'elenco delle tecnologie."
+          },
+          {
+            "type": "p",
+            "text": "Per un'impresa che non era in sala, il fatto utilizzabile è questo. Esiste un polo nazionale già operativo dal dicembre 2022, che ha ottenuto una seconda copertura europea e che l'ANCE descrive come primo punto di contatto sulla diffusione dell'intelligenza artificiale nelle costruzioni. Il dettaglio — quale servizio, con quale partner, a quali condizioni — si legge sulla scheda aggiornata del sito, non si deduce dal titolo del kick-off."
+          }
+        ]
+      },
+      {
+        "id": "numeri-primo-triennio",
+        "h2": "I numeri del primo triennio, nella misura in cui sono stati pubblicati",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il 25 giugno 2026 l'ANCE ha annunciato che il consorzio si era aggiudicato la seconda call europea dedicata agli European Digital Innovation Hub. In quella [nota](https://ance.it/2026/06/costruzioni-ance-con-dihcube-2-0-vince-il-secondo-bando-europeo-sulla-digitalizzazione/) il progetto è quantificato in 5,6 milioni di euro, con orizzonte di tre anni e fuoco sull'intelligenza artificiale. DIHCUBE 2.0, scrive l'associazione, accompagnerà le imprese nella diffusione dell'AI operando come primo helpdesk, in continuità con una road map di integrazione dell'intelligenza artificiale nei processi che l'ANCE dice di avere già in corso. Il testo non allega la road map. Il precedente pubblico è il primo ciclo dell'hub."
+          },
+          {
+            "type": "p",
+            "text": "Quel primo ciclo, partito a dicembre 2022, è chiuso dalla stessa nota con cifre che si possono ripetere solo se si tengono separate. In tre anni, sull'intero territorio nazionale, l'hub ha erogato servizi per oltre 2,8 milioni di euro e ha contribuito ad attivare finanziamenti per 460 mila euro destinati a micro e piccole imprese. Ha coinvolto 311 PMI e 36 pubbliche amministrazioni, ha realizzato più di 60 eventi e ha selezionato 20 startup attraverso due call. I temi citati comprendono il BIM e vanno oltre: intelligenza artificiale, cybersecurity, accesso ai finanziamenti, gestione digitale del cantiere — con il richiamo a Check, il portale di cantiere — e tecnologie per il rilievo digitale del costruito."
+          },
+          {
+            "type": "p",
+            "text": "Il contatore pubblicato su dihcube.eu, ancora visibile il 18 dicembre 2026 accanto alla notizia della nuova fase, è coerente con quei totali e aggiunge voci che la nota di giugno non scomponeva. Quel giorno il sito indicava 398 DMA o CO-DMA, 347 tra PMI e pubbliche amministrazioni supportate, 30 servizi di assessment, 75 attività di test before invest, oltre 1.100 ore di formazione, 20 startup selezionate e 460.000 euro di finanziamenti aggiuntivi attivati. La somma di 311 e 36 fa 347. Il contatore delle organizzazioni supportate e il bilancio dell'ANCE descrivono lo stesso perimetro, non due censimenti diversi."
+          },
+          {
+            "type": "table",
+            "headers": ["Voce", "Dato pubblicato", "Dove è scritto"],
+            "rows": [
+              ["Servizi erogati nel primo ciclo", "oltre 2,8 milioni di euro", "Nota ANCE del 25 giugno 2026"],
+              ["Finanziamenti aggiuntivi attivati", "460.000 euro, per micro e piccole imprese", "Nota ANCE e contatore dihcube.eu"],
+              ["PMI coinvolte", "311", "Nota ANCE del 25 giugno 2026"],
+              ["Pubbliche amministrazioni", "36", "Nota ANCE del 25 giugno 2026"],
+              ["Organizzazioni supportate", "347", "Contatore dihcube.eu al 18 dicembre 2026"],
+              ["DMA e CO-DMA", "398", "Contatore dihcube.eu"],
+              ["Test before invest", "75", "Contatore dihcube.eu"],
+              ["Formazione", "oltre 1.100 ore", "Contatore dihcube.eu"],
+              ["Eventi", "più di 60", "Nota ANCE del 25 giugno 2026"],
+              ["Startup selezionate", "20, attraverso due call", "Nota ANCE e contatore dihcube.eu"]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Queste cifre misurano il volume di servizi di un hub, con un consorzio e un budget di fase. Non misurano la digitalizzazione delle costruzioni italiane. Poco più di trecento PMI in tre anni sono un avvio documentato, non una copertura del settore. L'ANCE, nella stessa nota di giugno, riferisce un proprio monitoraggio: la maturità digitale risulterebbe in media allineata a quella degli altri Paesi dell'Unione, con punte di eccellenza. In quel testo non sono pubblicati l'indice, il campione o la metodologia. Il giudizio va quindi attribuito all'associazione che coordina l'hub. Non è una statistica ISTAT e non va riscritto come se lo fosse."
+          },
+          {
+            "type": "p",
+            "text": "Va tenuta distinta anche la distanza tra «servizi erogati per oltre 2,8 milioni di euro» e «finanziamenti attivati per 460 mila euro». La prima cifra è il valore delle prestazioni dell'hub. La seconda è denaro aggiuntivo che le micro e piccole imprese avrebbero intercettato con il supporto del polo. Sommarle, o presentarle come un contributo già spettante a chi si iscrive dopo il 16 dicembre 2026, è un errore di lettura. Il kick-off non ha pubblicato una ripartizione dei 5,6 milioni fra i tredici partner, né una quota riservata alle nuove richieste."
+          }
+        ]
+      },
+      {
+        "id": "consorzio-e-ai",
+        "h2": "Chi siede nel consorzio e che cosa significa il fuoco sull'intelligenza artificiale",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il consorzio della seconda fase, nell'elenco dell'ANCE del 25 giugno 2026, ha tredici componenti. Oltre all'ANCE, capofila, ci sono Federcostruzioni, Deloitte, Stam srl, S.T.R.E.S.S. scarl, SMILE-DIH, il Politecnico di Milano, l'Università degli Studi di Brescia, l'Università degli Studi di Napoli Federico II, l'Università Politecnica delle Marche, Artificial Intelligence for Industry (AI4I), la Fondazione Piemonte Innova e Protom Group spa."
+          },
+          {
+            "type": "p",
+            "text": "La composizione dice che tipo di aiuto un'impresa può aspettarsi. Ci sono l'associazione di categoria, una rappresentanza di filiera, quattro università, un centro di competenza sull'intelligenza artificiale, società di consulenza e soggetti già dentro la rete dei digital innovation hub. L'aiuto promesso è capacità: assessment, sperimentazione, formazione, orientamento ai fondi, incontro con chi ha già provato una tecnologia. La progettazione dell'opera, il modello contrattuale e la responsabilità verso il committente restano di chi firma l'incarico. Un EDIH non si sostituisce al progettista, al direttore dei lavori o all'impresa esecutrice."
+          },
+          {
+            "type": "p",
+            "text": "Nel [catalogo europeo degli EDIH](https://european-digital-innovation-hubs.ec.europa.eu/edih-catalogue/dihcube), curato dalla Commissione, DIHCUBE compare con sede in via Guattani 16/18 a Roma e con riferimento a Marco Iuorio. La scheda descrive un punto di accesso alla rete degli hub e un ventaglio di servizi che va dall'alfabetizzazione digitale al coaching sull'intelligenza artificiale. Quella pagina è la carta d'identità del polo dentro il programma Digital Europe. Non sostituisce il disciplinare del singolo servizio, e la descrizione generale del settore che vi si legge non va usata al posto dei dati di consuntivo pubblicati dall'ANCE."
+          },
+          {
+            "type": "p",
+            "text": "La stessa rete ha un [gruppo tematico sulle costruzioni](https://european-digital-innovation-hubs.ec.europa.eu/knowledge-hub/thematic-groups/construction). La pagina della Commissione lo descrive come un tavolo di hub di più Paesi — tra gli altri Belgio, Portogallo, Germania, Polonia, Bulgaria e Finlandia, insieme a DIHCUBE — che nel primo ciclo ha condiviso strumenti, fra cui un digital maturity assessment adattato al settore, e ha partecipato a eventi comuni. Per un'impresa italiana il fatto pratico è circoscritto: se un problema non ha una risposta nel polo nazionale, il meccanismo previsto dagli EDIH è il passaggio verso un altro hub della rete. Non è un catalogo di software esteri da acquistare in proprio."
+          },
+          {
+            "type": "p",
+            "text": "Il 16 dicembre questo impianto è stato riconfermato. Deldossi ha parlato di evoluzione da progetto a infrastruttura. Spallone, nel resoconto ANCE, ha chiesto continuità. I partner hanno messo al centro l'intelligenza artificiale. Nessuno di questi passaggi, nei testi pubblici, elenca un modello di linguaggio, un software obbligatorio o un pacchetto standard per il cantiere. Chi scrive una proposta commerciale appoggiandosi al marchio DIHCUBE 2.0 dovrebbe poter indicare il servizio del catalogo a cui si riferisce. Se la proposta cita solo il kick-off, il marchio sta facendo da vetrina."
+          },
+          {
+            "type": "p",
+            "text": "L'intelligenza artificiale, nel perimetro che l'ANCE ha scritto, è il fuoco dei tre anni e il tema su cui l'hub vuole funzionare da primo helpdesk. È un mandato di accompagnamento. Diventa un risultato quando un'impresa, dopo l'assessment, sa dire su quale processo lo strumento è stato provato e con quali dati propri. Fino a quella prova, «adozione dell'AI» resta l'obiettivo del consorzio, non lo stato dell'impresa."
+          }
+        ]
+      },
+      {
+        "id": "servizi-per-le-pmi",
+        "h2": "Quattro famiglie di servizi: che cosa una PMI può chiedere prima di comprare un software",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il [catalogo pubblicato sul sito dell'hub](https://www.dihcube.eu/servizi/) organizza l'offerta in quattro famiglie, le stesse in cui si riconosce un EDIH europeo: test e sperimentazione, formazione, accesso ai finanziamenti, rete e ecosistema. Il 16 dicembre è stato detto che la piattaforma evolve e che i partner hanno presentato offerte con un'attenzione specifica all'intelligenza artificiale. Le quattro famiglie restano la mappa pubblica da cui partire. La scheda del singolo servizio, il giorno in cui la si prenota, conta più di una copia salvata nel 2025."
+          },
+          {
+            "type": "h3",
+            "text": "Provare prima di acquistare"
+          },
+          {
+            "type": "p",
+            "text": "La prima famiglia è il test before invest. L'impresa accede a tecnologie con l'affiancamento di profili tecnici, in larga parte da università ed enti di ricerca, e le prova sui propri processi. Nel catalogo pubblico compaiono, tra le altre, intelligenza artificiale, sicurezza informatica per le costruzioni, BIM, rilievi con laser scanner e droni, sicurezza del cantiere, controllo delle macchine, analisi dei dati, monitoraggio energetico degli edifici, qualità dell'aria indoor, realtà aumentata e virtuale, internet delle cose, monitoraggio ambientale, piattaforme per la manutenzione urbana e per la gestione dei rischi, test su materiali e attrezzature. Compare anche la stampa 3D. Su quella tecnologia [la testata ha già ricostruito che cosa è utilizzabile e che cosa è ancora un numero piccolo di cantieri](/tecnologie-innovazione/stampa-3d-edilizia-case/): nel catalogo di un hub è una prova, non una promessa di produzione industrializzata."
+          },
+          {
+            "type": "p",
+            "text": "Per una PMI il valore di questa famiglia sta nell'ordine. Si porta un processo — il computo che si rifà a ogni variante, il controllo delle interferenze su un edificio già complesso, la consegna di un as-built, la lettura di un fascicolo documentale — e si vede se lo strumento regge su quei dati. Il contatore del sito, al 18 dicembre 2026, segnava 75 test before invest nel percorso già fatto. È un ordine di grandezza, non una disponibilità garantita per il trimestre che si apre."
+          },
+          {
+            "type": "h3",
+            "text": "Formare sul fabbisogno, non sul corso in vetrina"
+          },
+          {
+            "type": "p",
+            "text": "La seconda famiglia parte dal fabbisogno di competenze. Il sito distingue un livello base e uno avanzato, affiancamento con realtà aumentata, mentoring uno a uno sull'imprenditorialità, moduli di innovation management e un aggiornamento dei programmi di riferimento per la pubblica amministrazione. Per uno studio di pochi tecnici è spesso la voce più realistica del primo anno: è agganciata a un processo che l'impresa usa, e precede l'acquisto di una licenza motivato solo dal fatto che un bando «parla di BIM». Le oltre 1.100 ore di formazione conteggiate sul sito sono il consuntivo del ciclo precedente. Non sono un monte ore già assegnato a chi scrive dopo il kick-off."
+          },
+          {
+            "type": "h3",
+            "text": "Orientarsi sui fondi, senza confonderli con un contributo automatico"
+          },
+          {
+            "type": "p",
+            "text": "La terza famiglia è l'accesso ai finanziamenti. Il sito la descrive come monitoraggio di opportunità europee, nazionali e regionali, assessment di maturità aziendale tarato sulle costruzioni, e diffusione di strumenti di finanza, incluso il microcredito. I 460 mila euro attivati nel primo triennio sono il precedente pubblico di questa voce. Non sono una quota prenotabile il 18 dicembre 2026. Un assessment che segnala un bando non è l'ammissione al bando."
+          },
+          {
+            "type": "h3",
+            "text": "Incontrare chi ha già provato, senza dovere diventare una startup"
+          },
+          {
+            "type": "p",
+            "text": "La quarta famiglia è la rete: incubazione e accelerazione di startup, incontri tra imprese, ricerca di tecnologie, open innovation, hackathon su problemi del settore, eventi con altri ecosistemi europei. Le 20 startup selezionate con due call appartengono a questo capitolo. Per un'impresa tradizionale il risultato utile non è cambiare natura giuridica. È poter vedere un prototipo già provato, prima di comprare il primo software che un commerciale porta in ufficio."
+          },
+          {
+            "type": "p",
+            "text": "L'accesso, come lo descrive il sito, passa da una manifestazione di interesse e dalla piattaforma dei servizi. Nell'avviso del ciclo precedente, ancora archiviato tra i documenti dell'hub, il percorso partiva da un digital maturity assessment compilato in forma assistita: prima si misura dove l'organizzazione è, poi si sceglie il servizio. Quell'avviso regolava servizi del ciclo finanziato anche con risorse PNRR e non è il regolamento della fase aperta il 16 dicembre. L'ordine che descriveva, però, resta l'unico ordine sensato. Scegliere il corso di intelligenza artificiale perché è la parola del kick-off ripete un errore già visto con il BIM: lo strumento arriva prima del problema."
+          },
+          {
+            "type": "p",
+            "text": "Due limiti vanno detti con le fonti alla mano. Il catalogo online descrive l'offerta così come è pubblicata; i resoconti del kick-off dicono che la piattaforma è in evoluzione. E in quei resoconti non c'è una frase che dichiari i servizi gratuiti per chiunque. Il progetto è cofinanziato. Nel ciclo precedente l'accesso era regolato da un avviso, a condizioni agevolate per PMI e pubbliche amministrazioni. Le condizioni del 2.0 sono quelle che l'hub pubblicherà. Fino a quel testo, «finanziato» descrive il bilancio del consorzio, non un prezzo già fissato per l'impresa. Per informazioni l'ANCE indica l'Ufficio transizione digitale: telefono 06 84567.290, email transizionedigitale@ance.it. È il riferimento associativo pubblicato nella nota del 16 dicembre. Non è uno sportello che firma il progetto al posto del professionista."
+          }
+        ]
+      },
+      {
+        "id": "formati-aperti-codice",
+        "h2": "Formati aperti: l'obbligo che il codice già scrive, e che l'hub non sposta",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La nuova fase dell'hub arriva in un quadro in cui, per le opere pubbliche, l'interoperabilità è già una regola di gara. L'articolo 43 del [decreto legislativo 31 marzo 2023, n. 36](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36), come modificato dal [decreto legislativo 31 dicembre 2024, n. 209](https://www.gazzettaufficiale.it/eli/id/2024/12/31/24G00231/SG), obbliga stazioni appaltanti ed enti concedenti ad adottare metodi e strumenti di gestione informativa digitale per la progettazione e la realizzazione di opere di nuova costruzione e per gli interventi su costruzioni esistenti. Il correttivo è entrato in vigore il 31 dicembre 2024, giorno della pubblicazione in Gazzetta Ufficiale."
+          },
+          {
+            "type": "p",
+            "text": "La soglia, dal 1° gennaio 2025, è una stima del costo presunto dei lavori superiore a 2 milioni di euro. Se l'intervento riguarda edifici di cui all'articolo 10, comma 1, del decreto legislativo 22 gennaio 2004, n. 42 — gli immobili di interesse artistico, storico, archeologico o etnoantropologico appartenenti al patrimonio pubblico e agli altri soggetti indicati da quel comma — la soglia è quella dell'articolo 14, comma 1, lettera a), del codice dei contratti. Quell'importo segue gli aggiornamenti della Commissione europea, a cui il comma 3 dell'articolo 14 rinvia. Dal 1° gennaio 2026 il [regolamento delegato (UE) 2025/2152](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32025R2152), direttamente applicabile, fissa a 5.404.000 euro la soglia degli appalti pubblici di lavori, in sostituzione dei 5.538.000 euro del biennio precedente. È questa la cifra con cui, dal 1° gennaio 2026, si legge il rinvio dell'articolo 43 per quegli edifici."
+          },
+          {
+            "type": "p",
+            "text": "La manutenzione ordinaria e quella straordinaria restano, in linea generale, fuori dall'obbligo. L'eccezione è nel medesimo comma: l'esclusione non vale se i lavori riguardano opere già eseguite con i metodi e gli strumenti di gestione informativa digitale. Un edificio pubblico nato dentro quel metodo non torna al solo disegno alla prima manutenzione. Fuori dai casi obbligatori, il comma 2 consente comunque l'adozione, anche con un punteggio premiale in gara, se l'amministrazione ha messo in atto le misure dell'allegato I.9."
+          },
+          {
+            "type": "table",
+            "headers": ["Situazione", "Che cosa prevede l'articolo 43", "Riferimento"],
+            "rows": [
+              ["Nuova costruzione o intervento sull'esistente, al di fuori della manutenzione", "Obbligo se la stima del costo presunto dei lavori supera 2 milioni di euro", "Art. 43, comma 1, D.Lgs. 36/2023, come modificato dal D.Lgs. 209/2024, dal 1° gennaio 2025"],
+              ["Edifici di cui all'art. 10, comma 1, del D.Lgs. 42/2004", "Obbligo sopra la soglia dell'art. 14, comma 1, lettera a): 5.404.000 euro dal 1° gennaio 2026", "Art. 43, comma 1, e regolamento (UE) 2025/2152"],
+              ["Manutenzione ordinaria o straordinaria", "Fuori obbligo, salvo che l'opera sia stata già eseguita con metodi di gestione informativa digitale", "Art. 43, comma 1, secondo periodo"],
+              ["Sotto soglia, o per scelta dell'amministrazione", "Adozione facoltativa, anche con punteggio premiale, se sono attuate le misure dell'allegato I.9", "Art. 43, comma 2"]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Il comma 3 è la norma che parla la stessa lingua dell'OpenBIM, anche senza usare quella parola. Gli strumenti indicati ai commi 1 e 2 utilizzano piattaforme interoperabili a mezzo di formati aperti non proprietari, per non limitare la concorrenza tra fornitori di tecnologie e tra progettisti, e per permettere il trasferimento dei dati fra amministrazioni e operatori. L'allegato I.9 definisce, tra l'altro, formazione e organizzazione, criteri di uniformità, interoperabilità dell'anagrafe patrimoniale con l'archivio informatico nazionale delle opere pubbliche, modalità di scambio, specifiche tecniche nazionali e internazionali, e il contenuto minimo del capitolato informativo."
+          },
+          {
+            "type": "p",
+            "text": "Per le opere private un obbligo generale di questo tipo non c'è. È lì che lavora la gran parte delle PMI. L'hub, in quel perimetro, non «applica il codice». Può rendere meno cieca una scelta che il codice, sopra soglia, ha già imposto al committente pubblico: consegnare informazione in un formato che il gestore successivo riesce ad aprire senza ricomprare la licenza di chi ha modellato."
+          },
+          {
+            "type": "p",
+            "text": "Il calendario precedente stava nel decreto del Ministero delle infrastrutture e dei trasporti 1° dicembre 2017, n. 560, come modificato dal [decreto 2 agosto 2021](https://mit.gov.it/nfsmitgov/files/media/normativa/2021-08/DM_2021-08-02_BIM.pdf), che dal 1° gennaio 2025 portava a un milione di euro la soglia per nuove costruzioni e interventi sull'esistente, con esclusioni in parte diverse. Per le procedure rette dal codice del 2023 la disposizione da leggere è l'articolo 43, con la soglia dei 2 milioni introdotta dal correttivo. Una [FAQ della Regione Siciliana sulla gestione informativa](https://www.regione.sicilia.it/system/files/2025-12/GESTIONE%20INFORMATIVA%20DIGITALE%20DELLE%20COSTRUZIONI%20-%20FAQ%20e%20matrice%20per%20fasi.pdf) legge l'articolo 225, comma 16, nel senso che quel decreto ministeriale non regola gli affidamenti del nuovo codice dalla data di efficacia del codice stesso, indicata al 1° luglio 2023, e resta rilevante per le procedure ancora disciplinate dal decreto legislativo 18 aprile 2016, n. 50. In una gara di oggi la domanda si formula sull'articolo 43: la stima supera i 2 milioni, l'edificio culturale supera la soglia europea, oppure si tratta di manutenzione di un'opera già informativa? Se la risposta è incerta, si legge il bando."
+          },
+          {
+            "type": "p",
+            "text": "La [guida della testata sul BIM in edilizia](/tecnologie-innovazione/bim-edilizia-guida/) ricostruisce metodo, figure professionali e interoperabilità. DIHCUBE 2.0 può formare e far provare gli strumenti. Non sposta la soglia dell'articolo 43 e non autorizza un formato chiuso dove la legge chiede un formato aperto."
+          }
+        ]
+      },
+      {
+        "id": "ifc-e-gemello-digitale",
+        "h2": "Dal file IFC al modello che il gestore usa dopo il collaudo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il giorno prima del kick-off, il 15 dicembre 2026 alle 17, ASSOBIM aveva in calendario un talk annunciato con il titolo «OpenBIM e Digital Twin per la gestione del patrimonio edilizio: il modello IFC come base informativa per il Facility Management». I relatori indicati nell'[annuncio](https://www.bimportale.com/15-dicembre-2026-openbim-e-digital-twin-per-la-gestione-del-patrimonio-edilizio-il-modello-ifc-come-base-informativa-per-il-facility-management/) erano Roberto Dallavill, di Skeinholding, e Andrea Moscardi, di BIMFacility. Il testo diceva che il modello non deve fermarsi alla fine del cantiere e descriveva un'applicazione in cui l'IFC as-built viene arricchito con i dati degli asset, collegato a sensori e a una piattaforma di manutenzione, e consultato in tre dimensioni da chi gestisce l'edificio. È il programma di un incontro. Non è una perizia con risparmi misurati, e questo articolo non ha verificato i numeri di quell'applicazione. Vale come segnale di agenda: mentre l'hub riapre la fase sull'intelligenza artificiale, la conversazione tecnica di settore è già sul patrimonio esistente e su che cosa resta del modello dopo il collaudo."
+          },
+          {
+            "type": "p",
+            "text": "L'IFC, Industry Foundation Classes, è lo schema aperto con cui si scambiano descrizioni delle opere. [buildingSMART International](https://www.buildingsmart.org/standards/bsi-standards/industry-foundation-classes/), che lo sviluppa, lo pubblica come standard aperto e lo indica anche come norma ISO 16739. La versione ufficiale più recente indicata da buildingSMART è la 4.3.2.0, comunemente chiamata IFC 4.3, pubblicata dall'ISO come ISO 16739-1:2024. Rispetto alle versioni precedenti, la 4.3 estende il perimetro alle opere a sviluppo orizzontale — strade, ferrovie, ponti, porti e vie d'acqua — oltre agli edifici. Per il patrimonio edilizio la conseguenza pratica è più sobria di uno slogan sulla versione. Un file che si dichiara IFC va qualificato con la versione e con la vista di modello richiesta. Due file entrambi chiamati IFC possono essere validi e comunque inutili l'uno per l'altro, se uno contiene la geometria di coordinamento e l'altro non contiene gli identificativi degli impianti che il gestore deve manutenere."
+          },
+          {
+            "type": "p",
+            "text": "La gestione dell'informazione nel tempo ha una norma distinta dallo schema. La ISO 19650-3:2020 riguarda la fase operativa degli asset: come si organizza lo scambio di informazioni mentre l'opera è usata. In quella logica il modello di progetto non coincide con il modello di asset. Il primo serve a costruire. Il secondo deve descrivere ciò che c'è, aggiornarsi quando si sostituisce un componente, e rispondere alle domande di chi fa manutenzione. OpenBIM, nel linguaggio di buildingSMART, è il patto di uno scambio non legato al software di un singolo produttore. L'articolo 43, comma 3, chiede alle stazioni appaltanti lo stesso esito con altre parole."
+          },
+          {
+            "type": "p",
+            "text": "Un gemello digitale, nel senso operativo usato nell'annuncio del 15 dicembre, non è un sinonimo di IFC. È una base informativa — spesso un IFC as-built, o un estratto di quell'IFC — tenuta corrente e, quando serve, collegata a misure e a un sistema di ordini di lavoro. Il sensore non sta dentro il file come se fosse un oggetto magico. Sta in un sistema che conosce l'identificativo dell'oggetto a cui la misura si riferisce. Se quell'identificativo non è stato chiesto nel capitolato informativo, nessun strumento successivo lo ricostruisce in modo affidabile a partire dal solo nome commerciale di un componente. Su un impianto di sicurezza, un'associazione approssimata tra sensore e oggetto è un errore di gestione, non un dettaglio di software."
+          },
+          {
+            "type": "p",
+            "text": "Da qui il criterio con cui leggere anche l'offerta di intelligenza artificiale del nuovo ciclo. Le applicazioni già credibili in cantiere — lettura documentale, supporto al controllo dell'avanzamento, ausilio alla sicurezza — sono un capitolo che [questa testata ha tenuto distinto dal marketing](/tecnologie-innovazione/intelligenza-artificiale-cantieri-edili/). DIHCUBE 2.0 dichiara di voler essere il primo helpdesk su quel capitolo. Tra un anno il modo per giudicarlo è concreto: se una PMI, dopo l'assessment, sa indicare il processo provato sui propri dati, e se il file che esce da quella prova si apre in un software diverso da quello di chi lo ha prodotto. Un hub che forma sull'intelligenza artificiale e non forma su come chiedere, controllare e consegnare un IFC coerente con l'uso successivo prepara l'impresa a una presentazione, non alla vita dell'opera."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Versione IFC dichiarata, non la sola dicitura «modello BIM».",
+              "Vista di modello coerente con l'uso: coordinamento in cantiere e gestione dell'asset non chiedono gli stessi campi.",
+              "Identificativi stabili per gli oggetti che qualcuno dovrà manutenere.",
+              "Separazione tra dati che cambiano ogni mese (ordini di lavoro, letture) e dati che identificano l'oggetto.",
+              "Prova di apertura in un visualizzatore diverso da quello dell'affidatario, prima del saldo."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "esempio-patrimonio-scolastico",
+        "h2": "Tre plessi scolastici: un esempio di domande, non di prezzi",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Quello che segue è un esempio illustrativo. Non è un comune reale, non è un incarico di DIHCUBE e non contiene costi. Nessuna delle fonti usate per questo articolo pubblica un listino del modello as-built di una scuola, e inventarne uno sarebbe fuorviante."
+          },
+          {
+            "type": "p",
+            "text": "Si immagini un comune con tre plessi. Ciascun singolo intervento di manutenzione resta sotto la soglia che obbliga i metodi informativi, e nessuno dei tre edifici rientra nell'articolo 10 del codice dei beni culturali. Il responsabile del patrimonio ha fascicoli diversi: planimetrie di annate diverse, certificati di collaudo in PDF, un elenco di caldaie in un foglio di calcolo, contratti di manutenzione con imprese che non condividono un archivio. Un finanziamento gli permetterebbe di rifare gli impianti di uno dei tre edifici. Il progettista propone «il BIM». Il dirigente scolastico chiede se, a lavori finiti, l'ufficio tecnico potrà sapere quale pompa è in quale locale senza riaprire il software dello studio."
+          },
+          {
+            "type": "h3",
+            "text": "Quali decisioni deve sostenere l'informazione"
+          },
+          {
+            "type": "p",
+            "text": "Se la decisione dei cinque anni successivi è sostituire i filtri e sapere a chi è in garanzia la caldaia, non serve un modello con ogni arredo. Servono spazi, impianti oggetto di manutenzione, identificativo, marca, data di installazione, riferimento del certificato, intervallo dichiarato dal costruttore. Il resto è geometria di contesto, utile per non sbagliare il locale. Il modello di progetto esecutivo, completo di ogni scelta di cantiere, non è il modello che l'ufficio tecnico aprirà il lunedì. Chiederli identici produce un file pesante e già vecchio alla seconda settimana."
+          },
+          {
+            "type": "h3",
+            "text": "Con quale rilievo si parte, e che cosa resta ignoto"
+          },
+          {
+            "type": "p",
+            "text": "Il catalogo dell'hub include laser scanner e droni, strumenti adatti a un esistente senza disegni affidabili. Non sostituiscono la verifica di ciò che il rilievo non vede, per esempio una tubazione sottotraccia. Il capitolato deve dire che cosa è misurato, che cosa è dedotto e che cosa resta ignoto. Un IFC che presenta come certo un dato dedotto è più pericoloso di una planimetria che ammette il buco, perché il formato digitale suggerisce completezza. In un test prima dell'acquisto ha senso provare il passaggio, su un solo piano di un plesso, dalla nuvola di punti a un modello che contiene soltanto gli oggetti elencati dall'ufficio tecnico, e vedere se il file si apre altrove."
+          },
+          {
+            "type": "h3",
+            "text": "Che cosa si consegna, e dove vive la storia della manutenzione"
+          },
+          {
+            "type": "p",
+            "text": "«Consegnare l'IFC» senza versione, contenuto minimo e criteri di rifiuto è una frase da disciplinare debole. Il comune dovrebbe poter aprire il file con un visualizzatore che non è quello dell'affidatario. È il senso pratico del formato aperto, ed è l'unica prova che il file non sia un'esportazione di cortesia. Gli ordini di lavoro, i nomi dei tecnici e le letture periodiche cambiano ogni mese. Tenerli tutti dentro il file di consegna lo rende falso alla seconda settimana. Il modello tiene l'identità stabile dell'oggetto. Il programma di manutenzione tiene la storia. Il collegamento è una chiave comune."
+          },
+          {
+            "type": "h3",
+            "text": "Che cosa chiedere all'hub, e che cosa resta fuori dal suo perimetro"
+          },
+          {
+            "type": "p",
+            "text": "Ha senso un test sulla catena rilievo-modello-apertura, e una formazione del personale comunale su come leggere quella vista. Non ha senso attendersi che il polo nazionale progetti i tre edifici, certifichi la regolarità dell'impianto o sostituisca il responsabile del procedimento. Quel perimetro non è il perimetro di un EDIH. Se in un secondo momento uno dei plessi entrasse in un appalto sopra i 2 milioni di euro, l'articolo 43 e l'allegato I.9 diventerebbero il telaio obbligatorio. Il modello già impostato sul primo edificio sarebbe un vantaggio solo se i nomi degli oggetti e i formati coincidono. Due archivi digitali che non si riconoscono sono due costi, non un gemello. Il formato aperto, da solo, non impedisce questo esito: l'apertura del file non garantisce l'accordo sul significato dei campi. Quell'accordo si scrive nel capitolato informativo, che l'allegato I.9 mette tra i contenuti minimi quando l'obbligo scatta, e che un comune sotto soglia può copiare in scala ridotta anche senza esserne tenuto."
+          }
+        ]
+      },
+      {
+        "id": "novanta-giorni",
+        "h2": "Novanta giorni per un'impresa che vuole un servizio, non un titolo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Per uno studio o un'impresa che ha visto la notizia del 18 dicembre e si chiede se valga la pena scrivere all'hub, la sequenza utile è corta e si può fare senza attendere un nuovo comunicato."
+          },
+          {
+            "type": "p",
+            "text": "Nel primo mese si guarda la commessa successiva. Si annota se è pubblica, se la stima del costo presunto supera i 2 milioni di euro, se l'edificio rientra nell'articolo 10 del codice dei beni culturali e quindi nella soglia europea, se è manutenzione di un'opera già gestita con metodi informativi, o se è un lavoro privato in cui il committente chiede un modello per contratto. Da questa nota dipende se l'IFC è un obbligo di gara, un possibile punteggio premiale o una scelta interna. Senza questa nota ogni corso è intercambiabile."
+          },
+          {
+            "type": "p",
+            "text": "Nel secondo mese si usa il canale pubblicato dall'hub: manifestazione di interesse, piattaforma, assessment di maturità digitale. Si porta un processo solo. I candidati realistici, per una PMI, sono pochi: il computo che oggi si ricostruisce a ogni variante; il controllo delle interferenze tra struttura e impianti; la consegna as-built a un committente che gestirà l'immobile; la raccolta documentale di una pratica. L'assessment serve a dire se quel processo è un problema di competenza, di software o di organizzazione del lavoro. Spesso è il terzo, e comprare una licenza non lo risolve."
+          },
+          {
+            "type": "p",
+            "text": "Nel terzo mese si scrive, nei contratti con i collaboratori, la clausola che il kick-off non ha scritto al posto dell'impresa: versione del formato, contenuto minimo, responsabile del controllo, rifiuto se il file non si apre in uno strumento diverso da quello di chi lo ha prodotto. Sono poche righe. Reggono meglio di una dicitura generica in calce alla carta intestata."
+          },
+          {
+            "type": "p",
+            "text": "In parallelo si archiviano tre promesse che questo ciclo di fonti non contiene. Nessun testo del 16 dicembre o del 25 giugno 2026 garantisce un contributo in denaro a chi si registra. Nessun testo fissa un software ufficiale dell'hub. Nessun testo dice che l'intelligenza artificiale sostituisce il capitolato informativo o la direzione dei lavori. L'hub può essere, per chi non ha un ufficio innovazione, il posto in cui una prova costa meno di un acquisto sbagliato. Può esserlo se l'impresa arriva con una domanda chiusa. «Vogliamo digitalizzarci» non è una domanda. «Tra quattro mesi dobbiamo consegnare un as-built apribile dall'ufficio tecnico, partendo da rilievi disomogenei» lo è."
+          }
+        ]
+      },
+      {
+        "id": "conclusione",
+        "h2": "La fase nuova si giudica dal file che resta apribile",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "DIHCUBE 2.0 non inaugura la digitalizzazione delle costruzioni italiane. Per le opere pubbliche sopra soglia quella data è già nel codice: il 1° gennaio 2025, con le regole riscritte dal correttivo del 31 dicembre 2024. Per poche centinaia di imprese e per 36 amministrazioni un primo giro di servizi c'è già stato, tra il dicembre 2022 e il consuntivo pubblicato nel 2026, con cifre che è onesto non gonfiare."
+          },
+          {
+            "type": "p",
+            "text": "Quello che parte con il kick-off del 16 dicembre è una seconda dotazione: 5,6 milioni di euro in tre anni, un consorzio di tredici soggetti, un mandato esplicito sull'intelligenza artificiale e la pretesa, dichiarata dal presidente del consiglio direttivo, di diventare infrastruttura del sistema associativo. È una notizia di capacità. Diventa una notizia di risultato se i servizi presentati in sede ANCE si possono prenotare, descrivere e misurare, e se il modello che ne esce — versione IFC dichiarata, dati degli asset chiesti da chi gestisce e non solo da chi modella — si apre ancora quando il software dell'anno prossimo avrà cambiato nome."
+          },
+          {
+            "type": "p",
+            "text": "Fino ad allora la mossa corretta, per una PMI, è prosaica. Si legge la scheda sul sito dell'hub. Si chiede l'assessment su un processo solo. Si pretende il formato aperto anche quando la legge, perché si è sotto soglia o nel privato, non lo impone. Il gemello digitale del patrimonio, quello di cui si è discusso il 15 dicembre, non nasce dal comunicato. Nasce da un elenco di oggetti che qualcuno ha accettato di tenere aggiornato, con una chiave che un altro software riesce a leggere."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Che cos'è DIHCUBE 2.0?",
+        "a": "È la nuova fase dell'European Digital Innovation Hub italiano per le costruzioni, coordinata dall'ANCE. Il nome esteso usato dall'associazione il 16 dicembre 2026 è Digital and AI Italian Hub for Construction and Built Environment. Il progetto, da 5,6 milioni di euro in tre anni, è cofinanziato dall'Unione europea e dal Ministero delle Imprese e del Made in Italy e concentra i servizi sull'intelligenza artificiale per imprese e pubbliche amministrazioni."
+      },
+      {
+        "q": "Il via è stato il 16 o il 18 dicembre 2026?",
+        "a": "Il kick-off si è tenuto il 16 dicembre 2026 nella sede nazionale dell'ANCE. La nota dell'associazione porta quella data. Il sito dell'hub ha pubblicato la notizia il 17 dicembre e BIMportale il 18. Il 18 dicembre è la data di una ripresa giornalistica, non di un secondo avvio."
+      },
+      {
+        "q": "I servizi sono gratuiti per tutte le PMI?",
+        "a": "I resoconti del kick-off non dichiarano un accesso gratuito universale. Il progetto è cofinanziato e, nel ciclo precedente, l'accesso era regolato da un avviso a condizioni agevolate. Le condizioni della fase 2.0 sono quelle che l'hub pubblica sul proprio sito. I 460.000 euro di finanziamenti attivati nel primo triennio sono un consuntivo, non una quota spettante a chi si registra."
+      },
+      {
+        "q": "Il BIM è obbligatorio per una PMI che lavora nel privato?",
+        "a": "No. L'obbligo dell'articolo 43 del D.Lgs. 36/2023, come modificato dal D.Lgs. 209/2024, riguarda stazioni appaltanti ed enti concedenti: dal 1° gennaio 2025 scatta sopra una stima di 2 milioni di euro per nuove costruzioni e interventi sull'esistente, e alla soglia europea (5.404.000 euro dal 1° gennaio 2026) per gli edifici di cui all'articolo 10, comma 1, del codice dei beni culturali. Manutenzione ordinaria e straordinaria sono escluse, salvo opere già eseguite con metodi informativi. Nel privato il modello si usa se il contratto lo chiede."
+      },
+      {
+        "q": "IFC e gemello digitale sono la stessa cosa?",
+        "a": "No. L'IFC è lo schema aperto, pubblicato anche come ISO 16739, con cui si scambia la descrizione di un'opera. La versione indicata da buildingSMART come ufficiale più recente è la 4.3, norma ISO 16739-1:2024. Un gemello usato in gestione è quella base, tenuta aggiornata e collegata, quando serve, a sensori e a un sistema di manutenzione. Senza identificativi stabili degli asset, il collegamento non regge."
+      },
+      {
+        "q": "Come si chiede un servizio all'hub?",
+        "a": "Il sito dihcube.eu descrive una manifestazione di interesse e una piattaforma dei servizi, in quattro famiglie: test delle tecnologie, formazione, accesso ai finanziamenti, rete e innovazione. Il percorso del ciclo precedente partiva da un assessment di maturità digitale. Il riferimento indicato dall'ANCE è l'Ufficio transizione digitale, telefono 06 84567.290, email transizionedigitale@ance.it. Conviene arrivare con un processo solo, non con una richiesta generica di digitalizzazione."
+      }
+    ],
+    "related": [
+      "bim-edilizia-guida",
+      "intelligenza-artificiale-cantieri-edili",
+      "stampa-3d-edilizia-case"
+    ],
+    "tags": [
+      "DIHCUBE",
+      "OpenBIM",
+      "IFC",
+      "intelligenza artificiale",
+      "digital twin",
+      "PMI edili",
+      "ANCE"
+    ]
+  }
+]

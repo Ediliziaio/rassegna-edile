@@ -5,9 +5,117 @@
     <link>https://www.rassegnaedile.it/</link>
     <description>Mercato e prezzi dell'edilizia: prezzi dei materiali, listini e prezzari, mercato immobiliare e dati ISTAT e ANCE per imprese, tecnici e rivenditori.</description>
     <language>it-it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:30:00 GMT</lastBuildDate>
     <atom:link href="https://www.rassegnaedile.it/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+    <item>
+      <title>DIHCUBE 2.0 è partito: cosa possono chiedere le PMI su AI, OpenBIM e modello IFC</title>
+      <link>https://www.rassegnaedile.it/tecnologie-innovazione/dihcube-2-0-ai-openbim-ifc-pmi-edili/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/tecnologie-innovazione/dihcube-2-0-ai-openbim-ifc-pmi-edili/</guid>
+      <description>Kick-off di DIHCUBE 2.0 il 16 dicembre 2026: hub ANCE da 5,6 milioni per l'AI. Numeri del primo triennio, servizi alle PMI e modello IFC.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>tecnologie-innovazione</category>
+      <pubDate>Fri, 18 Dec 2026 17:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quanto costa la rete elettrosaldata? Dal prezzo al chilo al costo consegnato</title>
+      <link>https://www.rassegnaedile.it/costi/costo-rete-elettrosaldata-kg-foglio-consegna/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-rete-elettrosaldata-kg-foglio-consegna/</guid>
+      <description>Confronta il costo della rete elettrosaldata al kg e a foglio: peso reale in offerta, minimo ordinabile, scarico e costo al m² con un esempio.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quanto costa la colla per piastrelle al m²? Dalla resa ai sacchi consegnati</title>
+      <link>https://www.rassegnaedile.it/costi/costo-colla-piastrelle-mq-resa-sacchi/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-colla-piastrelle-mq-resa-sacchi/</guid>
+      <description>Calcola il costo della colla per piastrelle al m²: resa in kg, spessore medio, sacchi realmente ordinabili, trasporto e un confronto numerico.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quanto costa noleggiare una torre faro da cantiere? Canone, trasporto e consumi</title>
+      <link>https://www.rassegnaedile.it/costi/costo-noleggio-torre-faro-cantiere/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-noleggio-torre-faro-cantiere/</guid>
+      <description>Confronta il costo di noleggio di una torre faro: canone, trasporto, consumi, ore effettive e proroghe. Esempio a quattro giornate.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quanto costa il geotessile per un vialetto in ghiaia? Rotoli, tagli e posa</title>
+      <link>https://www.rassegnaedile.it/costi/costo-geotessile-vialetto-ghiaia-rotoli/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-geotessile-vialetto-ghiaia-rotoli/</guid>
+      <description>Come confrontare il costo del geotessile sotto ghiaia per metro quadrato utile: disegno di taglio, sormonti, rotoli, consegna e posa.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quanto costa un profilo idroespansivo per riprese di getto?</title>
+      <link>https://www.rassegnaedile.it/costi/costo-profilo-idroespansivo-riprese-getto/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-profilo-idroespansivo-riprese-getto/</guid>
+      <description>Calcola il costo del profilo idroespansivo per riprese di getto: metri utili, rotoli, consegna, posa e controlli. Due offerte a confronto.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quante scatole di gres comprare? Costo, sfrido e scorta</title>
+      <link>https://www.rassegnaedile.it/costi/quante-scatole-gres-pavimento-costo-sfrido-scorta/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/quante-scatole-gres-pavimento-costo-sfrido-scorta/</guid>
+      <description>Calcola le scatole di gres, separa sfrido e riserva e confronta il materiale consegnato. Esempio verificabile per 31,70 m² di pavimento.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Quanto costa una proroga del ponteggio? Primo mese e mesi successivi</title>
+      <link>https://www.rassegnaedile.it/costi/costo-ponteggio-mese-proroga/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-ponteggio-mese-proroga/</guid>
+      <description>Calcola il costo del ponteggio quando il cantiere slitta: primo mese, frazioni, date di fine e due preventivi simulati per 180 m².</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cartongesso: quanto incide il formato sul costo delle lastre consegnate?</title>
+      <link>https://www.rassegnaedile.it/costi/costo-lastre-cartongesso-formato-consegna/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-lastre-cartongesso-formato-consegna/</guid>
+      <description>Confronta lastre di cartongesso da 2 e 2,8 m: da piano di taglio e pezzi interi al costo consegnato per m² di rivestimento, con un caso simulato.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Costo della pompa per calcestruzzo: come leggere il minimo per intervento</title>
+      <link>https://www.rassegnaedile.it/costi/costo-pompa-calcestruzzo-minimo-intervento/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-pompa-calcestruzzo-minimo-intervento/</guid>
+      <description>Come confrontare due preventivi per il pompaggio del calcestruzzo: uscita, quota al m³, minimo fatturabile, attese ed esempio su un getto da 5 m³.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Sun, 13 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Massetto premiscelato: quanto costa al m² quando cambia lo spessore</title>
+      <link>https://www.rassegnaedile.it/costi/costo-massetto-premiscelato-mq-spessori/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-massetto-premiscelato-mq-spessori/</guid>
+      <description>Calcola il costo del massetto premiscelato al m² con spessori diversi. Esempio su 48 m²: dai kg della scheda ai sacchi e al costo consegnato.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Forati in laterizio: come calcolare il costo consegnato a metro quadrato</title>
+      <link>https://www.rassegnaedile.it/costi/costo-forati-laterizio-consegnati-pallet-sfuso/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-forati-laterizio-consegnati-pallet-sfuso/</guid>
+      <description>Confronta forati sfusi e a pallet includendo trasporto, scarico e cauzione. Un esempio su 48 m² mostra dove il prezzo al pezzo inganna.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>costi</category>
+      <pubDate>Sat, 12 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Direttiva Case Green: l’Italia ha mancato il 29 maggio e il piano di ristrutturazione non è a Bruxelles</title>
       <link>https://www.rassegnaedile.it/normative/case-green-recepimento-senza-data-piano-assente/</link>
@@ -79,114 +187,6 @@
       <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
       <category>costi</category>
       <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Protezioni in un cantiere con casa abitata: cosa chiarire nel preventivo</title>
-      <link>https://www.rassegnaedile.it/costi/protezioni-cantiere-casa-abitata-preventivo/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/protezioni-cantiere-casa-abitata-preventivo/</guid>
-      <description>Confronta le protezioni previste nel cantiere di una casa abitata: ambienti, passaggi, fasi e ripristini. Una scheda per leggere le offerte.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>costi</category>
-      <pubDate>Sun, 08 Nov 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Preventivo a corpo o a misura: come confrontare quantità, prezzi e inclusioni</title>
-      <link>https://www.rassegnaedile.it/costi/preventivo-corpo-misura-confronto-costi/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/preventivo-corpo-misura-confronto-costi/</guid>
-      <description>Confronta preventivi a corpo e a misura con quantità, unità, inclusioni e ipotesi esplicite. Esempio illustrativo e tabella di controllo.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>costi</category>
-      <pubDate>Sat, 07 Nov 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Preventivo cappotto termico: le voci che mancano più spesso</title>
-      <link>https://www.rassegnaedile.it/costi/preventivo-cappotto-termico-voci-escluse/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/preventivo-cappotto-termico-voci-escluse/</guid>
-      <description>Come rendere confrontabili le offerte del cappotto: supporto, ponteggio, raccordi e finiture. Una matrice delle inclusioni, senza listini inventati.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>costi</category>
-      <pubDate>Thu, 22 Oct 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Renova Solution: finestre in PVC, alluminio e legno-alluminio</title>
-      <link>https://www.rassegnaedile.it/serramenti-infissi/renova-solution-confrontare-le-alternative-per-le-nuove-finestre/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/serramenti-infissi/renova-solution-confrontare-le-alternative-per-le-nuove-finestre/</guid>
-      <description>Finestre in PVC, alluminio e legno-alluminio con Renova Solution in Veneto e Friuli: prodotti, posa e confronto delle forniture.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>serramenti-infissi</category>
-      <pubDate>Thu, 22 Oct 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Innovasol: fotovoltaico e solare termico in Sicilia</title>
-      <link>https://www.rassegnaedile.it/efficienza-energetica/innovasol-dare-una-priorita-tra-fotovoltaico-e-solare-termico/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/efficienza-energetica/innovasol-dare-una-priorita-tra-fotovoltaico-e-solare-termico/</guid>
-      <description>Innovasol progetta e installa fotovoltaico e solare termico in Sicilia. Elettricità e acqua calda: due esigenze da valutare per la casa.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>efficienza-energetica</category>
-      <pubDate>Thu, 22 Oct 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Green Energy Group: fotovoltaico per edifici da riqualificare</title>
-      <link>https://www.rassegnaedile.it/efficienza-energetica/green-energy-group-valutare-il-fotovoltaico-quando-si-rinnova-la-copertura/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/efficienza-energetica/green-energy-group-valutare-il-fotovoltaico-quando-si-rinnova-la-copertura/</guid>
-      <description>Green Energy Group progetta e installa fotovoltaico per case e aziende. Come inserirlo in un edificio interessato da lavori sulla copertura.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>efficienza-energetica</category>
-      <pubDate>Thu, 22 Oct 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quanto costa davvero fare causa al costruttore (e quando non conviene)</title>
-      <link>https://www.rassegnaedile.it/costi/quanto-costa-causa-costruttore/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/quanto-costa-causa-costruttore/</guid>
-      <description>Contributo unificato, CTU, spese legali e tempi: quanto costa una causa per difetti costruttivi e quando conviene fermarsi prima di iniziarla.</description>
-      <author>redazione@rassegnaedile.it (Avv. Armando Rossi)</author>
-      <category>costi</category>
-      <pubDate>Tue, 15 Sep 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Quanto costa davvero acquisire un cliente B2B nell’edilizia e nell’impiantistica</title>
-      <link>https://www.rassegnaedile.it/costi/costo-acquisizione-cliente-b2b-edilizia/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/costo-acquisizione-cliente-b2b-edilizia/</guid>
-      <description>CAC, costo per appuntamento e ROI: qual è il costo acquisizione cliente B2B reale per imprese edili, impiantisti e produttori nel 2026.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>costi</category>
-      <pubDate>Mon, 14 Sep 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Migliori pannelli solari 2026: marche, criteri di scelta e schede tecniche a confronto</title>
-      <link>https://www.rassegnaedile.it/efficienza-energetica/migliori-marche-pannelli-solari/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/efficienza-energetica/migliori-marche-pannelli-solari/</guid>
-      <description>Quali sono i migliori pannelli solari? Criteri oggettivi, efficienza, garanzie, degrado e panorama dei principali produttori a confronto.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>efficienza-energetica</category>
-      <pubDate>Fri, 10 Jul 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Legno lamellare: guida completa a caratteristiche, impieghi e costi nelle costruzioni</title>
-      <link>https://www.rassegnaedile.it/materiali-costruzione/legno-lamellare-costruzioni-guida/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/materiali-costruzione/legno-lamellare-costruzioni-guida/</guid>
-      <description>Legno lamellare e X-lam nelle costruzioni: caratteristiche, campi d'impiego, durabilità, costi e confronto con il cemento armato.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>materiali-costruzione</category>
-      <pubDate>Mon, 06 Jul 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stampa 3D in edilizia: come si costruiscono le case, costi e stato dell'arte</title>
-      <link>https://www.rassegnaedile.it/tecnologie-innovazione/stampa-3d-edilizia-case/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/tecnologie-innovazione/stampa-3d-edilizia-case/</guid>
-      <description>Stampa 3D in edilizia: come si costruiscono case con la stampa 3D, tempi, costi, casi reali, limiti normativi e prospettive per l'Italia.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>tecnologie-innovazione</category>
-      <pubDate>Mon, 06 Jul 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ventilazione meccanica controllata (VMC): guida completa a tipologie, costi e manutenzione</title>
-      <link>https://www.rassegnaedile.it/impianti/ventilazione-meccanica-controllata-guida/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/impianti/ventilazione-meccanica-controllata-guida/</guid>
-      <description>Ventilazione meccanica controllata: come funziona, singolo e doppio flusso, recupero di calore, costi, consumi elettrici e manutenzione filtri.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>impianti</category>
-      <pubDate>Sun, 05 Jul 2026 08:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

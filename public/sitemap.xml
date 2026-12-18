@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.rassegnaedile.it/</loc>
-    <lastmod>2026-12-11T19:00:00+01:00</lastmod>
+    <lastmod>2026-12-18T18:30:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/costi/</loc>
-    <lastmod>2026-11-22T15:48:00+01:00</lastmod>
+    <lastmod>2026-12-18T07:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/tecnologie-innovazione/</loc>
-    <lastmod>2026-07-06</lastmod>
+    <lastmod>2026-12-18T18:30:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -60,6 +60,138 @@
     <lastmod>2026-12-11T19:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/tecnologie-innovazione/dihcube-2-0-ai-openbim-ifc-pmi-edili/</loc>
+    <lastmod>2026-12-18T18:30:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/dihcube-2-0-ai-openbim-ifc-pmi-edili.webp</image:loc>
+      <image:title>DIHCUBE 2.0 è partito: cosa possono chiedere le PMI su AI, OpenBIM e modello IFC</image:title>
+      <image:caption>Copertina editoriale di Rassegna Edile su DIHCUBE 2.0: edificio stilizzato collegato a una rete di nodi, con il titolo AI, OpenBIM e modello IFC.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-rete-elettrosaldata-kg-foglio-consegna/</loc>
+    <lastmod>2026-12-18T07:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-rete-elettrosaldata-kg-foglio-consegna.webp</image:loc>
+      <image:title>Quanto costa la rete elettrosaldata? Dal prezzo al chilo al costo consegnato</image:title>
+      <image:caption>Pannelli rettangolari di rete elettrosaldata accatastati in deposito, con metro accanto. Immagine illustrativa generata con IA.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-colla-piastrelle-mq-resa-sacchi/</loc>
+    <lastmod>2026-12-17T15:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-colla-piastrelle-mq-resa-sacchi.webp</image:loc>
+      <image:title>Quanto costa la colla per piastrelle al m²? Dalla resa ai sacchi consegnati</image:title>
+      <image:caption>Sacchi anonimi di adesivo in polvere, con piastrella, bilancia da banco e spatola. Immagine illustrativa generata con IA.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-noleggio-torre-faro-cantiere/</loc>
+    <lastmod>2026-12-17T07:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-noleggio-torre-faro-cantiere.webp</image:loc>
+      <image:title>Quanto costa noleggiare una torre faro da cantiere? Canone, trasporto e consumi</image:title>
+      <image:caption>Torre faro mobile che illumina un piazzale di cantiere al crepuscolo. Immagine illustrativa generata con IA.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-geotessile-vialetto-ghiaia-rotoli/</loc>
+    <lastmod>2026-12-16T15:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-geotessile-vialetto-ghiaia-rotoli.webp</image:loc>
+      <image:title>Quanto costa il geotessile per un vialetto in ghiaia? Rotoli, tagli e posa</image:title>
+      <image:caption>Rotolo di geotessile chiaro accanto alla ghiaia di un vialetto. Immagine illustrativa generata con IA.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-profilo-idroespansivo-riprese-getto/</loc>
+    <lastmod>2026-12-16T07:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-profilo-idroespansivo-riprese-getto.webp</image:loc>
+      <image:title>Quanto costa un profilo idroespansivo per riprese di getto?</image:title>
+      <image:caption>Due profili rettangolari curvi su un banco di cantiere, con un campione di calcestruzzo. Immagine illustrativa generata con IA, non mostra prodotti reali.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/quante-scatole-gres-pavimento-costo-sfrido-scorta/</loc>
+    <lastmod>2026-12-15T07:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/quante-scatole-gres-pavimento-costo-sfrido-scorta.webp</image:loc>
+      <image:title>Quante scatole di gres comprare? Costo, sfrido e scorta</image:title>
+      <image:caption>Scatole di gres con piastrelle visibili in un ambiente in ristrutturazione (immagine illustrativa generata con IA).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-ponteggio-mese-proroga/</loc>
+    <lastmod>2026-12-14T15:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-ponteggio-mese-proroga.webp</image:loc>
+      <image:title>Quanto costa una proroga del ponteggio? Primo mese e mesi successivi</image:title>
+      <image:caption>Ponteggio davanti a una facciata residenziale osservata dalla strada (immagine illustrativa generata con IA).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-lastre-cartongesso-formato-consegna/</loc>
+    <lastmod>2026-12-14T07:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-lastre-cartongesso-formato-consegna.webp</image:loc>
+      <image:title>Cartongesso: quanto incide il formato sul costo delle lastre consegnate?</image:title>
+      <image:caption>Due pile di lastre di cartongesso senza marchio, con un metro e un ritaglio di lastra in un deposito (immagine illustrativa generata con IA).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-pompa-calcestruzzo-minimo-intervento/</loc>
+    <lastmod>2026-12-13T15:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-pompa-calcestruzzo-minimo-intervento.webp</image:loc>
+      <image:title>Costo della pompa per calcestruzzo: come leggere il minimo per intervento</image:title>
+      <image:caption>Mezzi per consegna e pompaggio del calcestruzzo in un cantiere urbano (immagine illustrativa generata con IA).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-massetto-premiscelato-mq-spessori/</loc>
+    <lastmod>2026-12-13T07:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-massetto-premiscelato-mq-spessori.webp</image:loc>
+      <image:title>Massetto premiscelato: quanto costa al m² quando cambia lo spessore</image:title>
+      <image:caption>Sacchi di premiscelato senza marchio e metro pieghevole in un interno in ristrutturazione (immagine illustrativa generata con IA).</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-forati-laterizio-consegnati-pallet-sfuso/</loc>
+    <lastmod>2026-12-12T15:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-forati-laterizio-consegnati-pallet-sfuso.webp</image:loc>
+      <image:title>Forati in laterizio: come calcolare il costo consegnato a metro quadrato</image:title>
+      <image:caption>Forati in laterizio impilati su un bancale in un deposito (immagine illustrativa generata con IA).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/normative/case-green-recepimento-senza-data-piano-assente/</loc>
@@ -129,7 +261,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/costi/preventivo-demolizioni-quantita-accessi-materiali/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -151,7 +283,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/costi/protezioni-cantiere-casa-abitata-preventivo/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -162,7 +294,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/costi/preventivo-corpo-misura-confronto-costi/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -173,7 +305,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/costi/preventivo-cappotto-termico-voci-escluse/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -625,6 +757,12 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/redazione/</loc>
+
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/diventa-autore/</loc>
 
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
