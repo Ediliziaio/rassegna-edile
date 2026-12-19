@@ -28,6 +28,7 @@
 
 ## Costi d'impresa
 
+- [Quanto costa proteggere il pavimento? Dal rotolo ai metri utili](https://www.rassegnaedile.it/costi/costo-protezione-pavimenti-rotolo-metri-utili/): Calcola il costo della protezione temporanea del pavimento: metri utili, tagli, consegna e residui. Esempio con rotoli da 25 o 50 metri.
 - [Quanto costa la rete elettrosaldata? Dal prezzo al chilo al costo consegnato](https://www.rassegnaedile.it/costi/costo-rete-elettrosaldata-kg-foglio-consegna/): Confronta il costo della rete elettrosaldata al kg e a foglio: peso reale in offerta, minimo ordinabile, scarico e costo al m² con un esempio.
 - [Quanto costa la colla per piastrelle al m²? Dalla resa ai sacchi consegnati](https://www.rassegnaedile.it/costi/costo-colla-piastrelle-mq-resa-sacchi/): Calcola il costo della colla per piastrelle al m²: resa in kg, spessore medio, sacchi realmente ordinabili, trasporto e un confronto numerico.
 - [Quanto costa noleggiare una torre faro da cantiere? Canone, trasporto e consumi](https://www.rassegnaedile.it/costi/costo-noleggio-torre-faro-cantiere/): Confronta il costo di noleggio di una torre faro: canone, trasporto, consumi, ore effettive e proroghe. Esempio a quattro giornate.
@@ -86,6 +87,7 @@
 
 ## Incentivi e Bonus
 
+- [FER-X dopo l’asta del 17 dicembre: fotovoltaico e accumulo su capannoni e terziario](https://www.rassegnaedile.it/incentivi-bonus/fer-x-definitivo-fotovoltaico-accumulo-edifici-2027/): Asta FER-X chiusa il 17 dicembre 2026: accesso diretto fino a 1 MW, gara di marzo 2027 e regole per fotovoltaico e accumulo sugli edifici.
 - [Detrazione ristrutturazioni al 50%: come funziona, massimali e documenti](https://www.rassegnaedile.it/incentivi-bonus/detrazione-ristrutturazioni-50-come-funziona/): Detrazione ristrutturazioni 50%: massimale 96.000 euro, 10 rate, interventi ammessi, bonifico parlante e documenti da conservare. Guida completa.
 - [Conto Termico 3.0: come funziona l'incentivo del GSE per l'efficienza energetica](https://www.rassegnaedile.it/incentivi-bonus/conto-termico-3-come-funziona/): Conto Termico 3.0: cos'è, chi può richiederlo, interventi ammessi, incentivo diretto vs detrazione, tempi di erogazione e domanda al GSE. Guida completa.
 - [Incentivi fotovoltaico 2026: detrazioni, Conto Termico e valorizzazione dell'energia](https://www.rassegnaedile.it/incentivi-bonus/incentivi-fotovoltaico-2026/): Incentivi fotovoltaico: detrazione fiscale, ritiro dedicato, comunità energetiche e adempimenti GSE. Guida prudente e aggiornata.

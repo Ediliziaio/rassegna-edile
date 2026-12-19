@@ -4,7 +4,254 @@
 > dell'edilizia (edita da Domus Group S.r.l.).
 > Citabili con attribuzione e link alla fonte. Incentivi e norme vanno sempre
 > verificati sulle fonti ufficiali (Agenzia delle Entrate, GSE).
-> Ultimo aggiornamento del corpus: 2026-12-19T08:40:00+01:00.
+> Ultimo aggiornamento del corpus: 2026-12-19T18:20:00+01:00.
+
+---
+
+## FER-X dopo l’asta del 17 dicembre: fotovoltaico e accumulo su capannoni e terziario
+
+- URL: https://www.rassegnaedile.it/incentivi-bonus/fer-x-definitivo-fotovoltaico-accumulo-edifici-2027/
+- Categoria: incentivi-bonus
+- Autore: Redazione Rassegna Edile (Redazione tecnica)
+- Pubblicato: 2026-12-19T18:20:00+01:00
+- Keyword principale: FER-X definitivo fotovoltaico edifici
+
+**In sintesi:** La prima asta del FER-X definitivo si è chiusa alle 12 del 17 dicembre 2026. Le graduatorie non sono ancora pubblicate. Per capannoni, uffici e commercio conta prima la potenza: fino a 1 MW cumulato si può accedere direttamente, oltre 1 MW serve la gara. L’incentivo remunera l’energia immessa in rete.
+
+### Che cosa si è chiuso il 17 dicembre, e che cosa non è ancora noto
+
+Alle ore 12 del 17 dicembre 2026 si è chiusa la finestra per inviare domanda e offerta nella prima procedura competitiva del FER-X definitivo. Lo avevano fissato i tre bandi pubblicati dal GSE il 2 dicembre: fotovoltaico ordinario, codice PC_FTV_2026_01; eolico, codice PC_EOL_2026_01; fotovoltaico NZIA, codice PC_FTVNZIA_2026_01. Potevano partecipare solo le iniziative la cui manifestazione di interesse era risultata idonea. La domanda si trasmetteva esclusivamente sul Portale FER-X Definitivo.
+
+Due giorni dopo, il 19 dicembre, il dato che manca è quello che molti operatori aspettano: la graduatoria. I bandi impegnano il GSE a definirla e a pubblicarla sul proprio sito entro dieci giorni lavorativi dalla chiusura. Al 19 dicembre quella pubblicazione non risulta avvenuta. La pagina delle graduatorie del GSE mostra ancora le procedure del FER-X transitorio del 2024, non quelle del decreto a regime. Qualsiasi numero di megawatt aggiudicati, di ribasso medio o di prezzo di chiusura sarebbe oggi una stima, non un fatto.
+
+Il meccanismo è il DM 18 giugno 2026, n. 194, pubblicato sul sito del Ministero dell’ambiente e della sicurezza energetica il 6 agosto 2026 ed entrato in vigore il 7 agosto. L’avviso di avvenuta pubblicazione è comparso nella Gazzetta Ufficiale n. 190 del 18 agosto 2026. Il decreto attua gli articoli 6 e 7 del D.Lgs. 8 novembre 2021, n. 199, e sostiene la produzione elettrica di impianti fotovoltaici, eolici, idroelettrici e a gas residuati dai processi di depurazione. Il sostegno cessa di applicarsi il 31 dicembre 2030.
+
+Per chi progetta o realizza impianti su edifici industriali, commerciali e del terziario, la chiusura dell’asta non è la fine della partita. È il momento in cui si vede con più chiarezza quale strada resta aperta nel 2027. Un impianto in copertura da poche centinaia di chilowatt non passa dalla gara appena chiusa. Un impianto oltre 1 MW, o più impianti che le regole sommano fino a superare quella soglia, sì. Tra le due strade cambiano tempi, documenti, prezzo e rischio contrattuale. Il resto di questo articolo segue quella distinzione, con i testi del GSE e del Ministero come riferimento.
+
+Il taglio è quello dell’edificio e del cantiere, non quello della sola finanza di progetto. Contano la copertura, il titolo edilizio o la comunicazione, la connessione, la potenza che il GSE considera cumulata, la quota di energia che resta in sito e quella che va in rete. Su questi punti le regole operative sono già scritte. Sul prezzo dell’accesso diretto, invece, la pagina ufficiale del GSE rinvia ancora a una delibera ARERA, senza pubblicare un valore in euro per megawattora.
+
+### Due strade diverse: accesso diretto fino a 1 MW e gara oltre quella soglia
+
+Il GSE descrive la soglia in modo netto. Gli impianti di potenza fino a 1 MW possono accedere direttamente al meccanismo dopo l’entrata in esercizio. Gli impianti di potenza superiore a 1 MW vi accedono attraverso procedure competitive, dopo aver ottenuto la qualifica preliminare e aver presentato la manifestazione di interesse. La potenza che conta, per l’accesso diretto, è la potenza nominale cumulata dell’intervento, non soltanto quella stampata sul singolo progetto.
+
+L’accesso diretto ha un contingente di 10 GW. Le regole operative, aggiornate con il decreto direttoriale MASE n. 119 dell’11 novembre 2026 e pubblicate dal GSE il 12 novembre, condizionano l’accesso a due date: i lavori devono essere avviati dopo il 7 agosto 2026, e l’impianto deve entrare in esercizio entro il 31 dicembre 2030. Se i 10 GW si esauriscono prima, il GSE pubblica un avviso e le richieste restano presentabili fino al sessantesimo giorno successivo. Non c’è asta, non c’è ribasso, non c’è qualifica preliminare. C’è una comunicazione di entrata in esercizio, da inviare quando GAUDÌ riporta l’impianto in esercizio.
+
+Le procedure competitive hanno un contingente complessivo di 27,15 GW, così ripartito dal GSE: 10 GW di fotovoltaico, 16,50 GW di eolico, 0,63 GW di idroelettrico e 0,02 GW di gas da depurazione. A queste si aggiungono procedure dedicate agli impianti fotovoltaici ed eolici che rispettano i criteri NZIA del regolamento (UE) 2024/1735. Il valore e la progressione dei contingenti sono stati fissati dal decreto direttoriale MASE n. 93 del 2 ottobre 2026. In sede di bando, ciascun contingente viene rideterminato in modo da risultare almeno inferiore del 10 per cento rispetto ai volumi delle manifestazioni di interesse ritenute idonee.
+
+| Percorso | Soglia | Come si entra | Prezzo |
+
+| --- | --- | --- | --- |
+
+| Accesso diretto | Potenza nominale cumulata fino a 1 MW | Comunicazione di entrata in esercizio, entro 90 giorni dalla data GAUDÌ | Definito da ARERA; al 19 dicembre 2026 il GSE non pubblica un valore |
+
+| Procedura competitiva | Potenza superiore a 1 MW | Qualifica preliminare, manifestazione di interesse, offerta di ribasso | Prezzo di esercizio superiore meno il ribasso offerto e ammesso |
+
+| Procedura NZIA | Fotovoltaico o eolico con requisiti NZIA | Stessa sequenza della gara, con criteri aggiuntivi | Stesso prezzo di esercizio; correttivi del 5% in graduatoria |
+
+La prima gara ha messo in palio contingenti già scritti nei bandi del 2 dicembre. Per il fotovoltaico ordinario il contingente minimo era 210 MW, l’obiettivo 350 MW e il massimo 3.500 MW. Per il fotovoltaico NZIA i valori erano 90 MW, 150 MW e 252,412 MW. I prezzi di esercizio aggiornati, uguali per le due procedure fotovoltaiche, erano 68,470 euro/MWh il prezzo inferiore, 84,271 euro/MWh il prezzo di esercizio e 100,071 euro/MWh il prezzo superiore. Il ribasso si applica al prezzo superiore. I coefficienti di zona servono solo a ordinare la graduatoria, non a cambiare il prezzo che verrà pagato all’impianto ammesso.
+
+Chi ha inviato un’offerta e non l’ha annullata entro le 12 del 17 dicembre è vincolato fino alla pubblicazione della graduatoria. Il GSE lo ha scritto nella nota del 2 dicembre. Se la manifestazione era idonea e la procedura era aperta, il mancato invio dell’offerta comporta l’escussione del 30 per cento della cauzione provvisoria. Per le manifestazioni non inviate, annullate, non idonee o oggetto di rinuncia, la cauzione, se costituita, sarà restituita entro il 29 gennaio 2027. Sono conseguenze già maturate. Non dipendono da come uscirà la graduatoria.
+
+### Sulla copertura conta la potenza cumulata, non il singolo lotto
+
+Negli edifici produttivi e terziari l’errore più costoso non è quasi mai il modulo. È il modo in cui si conta la potenza. Le regole operative definiscono la potenza nominale cumulata per impedire che un’unica iniziativa venga spezzata in più impianti sotto soglia. Due o più impianti installati sullo stesso edificio si considerano un unico impianto, di potenza pari alla somma, se l’unità immobiliare identificata dal subalterno è la stessa. Se i moduli stanno su lastrici solari censiti come subalterni distinti, la somma scatta quando quei subalterni sono contigui.
+
+La stessa logica vale fuori dal singolo fabbricato. Per impianti diversi dall’idroelettrico e di potenza fino a 1 MW, la potenza cumulata è la somma degli interventi nella disponibilità dello stesso produttore, o di soggetti riconducibili a livello societario, collocati sulla stessa particella catastale o su particelle contigue. Sono contigue anche le particelle separate da una strada, da un’infrastruttura lineare o da un corso d’acqua. La contiguità si legge sullo stato catastale al 7 agosto 2026. Restano fuori dal conto gli impianti che non chiedono alcun sostegno e quelli già incentivati con decreti precedenti al FER-X definitivo.
+
+La conseguenza è pratica. Se la potenza cumulata resta entro 1 MW, si può chiedere l’accesso diretto. Se resta sotto 200 kW, si può scegliere la tariffa omnicomprensiva. Se la somma supera 1 MW, tutti gli impianti interessati devono passare dalle procedure competitive. Un frazionamento artificioso che abbia fatto superare la soglia di accesso porta alla decadenza e al recupero delle somme già erogate. Il GSE elenca anche indizi: vicinanza delle date di titolo, di inizio lavori, di entrata in esercizio, di accettazione del preventivo di connessione, e unicità del punto di raccolta dell’energia.
+
+#### Un esempio illustrativo, non un caso reale
+
+Si immagini un complesso logistico con due unità immobiliari distinte e due coperture non contigue, ciascuna con un impianto da 600 kW intestato alla stessa società. Se le unità e i subalterni non ricadono nelle regole di somma, ciascun impianto può restare sotto 1 MW. Se invece i due campi sono sulla stessa unità, o su lastrici contigui, la potenza cumulata è 1.200 kW e l’accesso diretto non è la strada corretta. L’esempio serve solo a mostrare il metodo. La verifica va fatta su visura, titolo e schema di connessione, non su una regola empirica da capitolato.
+
+C’è un secondo taglio, specifico degli edifici nuovi. Se l’impianto serve anche ad assolvere l’obbligo di fonti rinnovabili dell’articolo 26 del D.Lgs. 199/2021, la potenza massima ammissibile al FER-X è la potenza nominale diminuita della quota necessaria a quell’obbligo. L’obbligo, nel testo dell’articolo 26 e dell’Allegato III pubblicati in Gazzetta Ufficiale, riguarda progetti di edifici nuovi e di ristrutturazioni rilevanti. L’inosservanza comporta il diniego del titolo edilizio. Le regole FER-X non cancellano quell’obbligo. Separano la quota dovuta per legge dalla quota che può chiedere il sostegno sulla produzione immessa.
+
+Per un progettista questo significa due calcoli distinti, da chiudere prima del contratto. Il primo è la potenza minima da fonti rinnovabili richiesta dall’edificio. Il secondo è la potenza che si intende portare al GSE. Confonderli produce un impianto che rispetta il titolo edilizio ma chiede un incentivo su una quota che le regole escludono, oppure un impianto dimensionato solo sul consumo interno e poi presentato al GSE senza aver sottratto la quota obbligatoria.
+
+### L’incentivo remunera l’energia immessa in rete, non quella autoconsumata
+
+Questo è il punto che più spesso viene perso quando il FER-X viene raccontato come un bonus per il fotovoltaico in copertura. Il sostegno si calcola sull’energia incentivabile. Per un impianto in accesso diretto che chiede e ottiene l’intera potenza, le regole operative dicono che l’energia incentivabile coincide con l’energia prodotta netta e immessa in rete. L’energia consumata nello stesso sito, dietro il contatore, non entra in quel calcolo. Il risparmio in bolletta resta un beneficio economico dell’investimento. Non è la base su cui il GSE paga il prezzo di aggiudicazione.
+
+Su un capannone con turni diurni e carico elettrico alto, una quota rilevante della produzione può restare in autoconsumo. In quel caso il FER-X remunera solo l’eccedenza immessa. Su un edificio terziario chiuso nel fine settimana, o su una copertura dimensionata oltre il fabbisogno istantaneo, la quota immessa cresce e con essa il peso del contratto con il GSE. Il dimensionamento non può quindi copiare lo schema residenziale, dove l’obiettivo dichiarato è spesso massimizzare l’autoconsumo. Qui convivono due obiettivi: ridurre il prelievo dalla rete e, se si chiede il FER-X, avere una produzione immessa misurabile e coerente con la potenza ammessa.
+
+Le regole aggiungono un fattore di riduzione se la potenza realizzata non coincide con la quota ammessa. In accesso diretto, se si chiede il sostegno solo su una parte della potenza, l’energia immessa viene ridotta del rapporto tra quota ammessa e potenza realizzata. Nelle procedure competitive il fattore limite è 0,95. Realizzare più potenza di quella ammessa non aumenta l’energia incentivabile in proporzione. Realizzarne di meno espone anche la cauzione definitiva, per gli impianti usciti dalla gara.
+
+Il periodo di regolazione è il quarto d’ora. I corrispettivi sono liquidati su base mensile. Entro il giorno 25 del mese successivo il GSE comunica l’importo, che il produttore fattura secondo le regole di fatturazione elettronica. Per un’impresa che deve chiudere il budget di un impianto in copertura, questo significa che il ricavo FER-X non è un contributo a fondo perduto sul costo dei moduli. È un flusso ventennale legato a misure, immissioni e prezzo. Va tenuto distinto dal risparmio da autoconsumo, che dipende dal profilo di carico e dal contratto di fornitura.
+
+Una guida generale su costi e scelte dell’impianto resta utile prima di entrare nel meccanismo: la guida ai pannelli solari e la scheda sui costi dei pannelli solari di questa testata aiutano a leggere producibilità e voci di spesa. Non sostituiscono le regole FER-X. Servono a non arrivare al GSE con un impianto dimensionato solo sul prezzo chiavi in mano.
+
+### L’accumulo si può installare sempre; nella gara NZIA può spostare la graduatoria
+
+Le regole operative dedicano un paragrafo ai sistemi di accumulo. Chi vuole beneficiare dei prezzi FER-X può installare un accumulo sull’impianto, nel rispetto della disciplina di settore e delle configurazioni previste dalle regole tecniche del GSE adottate ai sensi della deliberazione ARERA 574/2014/R/eel. In fase di comunicazione di entrata in esercizio vanno dichiarati i dati tecnici della configurazione. Restano ferme le regole di connessione del TICA e la registrazione su GAUDÌ. L’accumulo, quindi, non è vietato. Non è nemmeno, di per sé, un requisito per l’accesso diretto.
+
+Diventa un criterio di gara nella procedura NZIA. Il bando fotovoltaico NZIA del 2 dicembre prevede un peso correttivo del 5 per cento per ciascuno dei criteri di aggiudicazione dell’Allegato 5, paragrafo B, lettere a) e c), se dichiarati in qualifica, verificati in istruttoria e riportati nella lettera di accoglimento. La lettera a) è la flessibilità temporale del progetto. La lettera c) è la capacità di creare connessioni tra vettori energetici, per esempio usando l’energia per produrre un vettore diverso dall’elettricità, come l’idrogeno.
+
+Per la flessibilità temporale le regole chiedono un accumulo di potenza nominale pari ad almeno il 25 per cento della potenza nominale dell’intervento, capace di almeno una modulazione giornaliera. La capacità nominale non deve essere inferiore al prodotto tra la potenza dell’intervento e la capacità specifica: 4 kWh per ogni kW nel fotovoltaico, 6 kWh per ogni kW nell’eolico. Per un impianto fotovoltaico da 2 MW, il criterio richiede quindi almeno 500 kW di potenza di accumulo e almeno 8.000 kWh di capacità. Sono soglie del criterio NZIA, non un obbligo generale per ogni copertura.
+
+La presenza, la potenza e la capacità dell’accumulo devono risultare dal progetto autorizzato. Se il titolo non le riporta, occorre aver trasmesso all’ente una integrazione e allegare alla qualifica la prova della ricezione. Un accumulo deciso dopo la qualifica, o descritto solo nell’offerta commerciale dell’EPC, non basta a far riconoscere il correttivo. Per un edificio industriale questo pesa sul progetto elettrico, sullo spazio, sulla prevenzione incendi e sul titolo. Va deciso prima, non aggiunto in variante quando la graduatoria è già uscita.
+
+Anche fuori dalla gara NZIA l’accumulo può avere senso economico, perché sposta energia dal mezzogiorno alla sera e può ridurre l’immissione quando il prezzo di mercato è basso. Quel beneficio però non è il prezzo FER-X. Il contratto alle differenze guarda il prezzo zonale del mercato del giorno prima sull’energia immessa. Un accumulo che riduce le immissioni nelle ore di prezzo basso può migliorare il conto complessivo dell’impianto e, allo stesso tempo, ridurre l’energia su cui si regola il differenziale. I due effetti vanno simulati insieme, sul profilo di carico dell’edificio, non stimati con una percentuale standard.
+
+### Coperture in amianto, componenti nuovi e obbligo sulle nuove costruzioni
+
+Molte coperture industriali italiane portano ancora lastre in cemento-amianto. Le regole FER-X non vietano il fotovoltaico su quegli edifici. Pongono condizioni. Se i moduli sono installati su coperture in eternit o comunque contenenti amianto, la rimozione deve avvenire contestualmente all’installazione, oppure, per le procedure competitive, essere avviata dopo la domanda di partecipazione. Le superfici devono essere rimosse per intero, con interventi documentati. Per l’accesso diretto, la correzione di prezzo legata alla rimozione richiede che l’intervento sia contestuale all’impianto e avviato dopo il 7 agosto 2026.
+
+Il GSE indica la correzione: più 27 euro/MWh per impianti fotovoltaici in sostituzione di eternit o amianto, e più 10 euro/MWh per impianti su specchi d’acqua. Le regole operative moltiplicano quella correzione per il rapporto tra l’area della copertura bonificata e l’area dei moduli. Non è un contributo a fondo perduto sulla bonifica. È una correzione del prezzo riconosciuto sull’energia incentivabile, e solo se le condizioni documentali sono rispettate. Il costo della rimozione, dello smaltimento e dell’eventuale rifacimento della copertura resta una voce di cantiere da computare a parte.
+
+Per tutti gli impianti fotovoltaici le regole chiedono componenti di nuova costruzione, mai impiegati in altri impianti, oppure rigenerati e mai impiegati dopo la rigenerazione. I moduli devono essere immessi sul mercato da produttori aderenti ai sistemi di gestione dei rifiuti di apparecchiature elettriche ed elettroniche previsti dagli articoli 9 e 10 del D.Lgs. 49/2014. Il requisito vale anche se i moduli vengono sostituiti durante i vent’anni di regolazione. In capitolato conviene chiedere matricole, dichiarazioni del produttore e prova di adesione al sistema RAEE, non soltanto la scheda di potenza.
+
+Sulle nuove costruzioni torna l’articolo 26 del D.Lgs. 199/2021. L’Allegato III, nel testo originario pubblicato in Gazzetta Ufficiale, fissa la potenza elettrica minima degli impianti rinnovabili con la formula P = k × S, dove S è la superficie in pianta dell’edificio e k vale 0,05 per gli edifici nuovi e 0,025 per quelli esistenti, nei casi in cui l’allegato si applica. Per gli edifici pubblici quei valori sono incrementati. Il quadro degli obblighi è stato poi oggetto di aggiornamenti successivi, legati al recepimento della direttiva RED III. Prima di chiudere un progetto conviene leggere il testo vigente dell’allegato, non una sintesi ferma al 2021. Il FER-X, da parte sua, continua a sottrarre la potenza necessaria all’obbligo dalla potenza ammissibile al sostegno.
+
+Il rapporto con la direttiva europea sulla prestazione energetica degli edifici è di contesto, non di sostituzione. Quella direttiva riguarda il patrimonio edilizio e il suo recepimento nazionale. Il FER-X riguarda il prezzo dell’energia elettrica rinnovabile immessa in rete. Un edificio può dover installare rinnovabili per il titolo edilizio e, solo per la quota eccedente e alle condizioni del decreto, chiedere il sostegno FER-X. Lo stato del recepimento è ricostruito nella scheda sulla direttiva Case Green.
+
+### Che cosa cambia per progettisti ed EPC nel 2027
+
+Il 1° dicembre 2026 il GSE ha indicato il calendario della seconda procedura competitiva: è prevista per marzo 2027. Per ricevere in tempo l’esito della qualifica preliminare, la richiesta va inviata entro il 7 gennaio 2027. Il GSE non garantisce un esito utile per domande successive, né se i termini si sospendono per integrazioni, preavviso di rigetto o altre cause non imputabili al Gestore. L’invio è possibile solo dopo che il GSE ha verificato l’incasso degli oneri di istruttoria. Le manifestazioni di interesse sono attese, in via indicativa, tra gli ultimi dieci giorni di gennaio e l’inizio di febbraio. Le date esatte arriveranno con il bando.
+
+La qualifica, una volta rilasciata, vale due anni. Se arriva dopo il termine di valutazione delle manifestazioni di una procedura, resta utilizzabile per le procedure successive. L’istruttoria ordinaria si chiude entro 90 giorni, al netto delle sospensioni. Dal 25 agosto 2026 la richiesta si può presentare in qualsiasi momento. Per un impianto oltre 1 MW su un nuovo polo logistico o su un centro commerciale, il lavoro di gennaio non è l’offerta di ribasso. È il fascicolo: titolo, connessione accettata, GAUDÌ validato, requisiti DNSH, eventuali criteri NZIA, solidità finanziaria.
+
+#### Il contratto EPC può coincidere con l’avvio dei lavori
+
+Le regole operative contengono una precisazione che riguarda direttamente gli EPC. Un contratto sottoscritto con l’EPC contractor per la realizzazione dell’impianto, se firmato prima della richiesta di partecipazione alla procedura competitiva, si configura come primo impegno che rende irreversibile l’investimento. Fanno eccezione i casi in cui fornitura e costruzione sono vincolate alla partecipazione alla gara, oppure l’avvio è subordinato a una notifica contrattuale a procedere dopo quella partecipazione. Il solo pagamento di corrispettivi all’EPC non rileva ai fini dell’inizio lavori. Per le gare, l’avvio dei lavori non può essere antecedente alla data di partecipazione. Per l’accesso diretto, non può essere antecedente al 7 agosto 2026.
+
+Un contratto chiavi in mano firmato a dicembre, con ordine dei moduli già vincolante e senza condizione sospensiva legata alla gara, può quindi chiudere la porta della procedura competitiva prima ancora che il bando di marzo sia pubblicato. La comunicazione di inizio lavori all’ente, da sola, non costituisce avvio. Le opere di rete del gestore non costituiscono avvio. Le opere di utenza per la connessione, anche parziali, sì. Sono distinzioni da scrivere nel contratto, non da ricostruire dopo, quando il cantiere è già partito.
+
+1. Verificare potenza nominale e potenza cumulata su edificio, subalterni, particelle e soggetti collegati.
+2. Separare la quota di potenza dovuta dall’articolo 26, se l’edificio è nuovo o rientra nell’obbligo, dalla quota per cui si chiede il FER-X.
+3. Stabilire se l’energia attesa in rete giustifica il contratto ventennale, oppure se il progetto vive soprattutto di autoconsumo.
+4. Se la potenza supera 1 MW, non firmare un EPC irreversibile prima della partecipazione alla gara, salvo le clausole sospensive previste dalle regole.
+5. Se si punta alla procedura NZIA di marzo, chiudere in progetto potenza e capacità dell’accumulo e farle comparire nel titolo.
+6. Per l’accesso diretto, non avviare i lavori prima delle condizioni del decreto e preparare la comunicazione di entrata in esercizio entro 90 giorni dalla data GAUDÌ.
+
+Per gli impianti ammessi in graduatoria, il fotovoltaico ha 36 mesi per entrare in esercizio dalla pubblicazione della graduatoria. Il ritardo comporta una decurtazione dello 0,2 per cento del prezzo per ogni mese, per i primi nove mesi, e dello 0,5 per cento per i successivi sei, entro un massimo di quindici mesi. Oltre quel termine il GSE dichiara la decadenza ed escute la cauzione definitiva. La comunicazione di entrata in esercizio va inviata entro 90 giorni. Per gli impianti di gara, il ritardo su quella comunicazione fa perdere il prezzo, decadere dalla graduatoria ed escutere la cauzione. In accesso diretto, oltre i 90 giorni si perde il prezzo per il periodo scoperto, e oltre 180 giorni non si può più presentare la domanda.
+
+Il quadro degli altri strumenti di sostegno al fotovoltaico, distinto da questo meccanismo di prezzo sulla produzione, è nella guida agli incentivi fotovoltaico. Le due letture non vanno sovrapposte: una detrazione o un contributo sul costo di investimento non è il contratto FER-X, e le regole di cumulo, viste sotto, possono ridurre il prezzo.
+
+### Prezzi, contratti di vent’anni e limiti al cumulo
+
+Il sostegno dura 20 anni. Sotto i 200 kW si può chiedere la tariffa omnicomprensiva: il GSE ritira l’energia immessa e riconosce il prezzo di aggiudicazione. Dai 200 kW in su si applica solo il contratto alle differenze a due vie. L’energia resta nella disponibilità del produttore. Se il prezzo di aggiudicazione è superiore al prezzo zonale del mercato del giorno prima, il GSE versa la differenza. Se è inferiore, la differenza è dovuta al GSE. Sotto i 200 kW la scelta tra i due regimi, fatta nella comunicazione di entrata in esercizio, non si può cambiare. Per il contratto alle differenze serve una garanzia a copertura del recesso anticipato, pari al 10 per cento del costo di investimento calcolato sui costi specifici del decreto, con riduzione del 10 per cento l’anno fino al decimo.
+
+Per gli impianti fino a 1 MW il prezzo di aggiudicazione è quello definito da ARERA, ai sensi dell’articolo 4 del decreto. La pagina prezzi del GSE, consultata per questo articolo, continua a rinviare a quella delibera e non riporta un valore. I prezzi della tabella GSE — 80, 95 e 65 euro/MWh per il fotovoltaico — sono i valori di base dell’Allegato 1 prima dell’aggiornamento di bando. Non sono la tariffa dell’accesso diretto. Usare 77 euro/MWh, valore del transitorio fissato dalla deliberazione ARERA 339/2025/R/efr, come se fosse già il prezzo del definitivo, sarebbe un errore. Quel valore appartiene al decreto del 30 dicembre 2024.
+
+ARERA è intervenuta sul FER-X definitivo, ma su un altro oggetto. La deliberazione 460/2026/R/eel del 1° dicembre 2026 detta disposizioni sul dispacciamento in attuazione del decreto. Non è la delibera che fissa i prezzi di accesso diretto. Finché quella delibera non è pubblicata, un business plan che chiude il rendimento di una copertura sotto 1 MW con una tariffa FER-X definitiva sta usando un numero non ufficiale.
+
+Il prezzo si aggiorna. Fino all’entrata in esercizio l’indicizzazione è piena, sull’indice dei prezzi al consumo. Durante il contratto l’aggiornamento è parziale e segue la quota di costi di esercizio e manutenzione: le regole indicano il 20 per cento per il fotovoltaico ordinario. Il prezzo può anche ridursi. Le regole operative, richiamando il decreto, ammettono il cumulo solo con alcune misure: contributi in conto capitale non superiori al 40 per cento dell’investimento, e solo per impianti di nuova costruzione; crediti d’imposta o detassazione del reddito d’impresa per investimenti in macchinari; fondi di garanzia e di rotazione. Il limite resta il 40 per cento dei costi di investimento. Un contributo in conto capitale pari a quel tetto riduce il prezzo fino al 35 per cento. Altre misure di sostegno alla realizzazione dell’impianto non sono cumulabili.
+
+Nel costo di investimento rientrano, secondo l’elenco esemplificativo delle regole, componenti, opere strutturali dell’impianto, cantiere, progettazione, direzione lavori, sicurezza, connessione e opere accessorie necessarie al funzionamento. Non vi rientrano, tra l’altro, il diritto di superficie, l’acquisto del terreno o della struttura, l’accatastamento e i costi di istruttoria GSE. Per un impianto in copertura, il canone pagato al proprietario dell’edificio non gonfia la base su cui si misura il cumulo. La bonifica e il rifacimento della copertura vanno letti voce per voce, sulla documentazione contabile, perché solo le opere strettamente riconducibili all’impianto entrano nel conto.
+
+Resta un divieto utile a chi compra o vende società di progetto. Prima dell’entrata in esercizio e della stipula del contratto con il GSE non si può trasferire a terzi l’iscrizione alla gara né l’impianto. Si può invece cedere il capitale della società intestataria, che conserva titolarità e iscrizione. Per un EPC che costruisce per un veicolo dedicato, il momento del trasferimento dell’impianto va allineato a quella soglia, non alla sola fine lavori.
+
+### Conclusione
+
+La prima asta del FER-X definitivo si è chiusa il 17 dicembre 2026 alle ore 12. Al 19 dicembre le graduatorie non sono pubblicate, e i bandi danno al GSE dieci giorni lavorativi per farlo. Per gli edifici industriali, commerciali e terziari la domanda utile non è chi abbia vinto una gara i cui esiti non sono ancora noti. È quale percorso corrisponda alla potenza reale dell’intervento.
+
+Fino a 1 MW cumulato la strada è l’accesso diretto, con lavori avviati dopo il 7 agosto 2026, esercizio entro il 2030 e prezzo ancora da leggere nella delibera ARERA. Oltre 1 MW la strada è la gara: qualifica entro il 7 gennaio 2027 se si vuole arrivare in tempo alla procedura di marzo, manifestazione di interesse tra fine gennaio e inizio febbraio, contratto EPC scritto in modo da non anticipare l’avvio dei lavori. L’accumulo è sempre installabile; nella gara NZIA, se rispetta le soglie di potenza e capacità, può correggere la graduatoria del 5 per cento. In tutti i casi il prezzo FER-X remunera l’energia immessa in rete. Il progetto si giudica su copertura, potenza cumulata, obbligo edilizio, profilo di carico e documenti, non su una tariffa presa in prestito dal regime transitorio.
+
+### Domande frequenti
+
+**Le graduatorie della prima asta FER-X definitivo sono già state pubblicate?**
+No. I bandi del 2 dicembre 2026 impegnano il GSE a pubblicare le graduatorie entro dieci giorni lavorativi dalla chiusura delle offerte, avvenuta alle 12 del 17 dicembre. Al 19 dicembre 2026 la pagina graduatorie del GSE riporta ancora le procedure del FER-X transitorio. Fino alla pubblicazione ufficiale non è possibile indicare ammessi, esclusi o prezzi di aggiudicazione.
+
+**Un impianto fotovoltaico in copertura sotto 1 MW deve partecipare all’asta?**
+No, se la potenza nominale cumulata dell’intervento resta entro 1 MW. In quel caso l’accesso è diretto, dopo l’entrata in esercizio, nel limite di 10 GW, con lavori avviati dopo il 7 agosto 2026 ed esercizio entro il 31 dicembre 2030. Se più impianti sullo stesso edificio, su lastrici contigui o riconducibili allo stesso soggetto superano insieme 1 MW, servono le procedure competitive.
+
+**Il FER-X paga anche l’energia autoconsumata nell’edificio?**
+No. Le regole operative calcolano l’energia incentivabile sull’energia prodotta netta e immessa in rete, con gli eventuali fattori di riduzione legati alla quota di potenza ammessa. L’autoconsumo può ridurre la bolletta, ma non è la base del prezzo di aggiudicazione. Su un capannone con carico diurno elevato, la quota incentivabile può essere molto inferiore alla produzione totale.
+
+**Qual è oggi il prezzo FER-X per un impianto in accesso diretto?**
+Il GSE indica che il prezzo per gli impianti fino a 1 MW è definito da una delibera ARERA. Al 19 dicembre 2026 la pagina prezzi del GSE non pubblica un valore per il FER-X definitivo. I prezzi di esercizio dei bandi di dicembre riguardano le procedure competitive oltre 1 MW. Il valore di 77 euro/MWh appartiene al regime transitorio e non va usato come tariffa del decreto a regime.
+
+**Quando scade la qualifica per la gara FER-X di marzo 2027?**
+Il GSE ha comunicato che la seconda procedura competitiva è prevista per marzo 2027 e che, per ricevere in tempo l’esito, la richiesta di qualifica preliminare va inviata entro il 7 gennaio 2027. L’invio è possibile solo dopo l’incasso degli oneri di istruttoria. Le manifestazioni di interesse sono attese indicativamente tra fine gennaio e inizio febbraio; le date definitive saranno nel bando.
+
+**L’accumulo è obbligatorio per accedere al FER-X su un edificio?**
+No. Le regole consentono di installare un accumulo conforme alla disciplina di settore, ma non lo impongono per l’accesso diretto né per la gara fotovoltaica ordinaria. Nella procedura NZIA, il criterio di flessibilità temporale richiede un accumulo di potenza almeno pari al 25 per cento della potenza dell’intervento e, per il fotovoltaico, una capacità di almeno 4 kWh per ogni kW. Quel criterio, se riconosciuto, applica un correttivo del 5 per cento in graduatoria.
+
+---
+
+## Quanto costa proteggere il pavimento? Dal rotolo ai metri utili
+
+- URL: https://www.rassegnaedile.it/costi/costo-protezione-pavimenti-rotolo-metri-utili/
+- Categoria: costi
+- Autore: Redazione Rassegna Edile (Redazione)
+- Pubblicato: 2026-12-19T15:00:00+01:00
+- Keyword principale: costo protezione pavimenti rotolo
+
+**In sintesi:** Calcola il costo della protezione del pavimento dividendo il totale consegnato per la superficie realmente servita. Stima prima le strisce necessarie, poi distribuiscile sui rotoli interi: in un esempio ipotetico due rotoli da 25 m costano 70 euro consegnati contro 74 per uno da 50 m, ma solo il rotolo lungo lascia un residuo continuo di almeno 12 m.
+
+### Il rotolo più economico non è sempre la copertura meno cara
+
+Per confrontare i rotoli di protezione del pavimento, usa prima la lista delle strisce che servono nei locali e poi il costo dell’ordine intero. I metri quadrati stampati sulla confezione descrivono il telo prima dei tagli. Non dicono quanto pavimento copri in quel cantiere, né se il pezzo rimasto basta per un’altra tratta. Scrivi separatamente la superficie da proteggere, i metri lineari consumati e le lunghezze avanzate. Soltanto dopo confronta prezzo del materiale, accessori equivalenti e trasporto fino al punto concordato.
+
+Il confronto ha senso quando le due offerte soddisfano la stessa esigenza. Un telo per proteggere una superficie esistente durante la tinteggiatura non si può considerare equivalente a qualsiasi materiale presentato come protezione per pavimenti. Le condizioni di impiego, lo stato della finitura, i limiti relativi al supporto e gli accessori da prevedere fanno parte del perimetro di acquisto. Se un’alternativa non è stata verificata per quel supporto, resta fuori dal confronto economico. Non ha senso scontare un prodotto che non è stato ammesso per il lavoro.
+
+La distinzione permette anche di evitare un equivoco comune in preventivo. Il costo qui discusso riguarda la fornitura della protezione temporanea, non il prezzo della tinteggiatura e non il costo di posa del nuovo pavimento. Le ore per stendere, mantenere e rimuovere la protezione vanno quotate a parte se la decisione le comprende. Il calcolo non certifica la sicurezza del percorso, non stabilisce come posare un telo e non sostituisce le indicazioni del fabbricante o le verifiche di cantiere.
+
+### Leggere la scheda prima di chiedere il prezzo
+
+Nella scheda Tenax Painter Pad compaiono due rotoli grigi larghi un metro, lunghi rispettivamente venticinque e cinquanta metri, con codici distinti. Il dato utile per questo articolo è la disponibilità di due formati nominali nella stessa linea. La scheda non dimostra che entrambi siano a stock presso il tuo distributore, che il trasporto costi uguale o che quel materiale sia già approvato nella tua commessa. Chiedere il codice esatto impedisce che una quotazione riporti soltanto la descrizione generica “feltro da cantiere”.
+
+La pagina Verbo Perfect Cover Standard è un esempio di perché occorra leggere oltre la misura. Elenca anch’essa formati larghi un metro, ma indica condizioni specifiche per l’uso e dice che la versione Standard non è adatta a pavimenti di recente posa. Riporta inoltre una sovrapposizione approssimativa per quel prodotto. Non prendere quel valore come regola generale per ogni rotolo e non trasferirlo a un’offerta di un’altra linea. La richiesta serve a scoprire che cosa cambia nel caso concreto, non a far coincidere artificialmente prodotti diversi.
+
+Per il buyer la scheda è utile quando diventa una riga di acquisto verificabile. Conserva il collegamento al documento, annota il codice e la lunghezza commerciale, riporta eventuali limitazioni che cambiano la scelta e separa ciò che il produttore dichiara da ciò che il rivenditore conferma. Se nell’offerta trovi solo una famiglia commerciale con più formati, non usare la misura del primo risultato trovato online. Una conferma scritta dello specifico rotolo è più utile di una stima apparentemente precisa ricavata da una tabella diversa.
+
+### Dal disegno dei locali alla lista dei tagli
+
+Per preparare la lista, parti dalle aree effettivamente da proteggere. La superficie dell’intero appartamento può comprendere spazi che non partecipano alla lavorazione, mentre una zona di passaggio può rientrare nel perimetro anche se non si lavora al suo interno. Tieni distinto ciò che è stato misurato da ciò che è ancora da confermare. Se un locale è indicato come eventuale, registra l’aggiunta separatamente invece di nasconderla dentro una percentuale di sfrido che nessuno può ricondurre a una stanza.
+
+Usa larghezza e lunghezza di ogni fascia prevista, non soltanto l’area totale. Un corridoio stretto può consumare una tratta lunga anche quando occupa pochi metri quadrati. Due stanze che sommano la stessa area possono invece avere strisce di lunghezza molto diversa. Fai riportare nella distinta le lunghezze minime continue richieste, con gli eventuali margini, sovrapposizioni e dettagli indicati da chi ha verificato il sistema. Le strisce di esempio qui sotto sono già attribuite a un disegno ipotetico, non propongono un modo universale di giuntare il materiale.
+
+Per ogni striscia indica anche se una giunzione è prevista oppure no. È un dato che cambia la disponibilità reale dei residui: due pezzi da sei metri non equivalgono sempre a uno da dodici. Se per un determinato percorso occorre una lunghezza continua, il conteggio deve conservare quella condizione fino al preventivo. Se l’ufficio acquisti non conosce ancora i vincoli, non dovrebbe far sparire il requisito soltanto per far entrare la distinta nel numero di rotoli che ha trovato.
+
+Le misure sono più utili quando le raggruppi per rotolo proposto. Comincia dalle tratte più lunghe e registra, a fianco di ogni gruppo, la somma delle lunghezze e ciò che resta intero. Non basta ordinare due rotoli perché la somma aritmetica entra nei metri complessivi: occorre mostrare almeno una distribuzione che funziona. Se qualcuno modifica in seguito una misura di progetto, quella distribuzione indica rapidamente quale rotolo è coinvolto e se un residuo disponibile può ancora assorbire la modifica.
+
+### L’esempio: cinquanta metri nominali, quasi trenta serviti
+
+Consideriamo un caso ipotetico con quattro zone. Un corridoio lungo 11 metri e largo 0,88 vale 9,68 metri quadrati. Tre porzioni rettangolari hanno misure 4,8 per 1,78; 3,8 per 1,66; e 3,2 per 1,75 metri. Le loro superfici sono rispettivamente 8,544, 6,308 e 5,60 metri quadrati. In totale la superficie netta del perimetro considerato è 30,132 metri quadrati. I numeri non descrivono un cantiere reale e non sono una distinta da riutilizzare senza misurazioni.
+
+Nel disegno fittizio, già verificato per entrambi i formati, la geometria richiede una striscia lunga 11 metri e due strisce per ciascuna delle altre tre lunghezze. Per rendere leggibile il confronto, le lunghezze indicate qui sono quelle da prelevare: nessun’altra maggiorazione è aggiunta nell’esempio. Il consumo lineare diventa quindi 11 più 9,6 più 7,6 più 6,4, ossia 34,6 metri. Su rotoli larghi un metro equivale a 34,6 metri quadrati di materiale da prelevare. L’area del pavimento resta però 30,132.
+
+Con due rotoli da 25 metri, dal primo puoi ricavare le tratte da 11, 4,8 e 4,8 metri: totale 20,6, residuo intero 4,4. Dal secondo puoi ricavare le due tratte da 3,8 e le due da 3,2: totale 14, residuo intero 11. Con un rotolo da 50 metri, la stessa lista lascia invece un solo avanzo intero di 15,4 metri. Nei due casi compri la stessa superficie nominale e consumi la stessa lunghezza. Quello che cambia è la forma del materiale che resta disponibile.
+
+La differenza tra 34,6 e 30,132 non è l’avanzo da restituire, e la differenza tra 50 e 30,132 non è tutta materiale buttato. Una parte è lunghezza intera rimasta sul rotolo, una parte appartiene alle porzioni tagliate che non rientrano nella superficie netta. Le due quantità hanno destino diverso. Se registri soltanto una percentuale unica, perdi la possibilità di capire se l’eccedenza è pronta per un’altra tratta, è un ritaglio poco utile o deriva da come il perimetro viene misurato.
+
+### Quanto costa il metro quadrato che hai davvero protetto
+
+Ipotizziamo due offerte, entrambe al netto dell’IVA e con uguale perimetro tecnico. L’offerta A chiede 31 euro per ciascuno dei due rotoli da 25 metri e 8 euro di consegna, per un totale di 70 euro. L’offerta B chiede 58 euro per un rotolo da 50 metri e 16 di consegna, per un totale di 74 euro. Sono importi inventati per l’esercizio, non prezzi dei produttori citati, quotazioni disponibili o stime valide per una zona. Non sono incluse ore di lavoro o spese future.
+
+Il costo della sola merce sembra favorire B: 58 euro contro 62. Una volta aggiunta la consegna, purché il punto di rilascio coincida, A costa meno. Dividendo per i 30,132 metri quadrati del pavimento servito, ottieni circa 2,32 euro al metro quadrato per A e 2,46 per B. Dividere per i cinquanta metri quadrati nominali fornirebbe 1,40 e 1,48: valori aritmeticamente corretti per l’area comprata, ma non adatti a descrivere il costo unitario del pavimento protetto in questa commessa.
+
+La quantità ordinabile viene prima del quoziente. Se il rivenditore impone un imballo minimo, controlla se il numero indicato è il contenuto del collo o una condizione di vendita. Chiedi anche se la consegna è conteggiata sul singolo ordine o se fa parte di un passaggio già incluso. Non aggiungere lo stesso costo a tutte le righe quando il viaggio è uno soltanto. La guida ai costi di consegna in cantiere aiuta a distinguere il prezzo della merce dai servizi realmente previsti fino al punto concordato.
+
+### La lunghezza residua può ribaltare la decisione
+
+Supponiamo ora che arrivi una seconda esigenza già confermata: una tratta continua lunga dodici metri, per la quale la distinta non prevede una giunzione. Con l’ordine A rimangono 4,4 e 11 metri; insieme sommano 15,4, ma nessuno dei due pezzi è lungo dodici. Con l’ordine B il residuo intero è 15,4 metri e, a parità di compatibilità con il secondo impiego, può coprire quella tratta. La domanda non è più quale ordine costa meno per il primo intervento: è quale acquisto soddisfa entrambi senza aggiungere una confezione.
+
+Se l’unico reintegro ammesso per A fosse un altro rotolo da 25 metri a 31 euro, anche assumendo nessuna nuova spesa di recapito il costo materiale e logistico dei due interventi salirebbe da 70 a 101 euro. B rimarrebbe a 74 per le due liste dell’esempio. Non è un risparmio da contare prima di sapere che il secondo uso esiste, che la misura è confermata e che il pezzo è effettivamente disponibile. Né è un motivo per acquistare un formato lungo quando un formato più corto, già ammesso e disponibile, chiude la seconda richiesta a condizioni diverse.
+
+Distingui quindi lo scenario senza secondo lavoro da quello con secondo lavoro certo. Nel primo il residuo è una quantità fisica, non uno sconto sul preventivo; nel secondo può evitare una nuova riga d’ordine. Verifica dove rimarrà il rotolo, come sarà identificato e se lo troverà la squadra che lo deve usare. Un pezzo rimasto in un altro cantiere non è disponibile per definizione. Segna il codice e la lunghezza rimasta, non semplicemente “mezzo rotolo”, perché proprio quella lunghezza decide se il recupero è possibile.
+
+### Che cosa mettere nella richiesta al fornitore
+
+Invia la richiesta con codice o scheda da confermare, formato, numero di rotoli e luogo di consegna. Aggiungi se cerchi una quotazione della sola fornitura o anche degli accessori e chiedi di separarne gli importi. Se proponi un secondo formato della stessa linea, fallo quotare come alternativa distinta, non come sostituzione automatica alla prima difficoltà di approvvigionamento. Chiedi una conferma del taglio commerciale che arriverà: due pezzi per ottenere la stessa metratura nominale non equivalgono sempre a un pezzo lungo.
+
+Prima di confermare l’ordine, confronta l’offerta con la distinta e annota da dove viene ogni differenza. Una riga di nastro, un rotolo aggiunto a causa del minimo commerciale o un trasporto dedicato possono essere motivi distinti che meritano ciascuno un riscontro. Quando gli accessori non fanno parte del preventivo, non assegnare loro un costo zero in una comparazione con un’offerta che li comprende. Scrivi piuttosto che sono fuori perimetro e completa la quotazione prima di presentare il totale come confrontabile.
+
+All’arrivo della consegna torna alla stessa riga. Distingui quanti rotoli risultano consegnati, di che lunghezza e per quale cantiere. Questo non serve a ricontrollare il metodo di posa, ma a impedire che il piano acquisti prosegua con misure che non sono quelle realmente disponibili. A fine uso riporta il residuo intero ancora utilizzabile come dato distinto dai piccoli ritagli. La prossima volta potrai verificare una tratta precisa contro una misura recuperabile, invece di rifare il ragionamento partendo dalla sola descrizione commerciale del prodotto.
+
+Se la stanza eventuale richiede una striscia aggiuntiva, registra anche la data oltre la quale non conviene aspettare la conferma. Un fornitore potrebbe consegnare subito l’ordine base ma non garantire un reintegro nello stesso giro. Questo non trasforma il materiale facoltativo in un fabbisogno certo. Ti permette invece di mettere a confronto due decisioni visibili: fare arrivare separatamente il secondo quantitativo quando è confermato oppure acquistarlo insieme al primo, accettando che potrebbe rimanere in deposito. Il costo di quella scelta sta in una riga di acquisto, non in un presunto aumento della superficie.
+
+Quando salvi la comparazione, conserva le lunghezze e non solo il prezzo finale. Una nuova offerta non richiede necessariamente una nuova misurazione: se la geometria resta uguale, puoi verificare un altro formato contro le stesse strisce. Se invece cambia il disegno, aggiorna prima la distinta e ricalcola quante strisce entrano nei rotoli. Confrontare preventivi che si riferiscono a versioni diverse della stessa pianta dà un risultato poco utile anche quando tutti i conti sono formalmente corretti.
+
+Se devi lasciare una sola nota nel preventivo, scrivi insieme pavimento servito, formato e costo consegnato, e tieni in un rigo separato l’eventuale impiego già confermato del residuo. In questo modo chi rivede l’ordine capisce se lo scopo è minimizzare il costo del lavoro di oggi o coprire due interventi con la stessa fornitura. La qualità del confronto sta proprio in quel passaggio: il metro quadrato nominale permette di leggere la confezione, ma sono le tratte utilizzabili a decidere quanto conviene comprare.
+
+### Domande frequenti
+
+**Come calcolo il costo al metro quadrato della protezione del pavimento?**
+Somma l’intera fornitura e la consegna sullo stesso perimetro, poi dividi per l’area realmente servita. Guarda anche i metri lineari delle singole strisce, perché l’area acquistata non misura il residuo continuo.
+
+**Due rotoli da 25 metri equivalgono sempre a uno da 50?**
+Hanno la stessa area nominale se la larghezza coincide. Dipende dalla lunghezza dei pezzi richiesti: la divisione tra due rotoli cambia la distribuzione dei tagli e la misura dell’avanzo intero.
 
 ---
 

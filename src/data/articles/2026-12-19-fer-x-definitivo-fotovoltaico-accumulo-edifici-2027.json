@@ -1,0 +1,343 @@
+[
+  {
+    "slug": "fer-x-definitivo-fotovoltaico-accumulo-edifici-2027",
+    "category": "incentivi-bonus",
+    "title": "FER-X dopo l’asta del 17 dicembre: fotovoltaico e accumulo su capannoni e terziario",
+    "metaTitle": "FER-X dopo l’asta: FV e accumulo sugli edifici",
+    "metaDescription": "Asta FER-X chiusa il 17 dicembre 2026: accesso diretto fino a 1 MW, gara di marzo 2027 e regole per fotovoltaico e accumulo sugli edifici.",
+    "primaryKeyword": "FER-X definitivo fotovoltaico edifici",
+    "answerBox": "La prima asta del FER-X definitivo si è chiusa alle 12 del 17 dicembre 2026. Le graduatorie non sono ancora pubblicate. Per capannoni, uffici e commercio conta prima la potenza: fino a 1 MW cumulato si può accedere direttamente, oltre 1 MW serve la gara. L’incentivo remunera l’energia immessa in rete.",
+    "author": "Redazione Rassegna Edile",
+    "authorRole": "Redazione tecnica",
+    "publishedAt": "2026-12-19T18:20:00+01:00",
+    "updatedAt": "2026-12-19T18:20:00+01:00",
+    "heroAlt": "Copertina editoriale di Rassegna Edile sul FER-X definitivo dopo l’asta del 17 dicembre 2026: capannone con moduli fotovoltaici e sistema di accumulo.",
+    "pillar": false,
+    "sections": [
+      {
+        "id": "cosa-si-e-chiuso",
+        "h2": "Che cosa si è chiuso il 17 dicembre, e che cosa non è ancora noto",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Alle ore 12 del 17 dicembre 2026 si è chiusa la finestra per inviare domanda e offerta nella prima procedura competitiva del FER-X definitivo. Lo avevano fissato i tre bandi pubblicati dal GSE il 2 dicembre: fotovoltaico ordinario, codice PC_FTV_2026_01; eolico, codice PC_EOL_2026_01; fotovoltaico NZIA, codice PC_FTVNZIA_2026_01. Potevano partecipare solo le iniziative la cui manifestazione di interesse era risultata idonea. La domanda si trasmetteva esclusivamente sul Portale FER-X Definitivo."
+          },
+          {
+            "type": "p",
+            "text": "Due giorni dopo, il 19 dicembre, il dato che manca è quello che molti operatori aspettano: la graduatoria. I bandi impegnano il GSE a definirla e a pubblicarla sul proprio sito entro dieci giorni lavorativi dalla chiusura. Al 19 dicembre quella pubblicazione non risulta avvenuta. La pagina delle graduatorie del GSE mostra ancora le procedure del FER-X transitorio del 2024, non quelle del decreto a regime. Qualsiasi numero di megawatt aggiudicati, di ribasso medio o di prezzo di chiusura sarebbe oggi una stima, non un fatto."
+          },
+          {
+            "type": "p",
+            "text": "Il meccanismo è il [DM 18 giugno 2026, n. 194](https://www.mase.gov.it/portale/fonti-rinnovabili-e-georisorse), pubblicato sul sito del Ministero dell’ambiente e della sicurezza energetica il 6 agosto 2026 ed entrato in vigore il 7 agosto. L’avviso di avvenuta pubblicazione è comparso nella [Gazzetta Ufficiale n. 190 del 18 agosto 2026](https://www.gazzettaufficiale.it/eli/id/2026/08/18/26A04120/sg). Il decreto attua gli articoli 6 e 7 del D.Lgs. 8 novembre 2021, n. 199, e sostiene la produzione elettrica di impianti fotovoltaici, eolici, idroelettrici e a gas residuati dai processi di depurazione. Il sostegno cessa di applicarsi il 31 dicembre 2030."
+          },
+          {
+            "type": "p",
+            "text": "Per chi progetta o realizza impianti su edifici industriali, commerciali e del terziario, la chiusura dell’asta non è la fine della partita. È il momento in cui si vede con più chiarezza quale strada resta aperta nel 2027. Un impianto in copertura da poche centinaia di chilowatt non passa dalla gara appena chiusa. Un impianto oltre 1 MW, o più impianti che le regole sommano fino a superare quella soglia, sì. Tra le due strade cambiano tempi, documenti, prezzo e rischio contrattuale. Il resto di questo articolo segue quella distinzione, con i testi del GSE e del Ministero come riferimento."
+          },
+          {
+            "type": "p",
+            "text": "Il taglio è quello dell’edificio e del cantiere, non quello della sola finanza di progetto. Contano la copertura, il titolo edilizio o la comunicazione, la connessione, la potenza che il GSE considera cumulata, la quota di energia che resta in sito e quella che va in rete. Su questi punti le regole operative sono già scritte. Sul prezzo dell’accesso diretto, invece, la pagina ufficiale del GSE rinvia ancora a una delibera ARERA, senza pubblicare un valore in euro per megawattora."
+          }
+        ]
+      },
+      {
+        "id": "due-strade",
+        "h2": "Due strade diverse: accesso diretto fino a 1 MW e gara oltre quella soglia",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il [GSE](https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo) descrive la soglia in modo netto. Gli impianti di potenza fino a 1 MW possono accedere direttamente al meccanismo dopo l’entrata in esercizio. Gli impianti di potenza superiore a 1 MW vi accedono attraverso procedure competitive, dopo aver ottenuto la qualifica preliminare e aver presentato la manifestazione di interesse. La potenza che conta, per l’accesso diretto, è la potenza nominale cumulata dell’intervento, non soltanto quella stampata sul singolo progetto."
+          },
+          {
+            "type": "p",
+            "text": "L’accesso diretto ha un contingente di 10 GW. Le regole operative, aggiornate con il decreto direttoriale MASE n. 119 dell’11 novembre 2026 e pubblicate dal GSE il 12 novembre, condizionano l’accesso a due date: i lavori devono essere avviati dopo il 7 agosto 2026, e l’impianto deve entrare in esercizio entro il 31 dicembre 2030. Se i 10 GW si esauriscono prima, il GSE pubblica un avviso e le richieste restano presentabili fino al sessantesimo giorno successivo. Non c’è asta, non c’è ribasso, non c’è qualifica preliminare. C’è una comunicazione di entrata in esercizio, da inviare quando GAUDÌ riporta l’impianto in esercizio."
+          },
+          {
+            "type": "p",
+            "text": "Le procedure competitive hanno un contingente complessivo di 27,15 GW, così ripartito dal GSE: 10 GW di fotovoltaico, 16,50 GW di eolico, 0,63 GW di idroelettrico e 0,02 GW di gas da depurazione. A queste si aggiungono procedure dedicate agli impianti fotovoltaici ed eolici che rispettano i criteri NZIA del regolamento (UE) 2024/1735. Il valore e la progressione dei contingenti sono stati fissati dal decreto direttoriale MASE n. 93 del 2 ottobre 2026. In sede di bando, ciascun contingente viene rideterminato in modo da risultare almeno inferiore del 10 per cento rispetto ai volumi delle manifestazioni di interesse ritenute idonee."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Percorso",
+              "Soglia",
+              "Come si entra",
+              "Prezzo"
+            ],
+            "rows": [
+              [
+                "Accesso diretto",
+                "Potenza nominale cumulata fino a 1 MW",
+                "Comunicazione di entrata in esercizio, entro 90 giorni dalla data GAUDÌ",
+                "Definito da ARERA; al 19 dicembre 2026 il GSE non pubblica un valore"
+              ],
+              [
+                "Procedura competitiva",
+                "Potenza superiore a 1 MW",
+                "Qualifica preliminare, manifestazione di interesse, offerta di ribasso",
+                "Prezzo di esercizio superiore meno il ribasso offerto e ammesso"
+              ],
+              [
+                "Procedura NZIA",
+                "Fotovoltaico o eolico con requisiti NZIA",
+                "Stessa sequenza della gara, con criteri aggiuntivi",
+                "Stesso prezzo di esercizio; correttivi del 5% in graduatoria"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "La prima gara ha messo in palio contingenti già scritti nei bandi del 2 dicembre. Per il fotovoltaico ordinario il contingente minimo era 210 MW, l’obiettivo 350 MW e il massimo 3.500 MW. Per il fotovoltaico NZIA i valori erano 90 MW, 150 MW e 252,412 MW. I prezzi di esercizio aggiornati, uguali per le due procedure fotovoltaiche, erano 68,470 euro/MWh il prezzo inferiore, 84,271 euro/MWh il prezzo di esercizio e 100,071 euro/MWh il prezzo superiore. Il ribasso si applica al prezzo superiore. I coefficienti di zona servono solo a ordinare la graduatoria, non a cambiare il prezzo che verrà pagato all’impianto ammesso."
+          },
+          {
+            "type": "p",
+            "text": "Chi ha inviato un’offerta e non l’ha annullata entro le 12 del 17 dicembre è vincolato fino alla pubblicazione della graduatoria. Il GSE lo ha scritto nella [nota del 2 dicembre](https://www.gse.it/servizi-per-te/news/fer-x-definitivo-pubblicati-i-bandi-delle-1e-procedure-competitive-e-gli-esiti-delle-mdi). Se la manifestazione era idonea e la procedura era aperta, il mancato invio dell’offerta comporta l’escussione del 30 per cento della cauzione provvisoria. Per le manifestazioni non inviate, annullate, non idonee o oggetto di rinuncia, la cauzione, se costituita, sarà restituita entro il 29 gennaio 2027. Sono conseguenze già maturate. Non dipendono da come uscirà la graduatoria."
+          }
+        ]
+      },
+      {
+        "id": "potenza-cumulata",
+        "h2": "Sulla copertura conta la potenza cumulata, non il singolo lotto",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Negli edifici produttivi e terziari l’errore più costoso non è quasi mai il modulo. È il modo in cui si conta la potenza. Le regole operative definiscono la potenza nominale cumulata per impedire che un’unica iniziativa venga spezzata in più impianti sotto soglia. Due o più impianti installati sullo stesso edificio si considerano un unico impianto, di potenza pari alla somma, se l’unità immobiliare identificata dal subalterno è la stessa. Se i moduli stanno su lastrici solari censiti come subalterni distinti, la somma scatta quando quei subalterni sono contigui."
+          },
+          {
+            "type": "p",
+            "text": "La stessa logica vale fuori dal singolo fabbricato. Per impianti diversi dall’idroelettrico e di potenza fino a 1 MW, la potenza cumulata è la somma degli interventi nella disponibilità dello stesso produttore, o di soggetti riconducibili a livello societario, collocati sulla stessa particella catastale o su particelle contigue. Sono contigue anche le particelle separate da una strada, da un’infrastruttura lineare o da un corso d’acqua. La contiguità si legge sullo stato catastale al 7 agosto 2026. Restano fuori dal conto gli impianti che non chiedono alcun sostegno e quelli già incentivati con decreti precedenti al FER-X definitivo."
+          },
+          {
+            "type": "p",
+            "text": "La conseguenza è pratica. Se la potenza cumulata resta entro 1 MW, si può chiedere l’accesso diretto. Se resta sotto 200 kW, si può scegliere la tariffa omnicomprensiva. Se la somma supera 1 MW, tutti gli impianti interessati devono passare dalle procedure competitive. Un frazionamento artificioso che abbia fatto superare la soglia di accesso porta alla decadenza e al recupero delle somme già erogate. Il GSE elenca anche indizi: vicinanza delle date di titolo, di inizio lavori, di entrata in esercizio, di accettazione del preventivo di connessione, e unicità del punto di raccolta dell’energia."
+          },
+          {
+            "type": "h3",
+            "text": "Un esempio illustrativo, non un caso reale"
+          },
+          {
+            "type": "p",
+            "text": "Si immagini un complesso logistico con due unità immobiliari distinte e due coperture non contigue, ciascuna con un impianto da 600 kW intestato alla stessa società. Se le unità e i subalterni non ricadono nelle regole di somma, ciascun impianto può restare sotto 1 MW. Se invece i due campi sono sulla stessa unità, o su lastrici contigui, la potenza cumulata è 1.200 kW e l’accesso diretto non è la strada corretta. L’esempio serve solo a mostrare il metodo. La verifica va fatta su visura, titolo e schema di connessione, non su una regola empirica da capitolato."
+          },
+          {
+            "type": "p",
+            "text": "C’è un secondo taglio, specifico degli edifici nuovi. Se l’impianto serve anche ad assolvere l’obbligo di fonti rinnovabili dell’articolo 26 del D.Lgs. 199/2021, la potenza massima ammissibile al FER-X è la potenza nominale diminuita della quota necessaria a quell’obbligo. L’obbligo, nel testo dell’articolo 26 e dell’Allegato III pubblicati in Gazzetta Ufficiale, riguarda progetti di edifici nuovi e di ristrutturazioni rilevanti. L’inosservanza comporta il diniego del titolo edilizio. Le regole FER-X non cancellano quell’obbligo. Separano la quota dovuta per legge dalla quota che può chiedere il sostegno sulla produzione immessa."
+          },
+          {
+            "type": "p",
+            "text": "Per un progettista questo significa due calcoli distinti, da chiudere prima del contratto. Il primo è la potenza minima da fonti rinnovabili richiesta dall’edificio. Il secondo è la potenza che si intende portare al GSE. Confonderli produce un impianto che rispetta il titolo edilizio ma chiede un incentivo su una quota che le regole escludono, oppure un impianto dimensionato solo sul consumo interno e poi presentato al GSE senza aver sottratto la quota obbligatoria."
+          }
+        ]
+      },
+      {
+        "id": "energia-immessa",
+        "h2": "L’incentivo remunera l’energia immessa in rete, non quella autoconsumata",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Questo è il punto che più spesso viene perso quando il FER-X viene raccontato come un bonus per il fotovoltaico in copertura. Il sostegno si calcola sull’energia incentivabile. Per un impianto in accesso diretto che chiede e ottiene l’intera potenza, le regole operative dicono che l’energia incentivabile coincide con l’energia prodotta netta e immessa in rete. L’energia consumata nello stesso sito, dietro il contatore, non entra in quel calcolo. Il risparmio in bolletta resta un beneficio economico dell’investimento. Non è la base su cui il GSE paga il prezzo di aggiudicazione."
+          },
+          {
+            "type": "p",
+            "text": "Su un capannone con turni diurni e carico elettrico alto, una quota rilevante della produzione può restare in autoconsumo. In quel caso il FER-X remunera solo l’eccedenza immessa. Su un edificio terziario chiuso nel fine settimana, o su una copertura dimensionata oltre il fabbisogno istantaneo, la quota immessa cresce e con essa il peso del contratto con il GSE. Il dimensionamento non può quindi copiare lo schema residenziale, dove l’obiettivo dichiarato è spesso massimizzare l’autoconsumo. Qui convivono due obiettivi: ridurre il prelievo dalla rete e, se si chiede il FER-X, avere una produzione immessa misurabile e coerente con la potenza ammessa."
+          },
+          {
+            "type": "p",
+            "text": "Le regole aggiungono un fattore di riduzione se la potenza realizzata non coincide con la quota ammessa. In accesso diretto, se si chiede il sostegno solo su una parte della potenza, l’energia immessa viene ridotta del rapporto tra quota ammessa e potenza realizzata. Nelle procedure competitive il fattore limite è 0,95. Realizzare più potenza di quella ammessa non aumenta l’energia incentivabile in proporzione. Realizzarne di meno espone anche la cauzione definitiva, per gli impianti usciti dalla gara."
+          },
+          {
+            "type": "p",
+            "text": "Il periodo di regolazione è il quarto d’ora. I corrispettivi sono liquidati su base mensile. Entro il giorno 25 del mese successivo il GSE comunica l’importo, che il produttore fattura secondo le regole di fatturazione elettronica. Per un’impresa che deve chiudere il budget di un impianto in copertura, questo significa che il ricavo FER-X non è un contributo a fondo perduto sul costo dei moduli. È un flusso ventennale legato a misure, immissioni e prezzo. Va tenuto distinto dal risparmio da autoconsumo, che dipende dal profilo di carico e dal contratto di fornitura."
+          },
+          {
+            "type": "p",
+            "text": "Una guida generale su costi e scelte dell’impianto resta utile prima di entrare nel meccanismo: la [guida ai pannelli solari](/efficienza-energetica/pannelli-solari-fotovoltaico-guida-completa/) e la scheda sui [costi dei pannelli solari](/efficienza-energetica/pannelli-solari-costi-prezzi/) di questa testata aiutano a leggere producibilità e voci di spesa. Non sostituiscono le regole FER-X. Servono a non arrivare al GSE con un impianto dimensionato solo sul prezzo chiavi in mano."
+          }
+        ]
+      },
+      {
+        "id": "accumulo",
+        "h2": "L’accumulo si può installare sempre; nella gara NZIA può spostare la graduatoria",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Le regole operative dedicano un paragrafo ai sistemi di accumulo. Chi vuole beneficiare dei prezzi FER-X può installare un accumulo sull’impianto, nel rispetto della disciplina di settore e delle configurazioni previste dalle regole tecniche del GSE adottate ai sensi della deliberazione ARERA 574/2014/R/eel. In fase di comunicazione di entrata in esercizio vanno dichiarati i dati tecnici della configurazione. Restano ferme le regole di connessione del TICA e la registrazione su GAUDÌ. L’accumulo, quindi, non è vietato. Non è nemmeno, di per sé, un requisito per l’accesso diretto."
+          },
+          {
+            "type": "p",
+            "text": "Diventa un criterio di gara nella procedura NZIA. Il [bando fotovoltaico NZIA](https://www.gse.it/documenti_site/Documenti%20GSE/Servizi%20per%20te/FERX%20DEFINITIVO/Bandi/Bandi%20prima%20procedura%20competitiva/DM_FERX-Definitivo_BandoPC_PC_FTVNZIA_2026_01.pdf) del 2 dicembre prevede un peso correttivo del 5 per cento per ciascuno dei criteri di aggiudicazione dell’Allegato 5, paragrafo B, lettere a) e c), se dichiarati in qualifica, verificati in istruttoria e riportati nella lettera di accoglimento. La lettera a) è la flessibilità temporale del progetto. La lettera c) è la capacità di creare connessioni tra vettori energetici, per esempio usando l’energia per produrre un vettore diverso dall’elettricità, come l’idrogeno."
+          },
+          {
+            "type": "p",
+            "text": "Per la flessibilità temporale le regole chiedono un accumulo di potenza nominale pari ad almeno il 25 per cento della potenza nominale dell’intervento, capace di almeno una modulazione giornaliera. La capacità nominale non deve essere inferiore al prodotto tra la potenza dell’intervento e la capacità specifica: 4 kWh per ogni kW nel fotovoltaico, 6 kWh per ogni kW nell’eolico. Per un impianto fotovoltaico da 2 MW, il criterio richiede quindi almeno 500 kW di potenza di accumulo e almeno 8.000 kWh di capacità. Sono soglie del criterio NZIA, non un obbligo generale per ogni copertura."
+          },
+          {
+            "type": "p",
+            "text": "La presenza, la potenza e la capacità dell’accumulo devono risultare dal progetto autorizzato. Se il titolo non le riporta, occorre aver trasmesso all’ente una integrazione e allegare alla qualifica la prova della ricezione. Un accumulo deciso dopo la qualifica, o descritto solo nell’offerta commerciale dell’EPC, non basta a far riconoscere il correttivo. Per un edificio industriale questo pesa sul progetto elettrico, sullo spazio, sulla prevenzione incendi e sul titolo. Va deciso prima, non aggiunto in variante quando la graduatoria è già uscita."
+          },
+          {
+            "type": "p",
+            "text": "Anche fuori dalla gara NZIA l’accumulo può avere senso economico, perché sposta energia dal mezzogiorno alla sera e può ridurre l’immissione quando il prezzo di mercato è basso. Quel beneficio però non è il prezzo FER-X. Il contratto alle differenze guarda il prezzo zonale del mercato del giorno prima sull’energia immessa. Un accumulo che riduce le immissioni nelle ore di prezzo basso può migliorare il conto complessivo dell’impianto e, allo stesso tempo, ridurre l’energia su cui si regola il differenziale. I due effetti vanno simulati insieme, sul profilo di carico dell’edificio, non stimati con una percentuale standard."
+          }
+        ]
+      },
+      {
+        "id": "amianto-e-obbligo",
+        "h2": "Coperture in amianto, componenti nuovi e obbligo sulle nuove costruzioni",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Molte coperture industriali italiane portano ancora lastre in cemento-amianto. Le regole FER-X non vietano il fotovoltaico su quegli edifici. Pongono condizioni. Se i moduli sono installati su coperture in eternit o comunque contenenti amianto, la rimozione deve avvenire contestualmente all’installazione, oppure, per le procedure competitive, essere avviata dopo la domanda di partecipazione. Le superfici devono essere rimosse per intero, con interventi documentati. Per l’accesso diretto, la correzione di prezzo legata alla rimozione richiede che l’intervento sia contestuale all’impianto e avviato dopo il 7 agosto 2026."
+          },
+          {
+            "type": "p",
+            "text": "Il GSE indica la correzione: più 27 euro/MWh per impianti fotovoltaici in sostituzione di eternit o amianto, e più 10 euro/MWh per impianti su specchi d’acqua. Le regole operative moltiplicano quella correzione per il rapporto tra l’area della copertura bonificata e l’area dei moduli. Non è un contributo a fondo perduto sulla bonifica. È una correzione del prezzo riconosciuto sull’energia incentivabile, e solo se le condizioni documentali sono rispettate. Il costo della rimozione, dello smaltimento e dell’eventuale rifacimento della copertura resta una voce di cantiere da computare a parte."
+          },
+          {
+            "type": "p",
+            "text": "Per tutti gli impianti fotovoltaici le regole chiedono componenti di nuova costruzione, mai impiegati in altri impianti, oppure rigenerati e mai impiegati dopo la rigenerazione. I moduli devono essere immessi sul mercato da produttori aderenti ai sistemi di gestione dei rifiuti di apparecchiature elettriche ed elettroniche previsti dagli articoli 9 e 10 del D.Lgs. 49/2014. Il requisito vale anche se i moduli vengono sostituiti durante i vent’anni di regolazione. In capitolato conviene chiedere matricole, dichiarazioni del produttore e prova di adesione al sistema RAEE, non soltanto la scheda di potenza."
+          },
+          {
+            "type": "p",
+            "text": "Sulle nuove costruzioni torna l’articolo 26 del D.Lgs. 199/2021. L’Allegato III, nel testo originario pubblicato in Gazzetta Ufficiale, fissa la potenza elettrica minima degli impianti rinnovabili con la formula P = k × S, dove S è la superficie in pianta dell’edificio e k vale 0,05 per gli edifici nuovi e 0,025 per quelli esistenti, nei casi in cui l’allegato si applica. Per gli edifici pubblici quei valori sono incrementati. Il quadro degli obblighi è stato poi oggetto di aggiornamenti successivi, legati al recepimento della direttiva RED III. Prima di chiudere un progetto conviene leggere il testo vigente dell’allegato, non una sintesi ferma al 2021. Il FER-X, da parte sua, continua a sottrarre la potenza necessaria all’obbligo dalla potenza ammissibile al sostegno."
+          },
+          {
+            "type": "p",
+            "text": "Il rapporto con la direttiva europea sulla prestazione energetica degli edifici è di contesto, non di sostituzione. Quella direttiva riguarda il patrimonio edilizio e il suo recepimento nazionale. Il FER-X riguarda il prezzo dell’energia elettrica rinnovabile immessa in rete. Un edificio può dover installare rinnovabili per il titolo edilizio e, solo per la quota eccedente e alle condizioni del decreto, chiedere il sostegno FER-X. Lo stato del recepimento è ricostruito nella [scheda sulla direttiva Case Green](/normative/direttiva-case-green-cosa-cambia/)."
+          }
+        ]
+      },
+      {
+        "id": "progettisti-epc-2027",
+        "h2": "Che cosa cambia per progettisti ed EPC nel 2027",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il 1° dicembre 2026 il GSE ha indicato il calendario della seconda procedura competitiva: è prevista per marzo 2027. Per ricevere in tempo l’esito della qualifica preliminare, la richiesta va inviata entro il 7 gennaio 2027. Il GSE non garantisce un esito utile per domande successive, né se i termini si sospendono per integrazioni, preavviso di rigetto o altre cause non imputabili al Gestore. L’invio è possibile solo dopo che il GSE ha verificato l’incasso degli oneri di istruttoria. Le manifestazioni di interesse sono attese, in via indicativa, tra gli ultimi dieci giorni di gennaio e l’inizio di febbraio. Le date esatte arriveranno con il bando."
+          },
+          {
+            "type": "p",
+            "text": "La qualifica, una volta rilasciata, vale due anni. Se arriva dopo il termine di valutazione delle manifestazioni di una procedura, resta utilizzabile per le procedure successive. L’istruttoria ordinaria si chiude entro 90 giorni, al netto delle sospensioni. Dal 25 agosto 2026 la richiesta si può presentare in qualsiasi momento. Per un impianto oltre 1 MW su un nuovo polo logistico o su un centro commerciale, il lavoro di gennaio non è l’offerta di ribasso. È il fascicolo: titolo, connessione accettata, GAUDÌ validato, requisiti DNSH, eventuali criteri NZIA, solidità finanziaria."
+          },
+          {
+            "type": "h3",
+            "text": "Il contratto EPC può coincidere con l’avvio dei lavori"
+          },
+          {
+            "type": "p",
+            "text": "Le regole operative contengono una precisazione che riguarda direttamente gli EPC. Un contratto sottoscritto con l’EPC contractor per la realizzazione dell’impianto, se firmato prima della richiesta di partecipazione alla procedura competitiva, si configura come primo impegno che rende irreversibile l’investimento. Fanno eccezione i casi in cui fornitura e costruzione sono vincolate alla partecipazione alla gara, oppure l’avvio è subordinato a una notifica contrattuale a procedere dopo quella partecipazione. Il solo pagamento di corrispettivi all’EPC non rileva ai fini dell’inizio lavori. Per le gare, l’avvio dei lavori non può essere antecedente alla data di partecipazione. Per l’accesso diretto, non può essere antecedente al 7 agosto 2026."
+          },
+          {
+            "type": "p",
+            "text": "Un contratto chiavi in mano firmato a dicembre, con ordine dei moduli già vincolante e senza condizione sospensiva legata alla gara, può quindi chiudere la porta della procedura competitiva prima ancora che il bando di marzo sia pubblicato. La comunicazione di inizio lavori all’ente, da sola, non costituisce avvio. Le opere di rete del gestore non costituiscono avvio. Le opere di utenza per la connessione, anche parziali, sì. Sono distinzioni da scrivere nel contratto, non da ricostruire dopo, quando il cantiere è già partito."
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Verificare potenza nominale e potenza cumulata su edificio, subalterni, particelle e soggetti collegati.",
+              "Separare la quota di potenza dovuta dall’articolo 26, se l’edificio è nuovo o rientra nell’obbligo, dalla quota per cui si chiede il FER-X.",
+              "Stabilire se l’energia attesa in rete giustifica il contratto ventennale, oppure se il progetto vive soprattutto di autoconsumo.",
+              "Se la potenza supera 1 MW, non firmare un EPC irreversibile prima della partecipazione alla gara, salvo le clausole sospensive previste dalle regole.",
+              "Se si punta alla procedura NZIA di marzo, chiudere in progetto potenza e capacità dell’accumulo e farle comparire nel titolo.",
+              "Per l’accesso diretto, non avviare i lavori prima delle condizioni del decreto e preparare la comunicazione di entrata in esercizio entro 90 giorni dalla data GAUDÌ."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Per gli impianti ammessi in graduatoria, il fotovoltaico ha 36 mesi per entrare in esercizio dalla pubblicazione della graduatoria. Il ritardo comporta una decurtazione dello 0,2 per cento del prezzo per ogni mese, per i primi nove mesi, e dello 0,5 per cento per i successivi sei, entro un massimo di quindici mesi. Oltre quel termine il GSE dichiara la decadenza ed escute la cauzione definitiva. La comunicazione di entrata in esercizio va inviata entro 90 giorni. Per gli impianti di gara, il ritardo su quella comunicazione fa perdere il prezzo, decadere dalla graduatoria ed escutere la cauzione. In accesso diretto, oltre i 90 giorni si perde il prezzo per il periodo scoperto, e oltre 180 giorni non si può più presentare la domanda."
+          },
+          {
+            "type": "p",
+            "text": "Il quadro degli altri strumenti di sostegno al fotovoltaico, distinto da questo meccanismo di prezzo sulla produzione, è nella guida agli [incentivi fotovoltaico](/incentivi-bonus/incentivi-fotovoltaico-2026/). Le due letture non vanno sovrapposte: una detrazione o un contributo sul costo di investimento non è il contratto FER-X, e le regole di cumulo, viste sotto, possono ridurre il prezzo."
+          }
+        ]
+      },
+      {
+        "id": "prezzi-e-contratti",
+        "h2": "Prezzi, contratti di vent’anni e limiti al cumulo",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Il sostegno dura 20 anni. Sotto i 200 kW si può chiedere la tariffa omnicomprensiva: il GSE ritira l’energia immessa e riconosce il prezzo di aggiudicazione. Dai 200 kW in su si applica solo il contratto alle differenze a due vie. L’energia resta nella disponibilità del produttore. Se il prezzo di aggiudicazione è superiore al prezzo zonale del mercato del giorno prima, il GSE versa la differenza. Se è inferiore, la differenza è dovuta al GSE. Sotto i 200 kW la scelta tra i due regimi, fatta nella comunicazione di entrata in esercizio, non si può cambiare. Per il contratto alle differenze serve una garanzia a copertura del recesso anticipato, pari al 10 per cento del costo di investimento calcolato sui costi specifici del decreto, con riduzione del 10 per cento l’anno fino al decimo."
+          },
+          {
+            "type": "p",
+            "text": "Per gli impianti fino a 1 MW il prezzo di aggiudicazione è quello definito da ARERA, ai sensi dell’articolo 4 del decreto. La [pagina prezzi del GSE](https://www.gse.it/servizi-per-te/fonti-rinnovabili/fer-x-definitivo/prezzi-di-aggiudicazione), consultata per questo articolo, continua a rinviare a quella delibera e non riporta un valore. I prezzi della tabella GSE — 80, 95 e 65 euro/MWh per il fotovoltaico — sono i valori di base dell’Allegato 1 prima dell’aggiornamento di bando. Non sono la tariffa dell’accesso diretto. Usare 77 euro/MWh, valore del transitorio fissato dalla deliberazione ARERA 339/2025/R/efr, come se fosse già il prezzo del definitivo, sarebbe un errore. Quel valore appartiene al decreto del 30 dicembre 2024."
+          },
+          {
+            "type": "p",
+            "text": "ARERA è intervenuta sul FER-X definitivo, ma su un altro oggetto. La deliberazione 460/2026/R/eel del 1° dicembre 2026 detta disposizioni sul dispacciamento in attuazione del decreto. Non è la delibera che fissa i prezzi di accesso diretto. Finché quella delibera non è pubblicata, un business plan che chiude il rendimento di una copertura sotto 1 MW con una tariffa FER-X definitiva sta usando un numero non ufficiale."
+          },
+          {
+            "type": "p",
+            "text": "Il prezzo si aggiorna. Fino all’entrata in esercizio l’indicizzazione è piena, sull’indice dei prezzi al consumo. Durante il contratto l’aggiornamento è parziale e segue la quota di costi di esercizio e manutenzione: le regole indicano il 20 per cento per il fotovoltaico ordinario. Il prezzo può anche ridursi. Le regole operative, richiamando il decreto, ammettono il cumulo solo con alcune misure: contributi in conto capitale non superiori al 40 per cento dell’investimento, e solo per impianti di nuova costruzione; crediti d’imposta o detassazione del reddito d’impresa per investimenti in macchinari; fondi di garanzia e di rotazione. Il limite resta il 40 per cento dei costi di investimento. Un contributo in conto capitale pari a quel tetto riduce il prezzo fino al 35 per cento. Altre misure di sostegno alla realizzazione dell’impianto non sono cumulabili."
+          },
+          {
+            "type": "p",
+            "text": "Nel costo di investimento rientrano, secondo l’elenco esemplificativo delle regole, componenti, opere strutturali dell’impianto, cantiere, progettazione, direzione lavori, sicurezza, connessione e opere accessorie necessarie al funzionamento. Non vi rientrano, tra l’altro, il diritto di superficie, l’acquisto del terreno o della struttura, l’accatastamento e i costi di istruttoria GSE. Per un impianto in copertura, il canone pagato al proprietario dell’edificio non gonfia la base su cui si misura il cumulo. La bonifica e il rifacimento della copertura vanno letti voce per voce, sulla documentazione contabile, perché solo le opere strettamente riconducibili all’impianto entrano nel conto."
+          },
+          {
+            "type": "p",
+            "text": "Resta un divieto utile a chi compra o vende società di progetto. Prima dell’entrata in esercizio e della stipula del contratto con il GSE non si può trasferire a terzi l’iscrizione alla gara né l’impianto. Si può invece cedere il capitale della società intestataria, che conserva titolarità e iscrizione. Per un EPC che costruisce per un veicolo dedicato, il momento del trasferimento dell’impianto va allineato a quella soglia, non alla sola fine lavori."
+          }
+        ]
+      },
+      {
+        "id": "conclusione",
+        "h2": "Conclusione",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La prima asta del FER-X definitivo si è chiusa il 17 dicembre 2026 alle ore 12. Al 19 dicembre le graduatorie non sono pubblicate, e i bandi danno al GSE dieci giorni lavorativi per farlo. Per gli edifici industriali, commerciali e terziari la domanda utile non è chi abbia vinto una gara i cui esiti non sono ancora noti. È quale percorso corrisponda alla potenza reale dell’intervento."
+          },
+          {
+            "type": "p",
+            "text": "Fino a 1 MW cumulato la strada è l’accesso diretto, con lavori avviati dopo il 7 agosto 2026, esercizio entro il 2030 e prezzo ancora da leggere nella delibera ARERA. Oltre 1 MW la strada è la gara: qualifica entro il 7 gennaio 2027 se si vuole arrivare in tempo alla procedura di marzo, manifestazione di interesse tra fine gennaio e inizio febbraio, contratto EPC scritto in modo da non anticipare l’avvio dei lavori. L’accumulo è sempre installabile; nella gara NZIA, se rispetta le soglie di potenza e capacità, può correggere la graduatoria del 5 per cento. In tutti i casi il prezzo FER-X remunera l’energia immessa in rete. Il progetto si giudica su copertura, potenza cumulata, obbligo edilizio, profilo di carico e documenti, non su una tariffa presa in prestito dal regime transitorio."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le graduatorie della prima asta FER-X definitivo sono già state pubblicate?",
+        "a": "No. I bandi del 2 dicembre 2026 impegnano il GSE a pubblicare le graduatorie entro dieci giorni lavorativi dalla chiusura delle offerte, avvenuta alle 12 del 17 dicembre. Al 19 dicembre 2026 la pagina graduatorie del GSE riporta ancora le procedure del FER-X transitorio. Fino alla pubblicazione ufficiale non è possibile indicare ammessi, esclusi o prezzi di aggiudicazione."
+      },
+      {
+        "q": "Un impianto fotovoltaico in copertura sotto 1 MW deve partecipare all’asta?",
+        "a": "No, se la potenza nominale cumulata dell’intervento resta entro 1 MW. In quel caso l’accesso è diretto, dopo l’entrata in esercizio, nel limite di 10 GW, con lavori avviati dopo il 7 agosto 2026 ed esercizio entro il 31 dicembre 2030. Se più impianti sullo stesso edificio, su lastrici contigui o riconducibili allo stesso soggetto superano insieme 1 MW, servono le procedure competitive."
+      },
+      {
+        "q": "Il FER-X paga anche l’energia autoconsumata nell’edificio?",
+        "a": "No. Le regole operative calcolano l’energia incentivabile sull’energia prodotta netta e immessa in rete, con gli eventuali fattori di riduzione legati alla quota di potenza ammessa. L’autoconsumo può ridurre la bolletta, ma non è la base del prezzo di aggiudicazione. Su un capannone con carico diurno elevato, la quota incentivabile può essere molto inferiore alla produzione totale."
+      },
+      {
+        "q": "Qual è oggi il prezzo FER-X per un impianto in accesso diretto?",
+        "a": "Il GSE indica che il prezzo per gli impianti fino a 1 MW è definito da una delibera ARERA. Al 19 dicembre 2026 la pagina prezzi del GSE non pubblica un valore per il FER-X definitivo. I prezzi di esercizio dei bandi di dicembre riguardano le procedure competitive oltre 1 MW. Il valore di 77 euro/MWh appartiene al regime transitorio e non va usato come tariffa del decreto a regime."
+      },
+      {
+        "q": "Quando scade la qualifica per la gara FER-X di marzo 2027?",
+        "a": "Il GSE ha comunicato che la seconda procedura competitiva è prevista per marzo 2027 e che, per ricevere in tempo l’esito, la richiesta di qualifica preliminare va inviata entro il 7 gennaio 2027. L’invio è possibile solo dopo l’incasso degli oneri di istruttoria. Le manifestazioni di interesse sono attese indicativamente tra fine gennaio e inizio febbraio; le date definitive saranno nel bando."
+      },
+      {
+        "q": "L’accumulo è obbligatorio per accedere al FER-X su un edificio?",
+        "a": "No. Le regole consentono di installare un accumulo conforme alla disciplina di settore, ma non lo impongono per l’accesso diretto né per la gara fotovoltaica ordinaria. Nella procedura NZIA, il criterio di flessibilità temporale richiede un accumulo di potenza almeno pari al 25 per cento della potenza dell’intervento e, per il fotovoltaico, una capacità di almeno 4 kWh per ogni kW. Quel criterio, se riconosciuto, applica un correttivo del 5 per cento in graduatoria."
+      }
+    ],
+    "related": [
+      "incentivi-fotovoltaico-2026",
+      "pannelli-solari-fotovoltaico-guida-completa",
+      "pannelli-solari-costi-prezzi",
+      "direttiva-case-green-cosa-cambia"
+    ],
+    "tags": [
+      "FER-X definitivo",
+      "fotovoltaico",
+      "accumulo",
+      "GSE",
+      "edifici industriali",
+      "NZIA",
+      "accesso diretto"
+    ]
+  }
+]

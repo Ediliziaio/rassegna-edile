@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.rassegnaedile.it/</loc>
-    <lastmod>2026-12-19T08:40:00+01:00</lastmod>
+    <lastmod>2026-12-19T18:20:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/costi/</loc>
-    <lastmod>2026-12-18T07:00:00+01:00</lastmod>
+    <lastmod>2026-12-19T15:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/incentivi-bonus/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19T18:20:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -60,6 +60,28 @@
     <lastmod>2026-12-11T19:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/incentivi-bonus/fer-x-definitivo-fotovoltaico-accumulo-edifici-2027/</loc>
+    <lastmod>2026-12-19T18:20:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/fer-x-definitivo-fotovoltaico-accumulo-edifici-2027.webp</image:loc>
+      <image:title>FER-X dopo l’asta del 17 dicembre: fotovoltaico e accumulo su capannoni e terziario</image:title>
+      <image:caption>Copertina editoriale di Rassegna Edile sul FER-X definitivo dopo l’asta del 17 dicembre 2026: capannone con moduli fotovoltaici e sistema di accumulo.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/costi/costo-protezione-pavimenti-rotolo-metri-utili/</loc>
+    <lastmod>2026-12-19T15:00:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/costo-protezione-pavimenti-rotolo-metri-utili.webp</image:loc>
+      <image:title>Quanto costa proteggere il pavimento? Dal rotolo ai metri utili</image:title>
+      <image:caption>Rotolo di feltro protettivo srotolato sul pavimento, con un ritaglio accanto alla soglia. Immagine illustrativa generata con IA.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/tecnologie-innovazione/difesa-demanio-bim-sismica-efficienza-energetica/</loc>
