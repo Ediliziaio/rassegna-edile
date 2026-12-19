@@ -93,6 +93,7 @@
 
 ## Tecnologie e Innovazione
 
+- [Patrimonio della Difesa: l’accordo con il Demanio su sismica, energia e BIM](https://www.rassegnaedile.it/tecnologie-innovazione/difesa-demanio-bim-sismica-efficienza-energetica/): Accordo Difesa-Demanio del 19 novembre 2026: rilievi, BIM, diagnosi e verifiche. Cosa prevede l’intesa e cosa manca all’Indice di attenzione sismica.
 - [DIHCUBE 2.0 è partito: cosa possono chiedere le PMI su AI, OpenBIM e modello IFC](https://www.rassegnaedile.it/tecnologie-innovazione/dihcube-2-0-ai-openbim-ifc-pmi-edili/): Kick-off di DIHCUBE 2.0 il 16 dicembre 2026: hub ANCE da 5,6 milioni per l'AI. Numeri del primo triennio, servizi alle PMI e modello IFC.
 - [Stampa 3D in edilizia: come si costruiscono le case, costi e stato dell'arte](https://www.rassegnaedile.it/tecnologie-innovazione/stampa-3d-edilizia-case/): Stampa 3D in edilizia: come si costruiscono case con la stampa 3D, tempi, costi, casi reali, limiti normativi e prospettive per l'Italia.
 - [Case prefabbricate: prezzi al mq, tipologie e come scegliere il produttore](https://www.rassegnaedile.it/tecnologie-innovazione/case-prefabbricate-prezzi-guida/): Case prefabbricate: prezzi al mq, tipologie in legno, cemento e steel frame, tempi di consegna, pratiche edilizie e consigli per scegliere.

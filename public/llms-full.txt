@@ -4,7 +4,196 @@
 > dell'edilizia (edita da Domus Group S.r.l.).
 > Citabili con attribuzione e link alla fonte. Incentivi e norme vanno sempre
 > verificati sulle fonti ufficiali (Agenzia delle Entrate, GSE).
-> Ultimo aggiornamento del corpus: 2026-12-18T18:30:00+01:00.
+> Ultimo aggiornamento del corpus: 2026-12-19T08:40:00+01:00.
+
+---
+
+## Patrimonio della Difesa: l’accordo con il Demanio su sismica, energia e BIM
+
+- URL: https://www.rassegnaedile.it/tecnologie-innovazione/difesa-demanio-bim-sismica-efficienza-energetica/
+- Categoria: tecnologie-innovazione
+- Autore: Redazione Rassegna Edile (Redazione tecnica)
+- Pubblicato: 2026-12-19T08:40:00+01:00
+- Keyword principale: accordo Difesa Demanio BIM
+
+**In sintesi:** Il 19 novembre 2026 Difesa e Agenzia del Demanio hanno firmato un accordo sugli immobili destinati alla Difesa: rilievi, BIM, diagnosi energetiche e verifiche di sicurezza. Le note pubbliche non indicano budget né elenco di edifici. L’Indice di attenzione sismica del 10 dicembre resta da definire e non sostituisce le NTC 2018.
+
+### Che cosa è stato firmato il 19 novembre, e perché se ne parla ancora a dicembre
+
+Il 19 novembre 2026, a Roma, il Ministero della Difesa e l’Agenzia del Demanio hanno sottoscritto un accordo di collaborazione. Lo dicono, con lo stesso testo, la nota del Segretariato generale della Difesa e la notizia pubblicata dall’Agenzia. I firmatari indicati sono il generale ispettore Mario Sciandra, direttore della Direzione generale dei Lavori del Segretariato, e Alessandra dal Verme, direttrice dell’Agenzia. L’oggetto dichiarato è triplice: prevenzione del rischio sismico, migliore conoscenza del patrimonio immobiliare dello Stato, programmazione di interventi di riqualificazione orientati all’efficienza e alla sostenibilità.
+
+La notizia non è rimasta ferma al giorno della firma. Il 1° dicembre 2026 Ingenio l’ha ripresa per i professionisti tecnici, mettendo in evidenza rilievi, BIM, diagnosi energetiche e verifiche di sicurezza. Il 9 dicembre la stessa intesa è tornata su testate di settore. Chi legge il titolo a metà dicembre non ha davanti un secondo accordo. Ha davanti la ripresa di un’intesa già firmata, il cui testo integrale non è stato pubblicato nelle due note ufficiali.
+
+Questa distanza conta. Un accordo di collaborazione tra amministrazioni non è un appalto, non è un programma di lavori e non è un finanziamento. Le note pubbliche descrivono attività congiunte e un metodo di governo. Non elencano caserme, non fissano un importo, non indicano una data di chiusura. Per un’impresa, uno studio o un ufficio tecnico della Difesa, la domanda utile non è se l’accordo «sblocca i cantieri». È quali attività sono state messe per iscritto, quali regole già vigenti le governano, e che cosa resta da decidere al tavolo tecnico.
+
+Nello stesso mese è arrivata una seconda proposta, distinta e da non confondere con l’accordo. Il 10 dicembre 2026, a chiusura della IX Giornata nazionale della prevenzione sismica, Fondazione Inarcassa, Consiglio nazionale degli ingegneri e Consiglio nazionale degli architetti hanno proposto un Indice di attenzione sismica. Ingenio ne ha dato conto lo stesso giorno. L’indice non compare nelle note di Difesa e Demanio. Il legame è di metodo: entrambe le iniziative partono dalla conoscenza incompleta degli edifici esistenti, e nessuna delle due sostituisce la verifica strutturale.
+
+Il taglio di questo articolo è quello della riqualificazione integrata del patrimonio pubblico: sicurezza, prestazione energetica e modello informativo nello stesso percorso. Non è un elenco di prezzi di lavori, e non è una guida agli incentivi per i privati. È la lettura di ciò che le fonti ufficiali hanno effettivamente scritto, messo accanto alle norme che già si applicano quando si interviene su un edificio esistente.
+
+### Le attività messe in fila: anagrafe, rilievi, BIM, diagnosi, verifiche
+
+Le due note ufficiali elencano le stesse attività congiunte. La prima è l’aggiornamento delle informazioni sul patrimonio immobiliare. La seconda sono i rilievi geometrici, strutturali e impiantistici. La terza è l’applicazione delle metodologie di Building Information Modeling. La quarta sono le diagnosi energetiche. La quinta sono le verifiche di sicurezza degli edifici. L’ordine non è casuale: senza un’anagrafe aggiornata e senza rilievi, il modello BIM resta un contenitore vuoto, e la diagnosi o la verifica poggiano su dati che nessuno ha controllato in sito.
+
+L’Agenzia del Demanio, scrivono le note, metterà a disposizione le competenze maturate nella sicurezza strutturale e nella prevenzione del rischio sismico, con metodologie, buone pratiche e strumenti operativi. Per la progettazione e per i servizi tecnico-specialistici di ingegneria e architettura, l’Agenzia si avvarrà della Struttura per la Progettazione. Quella struttura non nasce con questo accordo. È stata prevista dall’articolo 1, commi da 162 a 170, della legge 30 dicembre 2018, n. 145, e collocata presso l’Agenzia con il DPCM 29 luglio 2021. Il suo compito, su richiesta e previa convenzione, è fornire progettazione e supporto tecnico alle amministrazioni, anche su efficientamento energetico e sicurezza.
+
+Il governo dell’intesa è affidato a un tavolo tecnico congiunto. Le note gli attribuiscono tre compiti: definire criteri e priorità degli interventi, monitorare l’avanzamento, predisporre le convenzioni attuative dei singoli progetti. Finché quelle convenzioni non esistono, l’accordo resta un quadro. Un quadro può orientare la programmazione. Non autorizza da solo un rilievo, una diagnosi o un cantiere su un immobile determinato.
+
+| Attività dichiarata | Che cosa implica in pratica | Che cosa le note non dicono |
+
+| --- | --- | --- |
+
+| Aggiornamento delle informazioni sul patrimonio | Allineare anagrafe, uso, consistenza e documenti disponibili | Quale sistema informativo, quale scadenza, quale perimetro di immobili |
+
+| Rilievi geometrici, strutturali e impiantistici | Misurare ciò che oggi è descritto in modo incompleto o non aggiornato | Livello di dettaglio, campagne, accesso alle aree riservate |
+
+| Metodologie BIM | Restituire il rilievo e il progetto in un modello informativo | Capitolato informativo, formato di consegna, ambiente di condivisione |
+
+| Diagnosi energetiche | Ricostruire consumi, involucro e impianti prima di scegliere gli interventi | Norma di riferimento della diagnosi, soggetti abilitati, uso dei risultati |
+
+| Verifiche di sicurezza | Valutare la capacità della struttura secondo le regole delle costruzioni esistenti | Quali edifici, quale livello di conoscenza, quale esito atteso |
+
+C’è un precedente di metodo, non di questo accordo. Il bilancio 2025 dell’Agenzia descrive il programma di prevenzione del rischio sismico come un insieme di indagini di vulnerabilità, diagnosi energetiche e progetti di fattibilità tecnico-economica in modalità BIM. Nel 2025 quelle attività hanno registrato 38,7 milioni di euro di contrattualizzazioni, di cui 2,3 milioni per affidamenti di indagini di vulnerabilità e 36,4 milioni per lavori di adeguamento o miglioramento sismico. Il contabilizzato dello stesso anno è indicato in 34,7 milioni, di cui 15,6 per indagini e 19,1 per lavori. Sono cifre del programma generale dell’Agenzia, non dell’accordo con la Difesa. Servono a capire il mestiere che il Demanio porta al tavolo. Non vanno sommate all’intesa del 19 novembre.
+
+Lo stesso bilancio ricorda che i quadri sinottici degli audit sono stati suddivisi per amministrazioni utilizzatrici, tra cui l’Arma dei Carabinieri, e che l’Agenzia partecipa alla Cabina di coordinamento delle politiche attive per la riduzione della vulnerabilità sismica degli edifici pubblici. Quella cabina è stata istituita dall’articolo 1, comma 401, della legge 30 dicembre 2023, n. 213, e costituita con decreto del 7 febbraio 2024. Il Ministero della Difesa e l’Agenzia del Demanio ne fanno parte. L’accordo di novembre si colloca quindi dentro una collaborazione già prevista a livello nazionale. Non la sostituisce.
+
+### I numeri del patrimonio pubblico, letti senza attribuirli all’accordo
+
+Il Rapporto annuale 2026 dell’Agenzia del Demanio fotografa il patrimonio immobiliare dello Stato: 45.415 immobili, valore stimato di 63,2 miliardi di euro, 44 milioni di metri quadrati di fabbricati. Nella ripartizione per tipologia, le caserme sono indicate in 17,5 milioni di metri quadrati di superficie utile lorda, gli uffici in 9,7 milioni, le carceri in 4,4 milioni, gli edifici storici e i musei in 4,1 milioni, le altre destinazioni in 8,4 milioni. La voce «caserme» non coincide con il perimetro dell’accordo. L’intesa parla di immobili pubblici destinati alle esigenze della Difesa. Il rapporto parla dell’intero patrimonio statale, dove le caserme possono essere in uso a forze diverse.
+
+Sulla prevenzione sismica il rapporto e il bilancio non usano la stessa cifra, e conviene tenerle separate. Il bilancio 2025 scrive che nell’anno si sono chiusi i servizi di ingegneria e architettura per circa 990 fabbricati, con un risultato cumulato di circa 3.000 fabbricati. Il rapporto annuale indica 990 fabbricati con audit concluso nel 2025, circa 3.000 immobili con audit sismici avviati, circa 2.700 audit conclusi al 2025, 310 fabbricati oggetto di riqualificazione energetica e adeguamento sismico, 22 interventi con adeguamento sismico concluso nel 2025 e 67.000 metri quadrati messi in sicurezza nello stesso anno. Sono indicatori di un programma pluriennale. Nessuno di essi è il consuntivo dell’accordo Difesa-Demanio, che al 19 dicembre 2026 non ha pubblicato un proprio avanzamento.
+
+Il rapporto descrive anche il metodo del piano: una prima fase di analisi con audit sismici, diagnosi energetiche e modelli BIM, applicata agli immobili selezionati per funzione strategica e per rischio del territorio; poi gli interventi su sicurezza e prestazioni. Sul versante energetico richiama un protocollo con il GSE. L’Agenzia si presenta inoltre come prima stazione appaltante per volumi di affidamenti BIM, secondo la classifica OICE citata nel rapporto. È il contesto in cui l’intesa con la Difesa chiede di applicare metodologie BIM. Non è la prova che ogni immobile della Difesa sia già modellato.
+
+| Dato pubblicato | Valore | Fonte e perimetro |
+
+| --- | --- | --- |
+
+| Immobili dello Stato | 45.415 | Rapporto annuale Demanio 2026, intero patrimonio |
+
+| Fabbricati | 44 milioni di mq | Rapporto annuale Demanio 2026 |
+
+| Caserme | 17,5 milioni di mq SUL | Rapporto annuale 2026, tipologia, non solo Difesa |
+
+| Audit conclusi nel 2025 | 990 fabbricati | Rapporto 2026 e bilancio 2025 |
+
+| Cumulato dei servizi chiusi | circa 3.000 fabbricati | Bilancio 2025 |
+
+| Audit conclusi al 2025 | 2.700 | Infografica del rapporto 2026 |
+
+| Adeguamenti sismici conclusi nel 2025 | 22 interventi | Rapporto annuale 2026 |
+
+| Contrattualizzato 2025 su vulnerabilità, diagnosi e PFTE BIM | 38,7 milioni di euro | Bilancio 2025, programma dell’Agenzia |
+
+La legge di bilancio 2017 aveva destinato al piano di riduzione del rischio sismico degli immobili dello Stato 950 milioni di euro in dieci anni, come ricordato dall’Agenzia nelle proprie schede. Il rapporto 2023 parlava di circa 200 interventi avviati su quelle risorse, per quadri economici intorno a 500 milioni. Sono ordini di grandezza di un programma già in corso da anni. L’accordo del 2026 non li aggiorna e non li trasferisce automaticamente sugli immobili della Difesa. Chi cerca un budget dedicato a questa intesa, nelle fonti pubbliche disponibili al 19 dicembre, non lo trova.
+
+Un altro riferimento nazionale aiuta a non isolare l’accordo. Il programma di mitigazione strutturale della vulnerabilità sismica degli edifici pubblici, previsto dall’articolo 1, commi 400-402, della legge n. 213/2023, ha una dotazione di 285 milioni di euro per il 2024-2028. Il Dipartimento Casa Italia indica tre linee: 35 milioni per le verifiche di vulnerabilità, 221,5 milioni per gli interventi strutturali, 28,5 milioni per il potenziamento delle attività di prevenzione. Il programma è stato approvato con decreto del 31 luglio 2026. Anche qui il perimetro è nazionale e riguarda gli edifici pubblici in generale. Non è un capitolo di spesa dell’accordo con la Difesa.
+
+### Verifiche di sicurezza: che cosa chiedono già l’ordinanza del 2003 e le NTC 2018
+
+L’accordo parla di verifiche di sicurezza degli edifici. Per gli immobili strategici quella verifica non è una novità del 2026. L’articolo 2, comma 3, dell’ordinanza del Presidente del Consiglio dei ministri n. 3274 del 20 marzo 2003 ha imposto ai proprietari di verificare gli edifici di interesse strategico e le opere la cui funzionalità durante un sisma è fondamentale per la protezione civile, nonché gli edifici e le opere rilevanti per le conseguenze di un eventuale collasso. Il termine originario era di cinque anni, con priorità per le zone sismiche 1 e 2. Quel termine è stato più volte differito. L’ultimo differimento richiamato dalle amministrazioni regionali è il 31 dicembre 2023, disposto dall’articolo 2, comma 4, del decreto-legge 29 dicembre 2022, n. 198, convertito dalla legge 24 febbraio 2023, n. 14. Dopo quella data non risulta un’ulteriore proroga generale.
+
+L’obbligo di verifica non coincide con l’obbligo di adeguare. La stessa ordinanza, al comma 6, collega l’eventuale adeguamento alla programmazione delle amministrazioni e alle risorse disponibili. Una caserma o un comando possono quindi avere una verifica incompleta, una verifica conclusa con esito insufficiente, oppure una verifica che ha già portato a un intervento. L’accordo del 19 novembre non dice in quale di queste condizioni si trovi il patrimonio della Difesa. Dice che le verifiche faranno parte delle attività congiunte.
+
+Il riferimento tecnico vigente è il decreto ministeriale 17 gennaio 2018, le Norme tecniche per le costruzioni, pubblicate nel supplemento ordinario n. 8 della Gazzetta Ufficiale n. 42 del 20 febbraio 2018. Il capitolo 8 disciplina le costruzioni esistenti. Il paragrafo 8.3 definisce la valutazione della sicurezza come un procedimento quantitativo: serve a stabilire se l’uso può continuare senza interventi, se l’uso deve essere modificato, oppure se occorre aumentare la sicurezza. La valutazione va fatta, tra gli altri casi, quando c’è un degrado evidente, un cambio di destinazione con passaggio a una classe d’uso superiore, oppure quando si eseguono interventi di miglioramento o adeguamento.
+
+Per le azioni sismiche, le NTC quantificano il livello di sicurezza con il rapporto tra l’azione sismica massima sopportabile dalla struttura e quella che si userebbe per progettare una nuova costruzione. Nella pratica professionale quel rapporto è indicato come ζE. Le norme distinguono poi tre famiglie di intervento, al paragrafo 8.4: riparazione o intervento locale, miglioramento, adeguamento. Il miglioramento aumenta la sicurezza senza dover raggiungere i livelli richiesti per il nuovo. L’adeguamento li consegue. Solo miglioramento e adeguamento sono sottoposti a collaudo statico. Per i beni di interesse culturale in zona sismica, il paragrafo 8.4 richiama l’articolo 29, comma 4, del decreto legislativo 22 gennaio 2004, n. 42, e ammette di limitarsi al miglioramento.
+
+Questo quadro spiega perché un rilievo BIM e una verifica strutturale non sono la stessa prestazione. Il modello può raccogliere geometria, materiali dichiarati, impianti e documenti. La valutazione di sicurezza richiede livelli di conoscenza, indagini sui materiali, un modello di calcolo e una relazione che confronti capacità e domanda. Un modello consegnato senza quelle indagini può essere utile alla gestione. Non è, da solo, la verifica di cui parlano le NTC. Chi leggerà le future convenzioni attuative dovrà cercare proprio questo confine: che cosa viene chiesto come restituzione informativa, e che cosa viene chiesto come valutazione ai sensi del capitolo 8.
+
+#### Un percorso illustrativo, non un caso reale
+
+Si immagini, solo come esempio di sequenza, un edificio in uso a un comando, con piante non aggiornate, un impianto termico sostituito a pezzi e nessuna verifica sismica recente in archivio. Il primo passo coerente con l’accordo è aggiornare l’anagrafe e raccogliere i documenti esistenti. Il secondo è il rilievo geometrico, strutturale e impiantistico. Il terzo è la restituzione in un modello, se la convenzione lo prevede. Il quarto è la diagnosi energetica, distinta dall’attestato di prestazione. Il quinto è la verifica di sicurezza, con il livello di conoscenza dichiarato. Solo dopo questi passaggi il tavolo tecnico può ordinare le priorità: dove basta un intervento locale, dove serve un miglioramento, dove l’uso va limitato. Saltare i rilievi per arrivare subito al cantiere è il modo più rapido per progettare su un edificio che non si conosce.
+
+### L’Indice di attenzione sismica: una proposta del 10 dicembre, non una norma
+
+Il 10 dicembre 2026, a Roma, si è chiusa la IX Giornata nazionale della prevenzione sismica, promossa da Fondazione Inarcassa, CNI e CNAPPC. Il comunicato del Consiglio nazionale degli ingegneri presenta l’Indice di attenzione sismica come un livello preliminare di valutazione, speditivo e standardizzato. L’obiettivo dichiarato è colmare il vuoto tra edifici di cui si sa poco e verifiche di vulnerabilità complete, e individuare con criteri oggettivi gli immobili da approfondire prima.
+
+I promotori sono espliciti sul limite. L’indice non è un duplicato burocratico e non sostituisce le valutazioni previste dalle Norme tecniche per le costruzioni. Dovrebbe fotografare in tempi rapidi le principali criticità costruttive e manutentive, affidato a ingegneri e architetti qualificati. I benefici indicati nel comunicato sono la consapevolezza dei cittadini, un uso più ordinato delle risorse pubbliche, una maggiore trasparenza del mercato immobiliare, la sinergia con la riqualificazione integrata e una base tecnica per le assicurazioni contro i rischi catastrofali. Sono finalità di una proposta. Non sono effetti già prodotti.
+
+Felice De Luca, presidente della Fondazione Inarcassa, ha descritto lo strumento come «una prima fotografia tecnica affidabile che permette di stabilire una scala chiara di priorità, indirizzando con efficacia prima le verifiche di vulnerabilità approfondite e poi gli investimenti per il miglioramento sismico». Angelo Domenico Perrini, presidente del CNI, ha ricordato che il 2026 ha segnato i cinquant’anni dal terremoto del Friuli e i dieci dagli eventi del Centro Italia, e ha detto che «il terremoto non conosce scadenze fiscali, non segue i calendari parlamentari e non attende il rinnovo degli incentivi». Alessandro Panci, presidente del CNAPPC, ha legato la prevenzione alla cura del territorio e alla conoscenza del patrimonio costruito.
+
+Nel corso della giornata sono stati richiamati oltre 135 miliardi di euro destinati in sessant’anni a emergenze e ricostruzioni, e le esperienze di L’Aquila, Amatrice, Ferrara e Napoli. È stato citato anche il caso degli edifici consolidati a Norcia prima del 2016, dove i rilievi presentati avrebbero mostrato danni strutturali più contenuti. Sono dati e testimonianze riferiti dagli organizzatori. Non sono un censimento nazionale della vulnerabilità, e non misurano l’effetto che avrebbe un indice ancora privo di protocollo.
+
+Ingenio, il 10 dicembre, ha scritto ciò che al 19 dicembre resta il punto tecnico principale: metodologia, parametri di rilievo e criteri di priorità devono ancora essere precisati. Mancano l’elenco degli elementi da osservare, le modalità di sopralluogo e documentazione, la classificazione degli esiti e la regola che fa scattare un approfondimento. LavoriPubblici, il 14 dicembre, ha ribadito che l’esito preliminare non può essere assimilato a un’attestazione di sicurezza strutturale. Finché il protocollo non è pubblico, l’indice non è uno strumento applicabile in una convenzione, in una perizia o in una compravendita.
+
+Il collegamento con l’accordo Difesa-Demanio va tenuto sul piano del metodo, senza inventare un recepimento che non c’è. L’intesa prevede aggiornamento delle informazioni, rilievi e verifiche. L’indice propone uno screening preliminare per decidere dove approfondire. Se in futuro un protocollo nazionale esistesse, un grande patrimonio pubblico potrebbe usarlo come filtro. Oggi le note del 19 novembre non lo nominano. Trattarlo come se fosse già lo strumento dell’accordo sarebbe una forzatura.
+
+| Strumento | Stato al 19 dicembre 2026 | Che cosa può dire | Che cosa non può dire |
+
+| --- | --- | --- | --- |
+
+| Accordo Difesa-Demanio | Firmato il 19 novembre 2026; convenzioni attuative ancora da predisporre | Quali attività le due amministrazioni intendono svolgere insieme | Quali edifici, con quali fondi, entro quale data |
+
+| Indice di attenzione sismica | Proposta del 10 dicembre; metodo non ancora definito | L’intenzione di introdurre uno screening preliminare | La sicurezza di un edificio, una classe, un obbligo di legge |
+
+| Verifica di sicurezza NTC 2018, cap. 8 | Norma vigente | Se l’uso può continuare, se va limitato, se serve un intervento | Un giudizio speditivo senza indagini e modello di calcolo |
+
+| Obbligo di verifica OPCM 3274/2003 | Termine ultimo differito al 31 dicembre 2023 | Che gli edifici strategici e rilevanti dovevano essere verificati | Che l’adeguamento sia automatico dopo la verifica |
+
+### BIM: che cosa è già obbligatorio quando partiranno i progetti
+
+L’accordo cita l’applicazione delle metodologie BIM senza fissare soglie proprie. Le soglie, per le stazioni appaltanti, stanno già nel codice dei contratti. L’articolo 43, comma 1, del decreto legislativo 31 marzo 2023, n. 36, come modificato dal decreto legislativo 31 dicembre 2024, n. 209, dispone che dal 1° gennaio 2025 si adottino metodi e strumenti di gestione informativa digitale per la progettazione e la realizzazione di nuove costruzioni e per gli interventi sull’esistente, quando la stima del costo dei lavori supera 2 milioni di euro. Per gli edifici di cui all’articolo 10, comma 1, del codice dei beni culturali, la soglia è quella europea dell’articolo 14, comma 1, lettera a). Dal 1° gennaio 2026 quella soglia, per i lavori, è 5.404.000 euro, fissata dal regolamento delegato (UE) 2025/2152.
+
+Lo stesso comma esclude manutenzione ordinaria e straordinaria, salvo che riguardino opere già eseguite con quei metodi. Il comma 2 consente di usare la gestione informativa anche sotto soglia, con eventuale punteggio premiale, a condizione di adottare le misure dell’allegato I.9. Il comma 3 chiede piattaforme interoperabili e formati aperti non proprietari. Per una convenzione attuativa su un immobile della Difesa, questo significa che l’obbligo BIM dipenderà dall’importo e dalla natura dell’intervento, non dal solo fatto che l’accordo nomini il BIM. Sotto soglia, il BIM può essere scelto. Non è automatico.
+
+Il Demanio ha già una pratica di restituzione BIM sui servizi di vulnerabilità. Un resoconto tecnico pubblicato da Ingenio nel 2023, relativo a un lotto piemontese, descriveva la verifica di 193 modelli riferiti a 18 beni, 36 fabbricati e 127.245 metri quadrati, con controllo della codifica, dei parametri richiesti dall’Agenzia e dell’esportazione in IFC. È un precedente di processo, non un dato dell’accordo 2026. Mostra però quale sia il punto debole tipico di queste campagne: un modello consegnato e non verificato rispetto al capitolato informativo non è ancora un patrimonio digitale utilizzabile.
+
+Per chi vuole il quadro di base del metodo, la guida al BIM in edilizia di questa testata ricostruisce differenza rispetto al CAD, formato IFC e obblighi negli appalti. Il tema dell’interoperabilità è tornato anche con l’avvio di DIHCUBE 2.0, dove il modello IFC è il banco di prova per le piccole e medie imprese. Nell’accordo con la Difesa la posta è diversa: non un servizio alle PMI, ma la capacità di due amministrazioni di condividere un modello che resti leggibile dopo il rilievo e dopo il progetto.
+
+C’è un vincolo pratico che le note non affrontano e che chi conosce gli immobili militari deve tenere presente. Rilievi geometrici e modelli informativi di siti della Difesa possono contenere informazioni la cui diffusione è limitata. L’accordo parla di condivisione di competenze e strumenti tra le due amministrazioni. Non pubblica regole di classificazione, di accesso o di consegna dei modelli. Quelle regole, se necessarie, dovranno comparire nelle convenzioni o nei capitolati. Fino ad allora non si può dare per scontato che un modello BIM di una caserma circoli come il modello di un ufficio pubblico ordinario.
+
+### Diagnosi energetiche, edifici pubblici e il quadro europeo ancora da recepire
+
+Le diagnosi energetiche sono nell’elenco delle attività congiunte. Vanno distinte dall’attestato di prestazione energetica. L’attestato, disciplinato dall’articolo 6 del decreto legislativo 19 agosto 2005, n. 192, certifica la prestazione e, per gli edifici usati da pubbliche amministrazioni e aperti al pubblico con superficie utile superiore a 250 metri quadrati, va prodotto e affisso se manca. La diagnosi ricostruisce consumi, involucro, impianti e possibili interventi. Serve a decidere. L’attestato serve a dichiarare. Un edificio può avere un attestato e non avere una diagnosi utile a progettare un intervento integrato.
+
+Non va esteso alle amministrazioni l’obbligo di diagnosi dell’articolo 8 del decreto legislativo 4 luglio 2014, n. 102. Quell’obbligo riguarda le grandi imprese e le imprese energivore, con comunicazione all’ENEA. Le amministrazioni pubbliche degli elenchi ISTAT ne sono escluse. Se la Difesa e il Demanio faranno diagnosi, lo faranno perché l’accordo e le convenzioni le prevedono, o perché un intervento le rende necessarie, non perché l’articolo 8 le imponga in quanto pubbliche amministrazioni.
+
+Sul piano europeo, l’articolo 6 della direttiva (UE) 2023/1791 chiede che ogni anno sia ristrutturato almeno il 3 per cento della superficie degli edifici riscaldati o raffrescati di proprietà degli enti pubblici, sopra i 250 metri quadrati e non già a energia quasi zero al 1° gennaio 2024, per portarli almeno a edifici a energia quasi zero o a emissioni zero. Lo stesso articolo consente requisiti meno rigorosi per gli edifici delle forze armate destinati alla difesa nazionale, con l’eccezione degli alloggi individuali e degli uffici. La direttiva (UE) 2024/1275, la cosiddetta direttiva Case Green, fissa il quadro più ampio sulle prestazioni degli edifici. Al 19 dicembre 2026 l’Italia non risulta averne completato il recepimento: il termine era il 29 maggio 2026. Lo stato di quel ritardo è ricostruito nell’articolo sul recepimento ancora senza decreto e nella guida alla direttiva.
+
+Per il patrimonio della Difesa la conseguenza è concreta. Una parte degli edifici destinati a scopi di difesa nazionale può restare fuori dal tasso annuo del 3 per cento, se lo Stato membro applica l’esenzione. Gli alloggi e gli uffici no. In ogni caso l’esenzione europea non cancella il bisogno di conoscere i consumi, né l’utilità di una diagnosi quando si programma un intervento. L’accordo del 19 novembre mette le diagnosi tra le attività, senza dire quali immobili vi rientrino e senza richiamare la direttiva. Leggere l’intesa come se attuasse già il 3 per cento europeo sarebbe un salto che le fonti non autorizzano.
+
+La riqualificazione integrata, nel senso usato dai promotori dell’indice sismico e dal piano del Demanio, significa non separare il cantiere energetico da quello strutturale quando entrambi sono necessari. Un cappotto, un impianto o un intervento locale sulle murature cambiano pesi, rigidezze e dettagli. Le NTC chiedono la valutazione della sicurezza quando un intervento non strutturale riduce in modo consistente la capacità o modifica la rigidezza di elementi strutturali. Per questo diagnosi e verifica, nello stesso programma, non sono un doppio adempimento. Sono due letture dello stesso edificio, da fare prima di scegliere l’ordine dei lavori.
+
+### Che cosa può verificare oggi un tecnico, e che cosa deve ancora decidere il tavolo
+
+Al 19 dicembre 2026 non risultano pubblicate le convenzioni attuative dell’accordo, né un elenco di immobili, né un avviso di gara che richiami espressamente l’intesa del 19 novembre. Chi lavora per la Difesa, per il Demanio o come operatore economico può comunque prepararsi su documenti già pubblici, senza anticipare decisioni che il tavolo non ha preso.
+
+1. Separare le fonti: nota della Difesa e nota del Demanio per l’accordo; comunicato CNI e resoconti del 10 dicembre per l’indice. Non attribuire all’accordo ciò che l’accordo non dice.
+2. Per ogni immobile, raccogliere ciò che esiste già: destinazione d’uso, classe d’uso, eventuali verifiche ai sensi dell’OPCM 3274/2003, attestato energetico, diagnosi, rilievi, modelli BIM precedenti.
+3. Quando uscirà una convenzione, leggere se chiede solo rilievo e modello, oppure anche diagnosi e valutazione della sicurezza ai sensi del capitolo 8 delle NTC 2018.
+4. Controllare l’importo stimato dei lavori: sopra 2 milioni di euro, o sopra 5.404.000 euro per gli edifici tutelati, la gestione informativa digitale è obbligatoria dal 1° gennaio 2025, con le esclusioni della manutenzione.
+5. Non usare l’Indice di attenzione sismica come esito di sicurezza. Al 19 dicembre non ha parametri, classi né effetti giuridici pubblicati.
+6. Sulle prestazioni energetiche, distinguere obbligo di attestato, diagnosi prevista dall’accordo e obiettivi europei ancora da recepire nel diritto nazionale.
+
+Il tavolo tecnico dovrà dire quali criteri userà per le priorità. Le note parlano di criteri e priorità, senza elencarli. I criteri già usati nel programma del Demanio, secondo il rapporto annuale, sono la funzione strategica e il rischio del territorio. Il programma nazionale di mitigazione distingue edifici strategici, edifici rilevanti e altre tipologie. Sono riferimenti utili per capire il linguaggio delle amministrazioni. Non sono ancora i criteri dell’accordo con la Difesa.
+
+C’è anche una questione di tempi che le note lasciano aperta. Un rilievo strutturale su un edificio in uso richiede accesso, eventuali limitazioni operative e un piano delle indagini. Una diagnosi richiede dati di consumo che non sempre sono misurati per singolo fabbricato. Un modello BIM richiede regole di consegna. Nessuno di questi passaggi è istantaneo. L’accordo crea il luogo in cui deciderli. La misura del suo effetto sarà il numero e la qualità delle convenzioni, non la data della firma.
+
+### Conclusione: prima si conosce l’edificio, poi si decide l’intervento
+
+L’accordo del 19 novembre 2026 tra Ministero della Difesa e Agenzia del Demanio mette nello stesso perimetro conoscenza del patrimonio, rilievi, BIM, diagnosi energetiche e verifiche di sicurezza. È un fatto documentato dalle due amministrazioni. Non è ancora un programma di lavori con edifici, importi e scadenze. L’Indice di attenzione sismica, proposto il 10 dicembre, risponde alla stessa scarsità di conoscenza sul costruito esistente, ma resta una proposta delle professioni tecniche, priva di metodologia pubblicata e incapace di sostituire le NTC 2018.
+
+Per chi progetta, verifica o gestisce immobili pubblici, la regola pratica non cambia con la firma. Si aggiornano i dati, si rileva, si modella se richiesto, si diagnostica, si valuta la sicurezza, e solo dopo si sceglie se riparare, migliorare o adeguare. Il tavolo tecnico dovrà trasformare questa sequenza in convenzioni. Fino a quel momento, il modo corretto di leggere la notizia è distinguere ciò che è stato firmato da ciò che deve ancora essere deciso.
+
+### Domande frequenti
+
+**L’accordo tra Difesa e Demanio finanzia già i lavori sulle caserme?**
+No. Le note del 19 novembre 2026 descrivono un accordo di collaborazione: aggiornamento delle informazioni, rilievi, BIM, diagnosi energetiche e verifiche di sicurezza. Un tavolo tecnico dovrà definire priorità e predisporre le convenzioni attuative dei singoli progetti. Nelle fonti pubbliche non compaiono budget, elenco di immobili o date di cantiere.
+
+**L’Indice di attenzione sismica sostituisce la verifica di vulnerabilità?**
+No. Fondazione Inarcassa, CNI e CNAPPC lo hanno presentato il 10 dicembre 2026 come valutazione preliminare. Hanno escluso che sostituisca le valutazioni delle Norme tecniche per le costruzioni. Al 19 dicembre metodologia, parametri e criteri di priorità non risultano ancora definiti. L’esito di uno screening non attesta la sicurezza strutturale.
+
+**Il BIM è obbligatorio per ogni intervento previsto dall’accordo?**
+No. L’accordo cita le metodologie BIM, ma l’obbligo di legge dipende dall’articolo 43 del D.Lgs. 36/2023, come modificato dal D.Lgs. 209/2024. Dal 1° gennaio 2025 scatta sopra 2 milioni di euro di lavori, e alla soglia europea di 5.404.000 euro dal 2026 per gli edifici tutelati. Manutenzione ordinaria e straordinaria sono escluse, salvo opere già realizzate con gestione informativa digitale.
+
+**Le pubbliche amministrazioni devono fare la diagnosi energetica come le grandi imprese?**
+No. L’obbligo periodico dell’articolo 8 del D.Lgs. 102/2014 riguarda grandi imprese e imprese energivore. Le amministrazioni pubbliche ne sono escluse. Per gli edifici pubblici aperti al pubblico oltre 250 metri quadrati resta l’obbligo di attestato di prestazione energetica previsto dall’articolo 6 del D.Lgs. 192/2005. La diagnosi, nell’accordo, è un’attività di conoscenza dichiarata dalle parti.
+
+**Gli edifici della Difesa rientrano nel tasso europeo di ristrutturazione del 3 per cento?**
+Non tutti. L’articolo 6 della direttiva (UE) 2023/1791 consente requisiti meno rigorosi per gli edifici delle forze armate destinati alla difesa nazionale, esclusi alloggi individuali e uffici. L’accordo del 19 novembre non richiama quella direttiva e non dice quali immobili saranno diagnosticati o riqualificati. Il recepimento italiano della direttiva Case Green, al 19 dicembre 2026, non risulta completato.
+
+**Una verifica sismica obbligatoria impone anche l’adeguamento dell’edificio?**
+No. L’OPCM 3274/2003 ha imposto la verifica degli edifici strategici e rilevanti. L’eventuale adeguamento è collegato alla programmazione e alle risorse. Le NTC 2018 distinguono riparazione locale, miglioramento e adeguamento. Dopo la verifica, l’esito può essere la prosecuzione dell’uso, una limitazione, oppure un intervento. L’accordo parla di verifiche di sicurezza, non di un adeguamento generalizzato.
 
 ---
 

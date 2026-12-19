@@ -5,9 +5,18 @@
     <link>https://www.rassegnaedile.it/</link>
     <description>Mercato e prezzi dell'edilizia: prezzi dei materiali, listini e prezzari, mercato immobiliare e dati ISTAT e ANCE per imprese, tecnici e rivenditori.</description>
     <language>it-it</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:40:00 GMT</lastBuildDate>
     <atom:link href="https://www.rassegnaedile.it/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+    <item>
+      <title>Patrimonio della Difesa: l’accordo con il Demanio su sismica, energia e BIM</title>
+      <link>https://www.rassegnaedile.it/tecnologie-innovazione/difesa-demanio-bim-sismica-efficienza-energetica/</link>
+      <guid isPermaLink="true">https://www.rassegnaedile.it/tecnologie-innovazione/difesa-demanio-bim-sismica-efficienza-energetica/</guid>
+      <description>Accordo Difesa-Demanio del 19 novembre 2026: rilievi, BIM, diagnosi e verifiche. Cosa prevede l’intesa e cosa manca all’Indice di attenzione sismica.</description>
+      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
+      <category>tecnologie-innovazione</category>
+      <pubDate>Sat, 19 Dec 2026 07:40:00 GMT</pubDate>
+    </item>
     <item>
       <title>DIHCUBE 2.0 è partito: cosa possono chiedere le PMI su AI, OpenBIM e modello IFC</title>
       <link>https://www.rassegnaedile.it/tecnologie-innovazione/dihcube-2-0-ai-openbim-ifc-pmi-edili/</link>
@@ -178,15 +187,6 @@
       <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
       <category>costi</category>
       <pubDate>Tue, 17 Nov 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Consegna dei materiali in cantiere: costi, servizi e condizioni da chiarire</title>
-      <link>https://www.rassegnaedile.it/costi/consegna-materiali-cantiere-costi-servizi/</link>
-      <guid isPermaLink="true">https://www.rassegnaedile.it/costi/consegna-materiali-cantiere-costi-servizi/</guid>
-      <description>Leggi il costo della consegna materiali in cantiere: punto di arrivo, lotti, appuntamenti e servizi. Con esempio e scheda di confronto.</description>
-      <author>redazione@rassegnaedile.it (Redazione Rassegna Edile)</author>
-      <category>costi</category>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

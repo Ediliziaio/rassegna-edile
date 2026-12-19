@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.rassegnaedile.it/</loc>
-    <lastmod>2026-12-18T18:30:00+01:00</lastmod>
+    <lastmod>2026-12-19T08:40:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/tecnologie-innovazione/</loc>
-    <lastmod>2026-12-18T18:30:00+01:00</lastmod>
+    <lastmod>2026-12-19T08:40:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -60,6 +60,17 @@
     <lastmod>2026-12-11T19:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.rassegnaedile.it/tecnologie-innovazione/difesa-demanio-bim-sismica-efficienza-energetica/</loc>
+    <lastmod>2026-12-19T08:40:00+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.rassegnaedile.it/images/articles/difesa-demanio-bim-sismica-efficienza-energetica.webp</image:loc>
+      <image:title>Patrimonio della Difesa: l’accordo con il Demanio su sismica, energia e BIM</image:title>
+      <image:caption>Copertina editoriale di Rassegna Edile sull’accordo tra Ministero della Difesa e Agenzia del Demanio: caserma stilizzata, modello BIM e i temi sismica, energia e digitalizzazione.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://www.rassegnaedile.it/tecnologie-innovazione/dihcube-2-0-ai-openbim-ifc-pmi-edili/</loc>
