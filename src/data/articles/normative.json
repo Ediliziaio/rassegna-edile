@@ -458,6 +458,15 @@
     "pillar": false,
     "sections": [
       {
+        "id": "esempio-condominio",
+        "h2": "Case Green in assemblea: come confrontare due proposte",
+        "paragraphs": [
+          "Un condominio riceve due offerte. La prima prevede di isolare il tetto, la seconda aggiunge il cappotto. La prima riporta il risparmio in euro, la seconda in chilowattora. Quale proposta conviene? Per ora manca una base comune.",
+          "Chiedi al tecnico di riportare per entrambe le alternative la superficie considerata, i consumi di partenza, il risparmio energetico stimato e il prezzo dell’energia usato nel calcolo. Tieni separati i lavori già previsti, come il rifacimento dell’intonaco, dal costo aggiuntivo dell’isolamento.",
+          "Se rifare la facciata costa 80.000 euro e il preventivo con isolamento arriva a 112.000, la differenza è 32.000 euro. Prima di attribuirla tutta al cappotto, verifica se le due offerte includono gli stessi ponteggi, davanzali e ripristini."
+        ]
+      },
+      {
         "id": "cos-e-direttiva",
         "h2": "Cos'è la direttiva Case Green (UE 2024/1275)",
         "paragraphs": [
