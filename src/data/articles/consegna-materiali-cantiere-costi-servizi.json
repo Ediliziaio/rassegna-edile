@@ -10,7 +10,7 @@
     "author": "Redazione Rassegna Edile",
     "authorRole": "Redazione",
     "publishedAt": "2026-11-16",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-20",
     "heroAlt": "Schema editoriale illustrativo: fornitura, punto di arrivo, servizio compreso",
     "sections": [
       {
@@ -89,6 +89,8 @@
         "h2": "Un esempio di offerte che sembrano equivalenti",
         "paragraphs": [
           "Immagina due proposte per gli stessi materiali. La prima indica un prezzo totale con trasporto, precisando il punto di consegna. La seconda riporta una riga più economica chiamata “consegna”, senza descriverne il termine. Il confronto iniziale non permette di stabilire se la differenza sia un risparmio oppure rifletta una diversa prestazione ancora da identificare.",
+          "Facciamo i conti per due arrivi all’ingresso del cantiere. Il primo fornitore chiede 95 euro a viaggio con appuntamento incluso. Il secondo ne chiede 65, più 40 per ogni appuntamento. Per due arrivi spendi 190 euro con il primo e 210 con il secondo. Se invece i 40 euro si pagano una sola volta per ordine, il secondo preventivo scende a 170 euro e diventa il più conveniente.",
+          "Scarica il [foglio di confronto per lotti e consegne](https://www.rassegnaedile.it/risorse/costo-consegne-per-lotto.csv). Nella colonna degli appuntamenti inserisci il totale per tutto l’ordine. Chiedi al fornitore di specificare per iscritto se addebita il servizio a viaggio o una volta sola.",
           "Per completarlo, chiedi a entrambi i venditori le stesse informazioni: fornitura considerata, numero degli arrivi, luogo di termine del servizio, data proposta ed eventuali condizioni ulteriori. Se emerge una differenza, mantienila visibile nella tabella. Non correggere autonomamente il secondo prezzo con una stima presentata come se fosse stata confermata dal fornitore.",
           "Nell’esempio può accadere che una proposta resti subordinata a una verifica del luogo. In quel caso non occorre forzare una classifica definitiva. Si può indicare quale informazione manchi e chi debba fornirla. Il risultato del confronto è una decisione preparata meglio, anche quando la scelta economica deve attendere il completamento di un passaggio pertinente."
         ]

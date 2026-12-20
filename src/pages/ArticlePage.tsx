@@ -1,4 +1,4 @@
-import SectionBlocks from "@/components/SectionBlocks";
+import SectionBlocks, { renderInline } from "@/components/SectionBlocks";
 import { Link, useParams } from "react-router-dom";
 import { articleByPath, articleUrl, readingTime, relatedArticles } from "@/data/articles";
 import { categoryBySlug, SITE } from "@/data/categories";
@@ -225,7 +225,7 @@ export default function ArticlePage() {
                 <h2 className="font-display mb-4 text-2xl font-bold leading-snug text-primary">
                   {s.h2}
                 </h2>
-                {s.blocks ? <SectionBlocks blocks={s.blocks} /> : s.paragraphs?.map((p, i) => <p key={i}>{p}</p>)}
+                {s.blocks ? <SectionBlocks blocks={s.blocks} /> : s.paragraphs?.map((p, i) => <p key={i}>{renderInline(p)}</p>)}
                 {s.list && (
                   <ul>
                     {s.list.map((li, i) => (
@@ -261,7 +261,7 @@ export default function ArticlePage() {
                       {sub.h3}
                     </h3>
                     {sub.paragraphs.map((p, j) => (
-                      <p key={j}>{p}</p>
+                      <p key={j}>{renderInline(p)}</p>
                     ))}
                   </div>
                 ))}
