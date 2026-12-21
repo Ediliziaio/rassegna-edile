@@ -1,3 +1,4 @@
+import ContactForm from "../components/ContactForm";
 import type { ReactElement, ReactNode } from "react";
 import { useParams } from "react-router-dom";
 import { articles, articleUrl } from "@/data/articles";
@@ -130,6 +131,7 @@ const pages: Record<string, PageDef> = {
     body: () =>
       shell(
         <>
+          <ContactForm />
           <p>
             Per segnalazioni, correzioni e comunicati stampa:{" "}
             <a className="font-semibold underline" href="mailto:redazione@rassegnaedile.it">redazione@rassegnaedile.it</a>
