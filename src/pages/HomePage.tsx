@@ -96,6 +96,9 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
+          <Link to="/costi/consegna-materiali-cantiere-costi-servizi/" className="mt-4 block border-t border-border pt-4 font-display font-bold text-primary underline underline-offset-4 hover:text-accent">
+            Quanto costa consegnare i materiali in cantiere? Confronta due preventivi
+          </Link>
           <AdSlot id="rect-home-sidebar" format="rectangle" className="mx-auto mt-6" />
         </aside>
       </div>
