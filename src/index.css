@@ -192,32 +192,32 @@
 @media (min-width: 1024px) {
   .testata-alta {
     display: flex; justify-content: space-between; align-items: center;
-    min-height: 40px; font-size: 0.875rem;
+    min-height: 30px; font-size: 0.875rem;
   }
   .testata-data::first-letter { text-transform: uppercase; }
   .testata-servizio { display: flex; gap: 22px; }
-  .testata-servizio a { display: flex; align-items: center; min-height: 40px; text-decoration: none; }
+  .testata-servizio a { display: flex; align-items: center; min-height: 30px; text-decoration: none; }
   .testata-servizio a:hover { text-decoration: underline; text-underline-offset: 0.25em; }
   .testata-servizio a:first-child { color: var(--vermiglio); font-weight: 600; }
-  .testata-nome { padding-block: 2px 10px; }
+  .testata-nome { padding-block: 0 7px; }
   .testata-nome > a { display: flex; align-items: baseline; gap: 14px; }
-  .testata-titolo { font-size: 4.75rem; line-height: 1.08; }
+  .testata-titolo { font-size: 2.875rem; line-height: 1.08; }
   /* «round» fa stare un numero intero di puntini tra il nome e il motto */
   .testata-punti {
-    flex: 1; height: 10px;
-    background: radial-gradient(circle, var(--vermiglio) 4.5px, transparent 5px) 0 100% / 19px 10px round no-repeat;
+    flex: 1; height: 7px;
+    background: radial-gradient(circle, var(--vermiglio) 3px, transparent 3.5px) 0 100% / 14px 7px round no-repeat;
   }
-  .testata-motto { font: 500 1.75rem/1 var(--libro); letter-spacing: -0.015em; color: inherit; }
+  .testata-motto { font: 500 1.25rem/1 var(--libro); letter-spacing: -0.015em; color: inherit; }
   .testata-menu { display: none; }
   .testata { border-bottom: 1px solid var(--inchiostro); }
   .testata-voci { border: 0; padding-inline: 32px; }
   .testata-voci ul, .testata-voci.aperto ul {
     display: flex; justify-content: space-between; padding: 0; gap: 10px;
-    border-top: 5px solid var(--inchiostro);
+    border-top: 4px solid var(--inchiostro);
   }
   .testata-voci .solo-tel { display: none; }
   .testata-voci a {
-    min-height: 44px; border: 0; white-space: nowrap; font-weight: 500;
+    min-height: 40px; border: 0; white-space: nowrap; font-weight: 500;
     font-size: clamp(0.875rem, 0.36rem + 0.8vw, 1rem); font-stretch: 88%;
   }
   .testata-voci a:hover, .testata-voci a.active {
