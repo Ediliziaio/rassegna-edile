@@ -2,7 +2,7 @@ interface AdSlotProps {
   id: string;
   format: AdFormat;
   className?: string;
-  /** true solo per lo slot in testata, che è above the fold. */
+  /** true solo per uno slot visibile nella prima schermata. */
   eager?: boolean;
   /**
    * Formato alternativo sotto i 1024px. Serve per la half-page 300x600, che su
@@ -49,7 +49,7 @@ const creatives: Record<
     w: 1620,
     h: 672,
     alt: "EdiliziaInCloud — gestione cantieri, finanza e fatturazione in un'unica piattaforma",
-    wrap: "w-full max-w-[820px] mx-auto",
+    wrap: "w-full max-w-[620px]",
   },
   halfpage: {
     src: "/images/ads/halfpage.webp",
@@ -94,21 +94,19 @@ export default function AdSlot({
 
   return (
     <aside
-      className={`${c.wrap} ${className}`}
+      className={`annuncio ${c.wrap} ${className}`}
       data-ad-slot={id}
       data-ad-format={format}
       aria-label="Contenuto pubblicitario"
     >
-      <p className="font-sans mb-1 text-[0.55rem] uppercase tracking-[0.25em] text-muted-foreground">
-        Pubblicità
-      </p>
+      <p className="annuncio-etichetta">Pubblicità</p>
       <a
         href={AD_HREF}
         target="_blank"
         // sponsored: segnala a Google che è un link pubblicitario e non
         // trasferisce PageRank, come richiesto per i contenuti a pagamento.
         rel="sponsored noopener noreferrer"
-        className="block overflow-hidden rounded-sm border border-border transition-opacity hover:opacity-90"
+        className="annuncio-link"
       >
         <img
           src={c.src}
@@ -117,10 +115,22 @@ export default function AdSlot({
           height={c.h}
           loading={eager ? "eager" : "lazy"}
           decoding="async"
-          className="block h-auto w-full"
           style={{ aspectRatio: `${c.w} / ${c.h}` }}
         />
       </a>
     </aside>
+  );
+}
+
+/**
+ * La striscia larga (prima stava dentro la testata, addosso al nome): in prima
+ * pagina va sotto l'apertura, nelle sezioni sotto il primo articolo, altrove in
+ * fondo alla pagina. Come prima, sul telefono non compare.
+ */
+export function StrisciaPubblicitaria() {
+  return (
+    <div className="striscia">
+      <AdSlot id="leaderboard-top" format="leaderboard" className="hidden lg:block" />
+    </div>
   );
 }

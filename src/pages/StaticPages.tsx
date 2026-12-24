@@ -1,9 +1,12 @@
 import ContactForm from "../components/ContactForm";
 import type { ReactElement, ReactNode } from "react";
 import { useParams } from "react-router-dom";
-import { articles, articleUrl } from "@/data/articles";
+import { articlesByCategory, articleUrl } from "@/data/articles";
 import { categories, SITE } from "@/data/categories";
+import { EtichettaSponsor } from "@/components/ArticleCard";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import { CapoRiga } from "@/components/Listino";
+import PaginaServizio from "@/components/PaginaServizio";
 import { useSeo } from "@/lib/seo";
 import { Link } from "react-router-dom";
 import NotFoundPage from "./NotFoundPage";
@@ -16,7 +19,7 @@ interface PageDef {
 }
 
 const shell = (children: ReactNode) => (
-  <div className="article-body max-w-3xl">{children}</div>
+  <div className="testo">{children}</div>
 );
 
 const pages: Record<string, PageDef> = {
@@ -77,13 +80,13 @@ const pages: Record<string, PageDef> = {
             Fanno eccezione le analisi degli autori esterni, che riportano nome
             e qualifica di chi le ha scritte, verificati da noi. Chi vuole
             proporne una può farlo dalla pagina{" "}
-            <Link to="/diventa-autore/" className="text-accent hover:underline">
+            <Link to="/diventa-autore/">
               Diventa autore
             </Link>
             .
           </p>
 
-          <h2 className="font-display mb-3 mt-8 text-2xl font-bold text-primary">Come lavoriamo</h2>
+          <h2>Come lavoriamo</h2>
           <p>
             Ogni guida parte dalle fonti primarie della materia trattata —
             Agenzia delle Entrate e GSE per incentivi e detrazioni, testo unico
@@ -93,27 +96,27 @@ const pages: Record<string, PageDef> = {
             attuativi, lo scriviamo invece di semplificare.
           </p>
 
-          <h2 className="font-display mb-3 mt-8 text-2xl font-bold text-primary">I prezzi che pubblichiamo</h2>
+          <h2>I prezzi che pubblichiamo</h2>
           <p>
             Gli importi sono <strong>riferimenti di mercato, non preventivi</strong>.
             Servono a riconoscere l'ordine di grandezza di una spesa e a
             individuare un'offerta fuori scala. Sono raccolti nell'{" "}
-            <Link to="/prezzi/" className="text-accent hover:underline">
+            <Link to="/prezzi/">
               Osservatorio prezzi
             </Link>
             , dove ogni voce rimanda alla guida che ne spiega le variabili: il
             valore non è mai separato dal contesto tecnico che lo determina.
           </p>
 
-          <h2 className="font-display mb-3 mt-8 text-2xl font-bold text-primary">Correzioni e segnalazioni</h2>
+          <h2>Correzioni e segnalazioni</h2>
           <p>
             Se trovi un dato inesatto o superato, scrivi a{" "}
-            <a className="font-semibold underline" href="mailto:redazione@rassegnaedile.it">redazione@rassegnaedile.it</a>: le correzioni sostanziali
+            <a href="mailto:redazione@rassegnaedile.it">redazione@rassegnaedile.it</a>: le correzioni sostanziali
             vengono applicate all'articolo e la data di aggiornamento cambia di
             conseguenza, così resta visibile quando un contenuto è stato rivisto.
           </p>
 
-          <h2 className="font-display mb-3 mt-8 text-2xl font-bold text-primary">Pubblicità</h2>
+          <h2>Pubblicità</h2>
           <p>
             Gli spazi pubblicitari sono identificati dall'etichetta «Pubblicità»
             e i relativi link non trasferiscono valore ai fini del
@@ -134,14 +137,14 @@ const pages: Record<string, PageDef> = {
           <ContactForm />
           <p>
             Per segnalazioni, correzioni e comunicati stampa:{" "}
-            <a className="font-semibold underline" href="mailto:redazione@rassegnaedile.it">redazione@rassegnaedile.it</a>
+            <a href="mailto:redazione@rassegnaedile.it">redazione@rassegnaedile.it</a>
           </p>
           <p>
             Per proposte commerciali e pubblicità:{" "}
-            <a className="font-semibold underline" href="mailto:advertising@rassegnaedile.it">advertising@rassegnaedile.it</a>
+            <a href="mailto:advertising@rassegnaedile.it">advertising@rassegnaedile.it</a>
           </p>
           <p>
-            Per assistenza ai lettori: <a className="font-semibold underline" href="mailto:info@rassegnaedile.it">info@rassegnaedile.it</a>
+            Per assistenza ai lettori: <a href="mailto:info@rassegnaedile.it">info@rassegnaedile.it</a>
           </p>
           <p>
             Rispondiamo in genere entro 2 giorni lavorativi. Per la
@@ -188,7 +191,7 @@ const pages: Record<string, PageDef> = {
           <p>
             Tutti gli slot sono serviti con dimensioni riservate per non
             penalizzare la velocità delle pagine. Per il media kit completo e
-            le tariffe: <a className="font-semibold underline" href="mailto:advertising@rassegnaedile.it">advertising@rassegnaedile.it</a>
+            le tariffe: <a href="mailto:advertising@rassegnaedile.it">advertising@rassegnaedile.it</a>
           </p>
         </>
       ),
@@ -255,13 +258,9 @@ export default function StaticPage({ pageKey }: { pageKey?: string }) {
   if (!def) return <NotFoundPage />;
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-10">
-      <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: def.title }]} />
-      <h1 className="font-display mt-4 mb-8 border-b-2 border-primary pb-4 text-3xl font-black text-primary md:text-4xl">
-        {def.title}
-      </h1>
+    <PaginaServizio titolo={def.title}>
       {def.body()}
-    </div>
+    </PaginaServizio>
   );
 }
 
@@ -274,37 +273,28 @@ export function SitemapPage() {
   });
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-10">
+    <div className="foglio servizio">
       <Breadcrumbs
         items={[{ name: "Home", path: "/" }, { name: "Mappa del sito" }]}
       />
-      <h1 className="font-display mt-4 mb-8 border-b-2 border-primary pb-4 text-3xl font-black text-primary md:text-4xl">
-        Mappa del sito
-      </h1>
-      <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
-        {categories.map((c) => (
-          <section key={c.slug} aria-labelledby={`sm-${c.slug}`}>
-            <h2 id={`sm-${c.slug}`} className="font-display text-xl font-bold text-primary">
-              <Link to={`/${c.slug}/`} className="hover:text-accent">
-                {c.name}
-              </Link>
-            </h2>
-            <ul className="mt-3 space-y-1.5 text-sm">
-              {articles
-                .filter((a) => a.category === c.slug)
-                .map((a) => (
+      <h1>Mappa del sito</h1>
+      <div className="colonne mappa">
+        {categories.map((c) => {
+          const suoi = articlesByCategory(c.slug);
+          return (
+            <section key={c.slug} aria-labelledby={`sm-${c.slug}`}>
+              <CapoRiga id={`sm-${c.slug}`} voce={c.name} href={`/${c.slug}/`} articoli={suoi.length} />
+              <ul>
+                {suoi.map((a) => (
                   <li key={a.slug}>
-                    <Link
-                      to={articleUrl(a)}
-                      className="text-foreground/80 hover:text-accent hover:underline"
-                    >
-                      {a.title}
-                    </Link>
+                    <EtichettaSponsor article={a} />
+                    <Link to={articleUrl(a)}>{a.title}</Link>
                   </li>
                 ))}
-            </ul>
-          </section>
-        ))}
+              </ul>
+            </section>
+          );
+        })}
       </div>
     </div>
   );

@@ -1,17 +1,71 @@
+import { Fragment } from "react";
 import { Link } from "react-router-dom";
 import { articles, articlesByCategory, articleUrl } from "@/data/articles";
-import { categories, SITE } from "@/data/categories";
-import ArticleCard from "@/components/ArticleCard";
-import AdSlot from "@/components/AdSlot";
+import type { Article } from "@/data/types";
+import { categories, categoryBySlug, SITE } from "@/data/categories";
+import { type RigaListino, articoloApertura, haFoto, listinoArticolo, listinoPrima, listinoSezione } from "@/data/listino";
+import ArticleCard, { Data, EtichettaSponsor } from "@/components/ArticleCard";
+import ArticleVisual from "@/components/ArticleVisual";
+import AdSlot, { StrisciaPubblicitaria } from "@/components/AdSlot";
+import { CapoRiga, Righe } from "@/components/Listino";
 import { useSeo, breadcrumbJsonLd } from "@/lib/seo";
 
+const CONSEGNA = "consegna-materiali-cantiere-costi-servizi";
+
+/** Compone la prima pagina: ogni articolo compare una volta sola, per data. */
+function componi() {
+  const usati = new Set<string>();
+  const prendi = (lista: Article[], quanti: number) => {
+    const scelti = lista.filter((a) => !usati.has(a.slug)).slice(0, quanti);
+    scelti.forEach((a) => usati.add(a.slug));
+    return scelti;
+  };
+  const apertura = articoloApertura();
+  if (apertura) usati.add(apertura.slug);
+  // Con le cifre l'apertura è già alta; senza, la colonna prende due pezzi in più.
+  const cifre = apertura ? listinoArticolo(apertura.slug).slice(0, 4) : [];
+  const secondi = prendi(articles, cifre.length ? 4 : 6);
+  const guide = prendi(articles.filter((a) => a.pillar), 5);
+  const consegna = prendi(articles.filter((a) => a.slug === CONSEGNA), 1)[0];
+  const ultime = prendi(articles, 6);
+  const sezioni = categories
+    .map((c) => {
+      const tutti = articlesByCategory(c.slug);
+      return { c, quanti: tutti.length, righe: listinoSezione(c.slug, 3), pezzi: prendi(tutti, 4) };
+    })
+    .filter((s) => s.quanti > 0);
+  return { apertura, cifre, secondi, guide, consegna, ultime, sezioni };
+}
+
+function Apertura({ a, cifre }: { a: Article; cifre: RigaListino[] }) {
+  return (
+    <article className={`apertura${haFoto(a) ? "" : " senza-foto"}${cifre.length ? "" : " senza-cifre"}`}>
+      <p className="data">
+        <Link to={`/${a.category}/`}>{categoryBySlug(a.category)?.name}</Link>
+        <Data iso={a.publishedAt} />
+      </p>
+      <EtichettaSponsor article={a} />
+      <h2 className={`apertura-titolo${a.title.length > 72 ? " lungo" : ""}`}>
+        <Link to={articleUrl(a)}>{a.title}</Link>
+      </h2>
+      <div className="apertura-corpo">
+        {haFoto(a) && (
+          <Link to={articleUrl(a)} aria-hidden="true" tabIndex={-1}>
+            <ArticleVisual category={a.category} slug={a.slug} title={a.heroAlt} priority />
+          </Link>
+        )}
+        <div>
+          <p className="sommario">{a.metaDescription}</p>
+          <Righe righe={cifre} collega={false} grande />
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function HomePage() {
-  const [hero, ...rest] = articles;
-  const secondary = rest.slice(0, 4);
-  const mostRead = [...articles]
-    .sort((a, b) => +(b.pillar ?? false) - +(a.pillar ?? false))
-    .slice(0, 5);
-  const latest = rest.slice(4, 10);
+  const { apertura, cifre, secondi, guide, consegna, ultime, sezioni } = componi();
+  const listino = listinoPrima(apertura?.slug);
 
   useSeo({
     title: `${SITE.name} — ${SITE.tagline}`,
@@ -31,7 +85,7 @@ export default function HomePage() {
   });
 
   return (
-    <div className="mx-auto max-w-7xl px-4">
+    <div className="foglio prima">
       {/* The homepage shipped without an H1: Google had no heading stating what
           this site is about, on its most important page. Visually hidden so the
           existing layout is untouched. */}
@@ -39,105 +93,81 @@ export default function HomePage() {
         Rassegna Edile: mercato e prezzi dell'edilizia italiana
       </h1>
 
-
-      {/* ===== APERTURA: hero + secondari ===== */}
-      <div className="grid gap-8 border-b border-border py-8 lg:grid-cols-[minmax(0,2fr)_1fr]">
-        {hero && <ArticleCard article={hero} variant="hero" priority />}
-        <aside aria-label="In primo piano" className="border-t border-border pt-4 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
-          <p className="font-sans mb-2 text-[0.68rem] font-bold uppercase tracking-[0.2em] text-primary">
-            In primo piano
-          </p>
-          {secondary.map((a) => (
-            <ArticleCard key={a.slug} article={a} variant="compact" />
-          ))}
-        </aside>
-      </div>
-
-      {/* ===== Ultimi articoli + sidebar più letti ===== */}
-      <div className="grid gap-10 py-10 lg:grid-cols-[minmax(0,2fr)_1fr]">
-        <section aria-labelledby="ultimi">
-          <h2
-            id="ultimi"
-            className="font-display border-b-2 border-primary pb-2 text-2xl font-black text-primary"
-          >
-            Ultime notizie
-          </h2>
-          <div className="mt-2">
-            {latest.map((a, i) => (
-              <div key={a.slug}>
-                <ArticleCard article={a} variant="compact" />
-                {i === 2 && (
-                  <AdSlot id="infeed-home-1" format="infeed" className="my-5" />
-                )}
-              </div>
+      <div className="prima-alta">
+        <div className="prima-pezzi">
+          {apertura && <Apertura a={apertura} cifre={cifre} />}
+          <div className="secondi">
+            {secondi.map((a) => (
+              <ArticleCard key={a.slug} article={a} variant="titolo" sommario />
             ))}
           </div>
+        </div>
+
+        {listino.length > 0 && (
+          <section className="listino" aria-labelledby="listino">
+            <h2 id="listino">Il listino</h2>
+            <p className="listino-nota">Cifre prese dai nostri articoli: ogni riga porta alla guida che la spiega.</p>
+            {listino.map((g) => (
+              <Fragment key={g.gruppo}>
+                <h3>{g.gruppo}</h3>
+                <Righe righe={g.righe} />
+              </Fragment>
+            ))}
+            <p className="listino-nota">
+              Riferimenti di mercato, non preventivi. <Link to="/prezzi/">Tutte le voci nell'Osservatorio prezzi</Link>
+            </p>
+          </section>
+        )}
+      </div>
+
+      <StrisciaPubblicitaria />
+
+      <div className="prima-ultime">
+        <section aria-labelledby="ultimi">
+          <h2 id="ultimi" className="capo">
+            Ultime notizie
+          </h2>
+          {ultime.map((a) => (
+            <ArticleCard key={a.slug} article={a} />
+          ))}
         </section>
 
-        <aside aria-labelledby="piu-letti" className="lg:sticky lg:top-6 lg:self-start">
-          <h2
-            id="piu-letti"
-            className="font-display border-b-2 border-accent pb-2 text-xl font-black text-primary"
-          >
-            I più letti
+        <aside aria-labelledby="piu-letti">
+          <h2 id="piu-letti" className="capo">
+            Guide di riferimento
           </h2>
-          <ol className="mt-2">
-            {mostRead.map((a, i) => (
-              <li key={a.slug} className="flex gap-3 border-b border-border py-3 last:border-0">
-                <span className="font-display text-3xl font-black leading-none text-accent/60">
-                  {i + 1}
-                </span>
-                <Link
-                  to={articleUrl(a)}
-                  className="font-display text-[0.95rem] font-bold leading-snug hover:text-accent"
-                >
-                  {a.title}
+          {guide.map((a) => (
+            <ArticleCard key={a.slug} article={a} variant="guida" />
+          ))}
+          {consegna && (
+            <article className="voce-guida">
+              <EtichettaSponsor article={consegna} />
+              <h3 className="titolo">
+                <Link to={articleUrl(consegna)}>
+                  Quanto costa consegnare i materiali in cantiere? Confronta due preventivi
                 </Link>
-              </li>
-            ))}
-          </ol>
-          <Link to="/costi/consegna-materiali-cantiere-costi-servizi/" className="mt-4 block border-t border-border pt-4 font-display font-bold text-primary underline underline-offset-4 hover:text-accent">
-            Quanto costa consegnare i materiali in cantiere? Confronta due preventivi
-          </Link>
-          <AdSlot id="rect-home-sidebar" format="rectangle" className="mx-auto mt-6" />
+              </h3>
+            </article>
+          )}
+          <AdSlot id="rect-home-sidebar" format="rectangle" />
         </aside>
       </div>
 
-      {/* ===== Blocchi per silo ===== */}
-      {categories.map((c, ci) => {
-        const items = articlesByCategory(c.slug);
-        if (items.length === 0) return null;
-        const [first, ...others] = items;
-        return (
-          <section
-            key={c.slug}
-            aria-labelledby={`cat-${c.slug}`}
-            className="border-t-2 border-primary py-10"
-          >
-            <div className="mb-6 flex items-baseline justify-between">
-              <h2
-                id={`cat-${c.slug}`}
-                className="font-display text-2xl font-black text-primary"
-              >
-                {c.name}
-              </h2>
-              <Link
-                to={`/${c.slug}/`}
-                className="font-sans text-[0.75rem] font-semibold uppercase tracking-wide text-accent hover:underline"
-              >
-                Vai alla sezione →
-              </Link>
-            </div>
-            <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-              <ArticleCard article={first} />
-              {others.slice(0, 3).map((a) => (
-                <ArticleCard key={a.slug} article={a} />
+      <div className="colonne">
+        {sezioni.map(({ c, quanti, righe, pezzi }, i) => (
+          <Fragment key={c.slug}>
+            <section aria-labelledby={`cat-${c.slug}`} className="blocco">
+              <CapoRiga id={`cat-${c.slug}`} voce={c.name} href={`/${c.slug}/`} articoli={quanti} />
+              <Righe righe={righe} />
+              {pezzi.map((a) => (
+                <ArticleCard key={a.slug} article={a} variant="titolo" />
               ))}
-            </div>
-            {ci === 1 && <AdSlot id="infeed-home-2" format="infeed" className="mt-8" />}
-          </section>
-        );
-      })}
+            </section>
+            {i === 3 && <AdSlot id="infeed-home-1" format="infeed" />}
+            {i === 7 && <AdSlot id="infeed-home-2" format="infeed" />}
+          </Fragment>
+        ))}
+      </div>
     </div>
   );
 }

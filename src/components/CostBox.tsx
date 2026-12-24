@@ -1,76 +1,35 @@
 import { Link } from "react-router-dom";
-import { priceRows } from "@/data/prices.generated";
-
-const fmt = (n: number) => n.toLocaleString("it-IT", { maximumFractionDigits: 0 });
+import { listinoArticolo, tabellePrezzi } from "@/data/listino";
+import { Righe } from "./Listino";
 
 /**
- * Riepilogo dei costi documentati nell'articolo.
+ * Le cifre documentate nell'articolo, come righe di listino.
  *
- * Attinge alle stesse voci dell'Osservatorio prezzi, quindi non introduce
- * cifre nuove: rende solo immediatamente leggibile, in apertura, il dato che
- * l'articolo già contiene nelle sue tabelle. È l'elemento che distingue una
- * guida di Rassegna Edile da una guida generica sullo stesso tema.
+ * Attinge alle stesse voci dell'Osservatorio prezzi (o, se l'articolo non ha
+ * tabelle di prezzo, alle cifre citate nel testo e verificate in listino.ts):
+ * non introduce cifre nuove e non le somma. Prima mostrava anche un minimo e un
+ * massimo calcolati fra voci diverse, un intervallo che l'articolo non dava.
  */
 export default function CostBox({ slug }: { slug: string }) {
-  const rows = priceRows.filter((r) => r.fonteSlug === slug);
-  if (rows.length === 0) return null;
-
-  // raggruppa per unità: sommare €/mq e € darebbe un intervallo privo di senso
-  const perUnita = new Map<string, typeof rows>();
-  for (const r of rows) {
-    const k = r.unita;
-    if (!perUnita.has(k)) perUnita.set(k, []);
-    perUnita.get(k)!.push(r);
-  }
+  const tabelle = tabellePrezzi((r) => r.fonteSlug === slug);
+  const citate = tabelle.length === 0 ? listinoArticolo(slug) : [];
+  if (tabelle.length === 0 && citate.length === 0) return null;
 
   return (
-    <aside
-      className="mt-5 rounded-sm border border-border bg-card p-5"
-      aria-labelledby="quanto-costa"
-      data-cost-box
-    >
-      <p
-        id="quanto-costa"
-        className="font-sans text-[0.68rem] font-bold uppercase tracking-[0.2em] text-primary"
-      >
+    <aside className="costi" aria-labelledby="quanto-costa" data-cost-box>
+      <p id="quanto-costa" className="costi-titolo">
         Quanto costa
       </p>
-
-      {[...perUnita.entries()].map(([unita, items]) => {
-        const min = Math.min(...items.map((i) => i.min));
-        const max = Math.max(...items.map((i) => i.max));
-        return (
-          <div key={unita} className="mt-3">
-            <p className="font-display text-lg font-bold text-foreground">
-              {min === max ? fmt(min) : `${fmt(min)} – ${fmt(max)}`}{" "}
-              <span className="font-sans text-sm font-medium text-muted-foreground">
-                {unita}
-              </span>
-            </p>
-            <ul className="mt-2 space-y-1">
-              {items.slice(0, 5).map((r, i) => (
-                <li
-                  key={i}
-                  className="font-sans flex justify-between gap-4 border-b border-border/60 pb-1 text-sm last:border-0"
-                >
-                  <span className="text-foreground/80">{r.voce}</span>
-                  <span className="whitespace-nowrap font-semibold text-primary">
-                    {r.min === r.max
-                      ? fmt(r.min)
-                      : `${fmt(r.min)}–${fmt(r.max)}`}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        );
-      })}
-
-      <p className="font-sans mt-3 text-xs text-muted-foreground">
+      {tabelle.map((t) => (
+        <div key={t.contesto + t.colonna}>
+          <p className="costi-colonna">{t.colonna}</p>
+          <Righe righe={t.righe} collega={false} />
+        </div>
+      ))}
+      <Righe righe={citate} collega={false} />
+      <p className="listino-nota">
         Riferimenti di mercato, non preventivi ·{" "}
-        <Link to="/prezzi/" className="text-accent hover:underline">
-          tutti i prezzi nell'Osservatorio →
-        </Link>
+        <Link to="/prezzi/">tutti i prezzi nell'Osservatorio</Link>
       </p>
     </aside>
   );

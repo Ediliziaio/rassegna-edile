@@ -1,6 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Rassegna Edile">
-  <rect width="512" height="512" rx="72" fill="#16305e"/>
-  <text x="256" y="248" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-weight="900" font-size="200" fill="#ffffff">RE</text>
-  <text x="256" y="360" text-anchor="middle" font-family="Arial, 'Inter', sans-serif" font-weight="700" font-size="52" letter-spacing="6" fill="#e6b34a">RASSEGNA</text>
-  <text x="256" y="416" text-anchor="middle" font-family="Arial, 'Inter', sans-serif" font-weight="700" font-size="52" letter-spacing="14" fill="#e6b34a">EDILE</text>
+  <rect width="512" height="512" fill="#f7edc3"/>
+  <path d="M48 112h416v14H48zM48 392h416v5H48z" fill="#17130a"/>
+  <g font-family="Newsreader, Georgia, 'Times New Roman', serif" font-weight="700" fill="#17130a">
+    <text x="46" y="236" font-size="104" textLength="420" lengthAdjust="spacingAndGlyphs">Rassegna</text>
+    <text x="46" y="344" font-size="104" textLength="216" lengthAdjust="spacingAndGlyphs">Edile</text>
+  </g>
+  <path d="M290 337h168" stroke="#c4250a" stroke-width="14" stroke-linecap="round" stroke-dasharray="0 33.5" fill="none"/>
 </svg>

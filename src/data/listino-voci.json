@@ -1,0 +1,67 @@
+[
+  {
+    "gruppo": "In cantiere",
+    "voci": [
+      { "dove": "prima", "voce": "Carotatrice manuale, al giorno", "nota": "Noleggio Lorini, primi cinque giorni, IVA esclusa", "slug": "costo-noleggio-carotatrice-usura-corona-diamantata", "cifra": "75", "unita": "€", "frase": "una tariffa giornaliera di 75 euro per il primo scaglione, fino a cinque giorni, IVA esclusa" },
+      { "dove": "prima", "voce": "Corona diamantata, per millimetro di consumo", "nota": "Nolocom, alcune misure", "slug": "costo-noleggio-carotatrice-usura-corona-diamantata", "cifra": "25", "unita": "€/mm", "frase": "per alcune misure elenca 25 euro al millimetro di consumo" },
+      { "dove": "articolo", "voce": "Corona diamantata, misure più grandi", "nota": "Nolocom, per millimetro di consumo", "slug": "costo-noleggio-carotatrice-usura-corona-diamantata", "cifra": "55", "unita": "€/mm", "frase": "per quelle più grandi indicate nella pagina la tariffa è pari a 55 euro" },
+      { "dove": "articolo", "voce": "Corona da 81 millimetri, oltre il mezzo millimetro incluso", "nota": "Noleggiando", "slug": "costo-noleggio-carotatrice-usura-corona-diamantata", "cifra": "56", "unita": "€/mm", "frase": "costi aggiuntivi di 56 euro per millimetro per una corona da 81 millimetri" },
+      { "dove": "articolo", "voce": "Corona da 126 millimetri, oltre il mezzo millimetro incluso", "nota": "Noleggiando", "slug": "costo-noleggio-carotatrice-usura-corona-diamantata", "cifra": "80", "unita": "€/mm", "frase": "e di 80 euro per una da 126 millimetri" },
+      { "dove": "prima", "voce": "Ponteggio a telai, primo mese", "nota": "prezzario Friuli Venezia Giulia 2026", "slug": "costo-ponteggio-mese-proroga", "cifra": "16,42", "unita": "€/m²", "frase": "distingue la voce A per il primo mese, a 16,42 euro per metro quadrato" },
+      { "dove": "prima", "voce": "Ponteggio a telai, ogni mese o frazione dopo il primo", "nota": "prezzario Friuli Venezia Giulia 2026", "slug": "costo-ponteggio-mese-proroga", "cifra": "3,95", "unita": "€/m²", "frase": "per ogni mese o frazione dopo il primo, a 3,95 euro per metro quadrato al mese" },
+      { "dove": "sezione", "voce": "Causa al costruttore, contributo unificato", "nota": "lite da 26.000 a 52.000 €, primo grado", "slug": "quanto-costa-causa-costruttore", "riga": "26.000 – 52.000 €", "colonna": "Contributo unificato (1° grado)" },
+      { "dove": "sezione", "voce": "Appuntamento commerciale da una fiera", "slug": "costo-acquisizione-cliente-b2b-edilizia", "riga": "Fiera di settore", "colonna": "Costo per appuntamento (ordine di grandezza)" }
+    ]
+  },
+  {
+    "gruppo": "Ristrutturare",
+    "voci": [
+      { "dove": "prima", "voce": "Chiavi in mano, completa", "slug": "ristrutturazione-chiavi-in-mano-guida", "riga": "Completa/pesante", "colonna": "Costo indicativo (euro/mq)" },
+      { "dove": "prima", "voce": "Bagno di 4-6 mq, fascia media", "slug": "ristrutturare-bagno-costi-tempi", "riga": "Totale indicativo (4-6 mq)", "colonna": "Fascia media" },
+      { "dove": "prima", "voce": "Cucina 10-15 mq, fascia media", "slug": "ristrutturare-cucina-guida", "riga": "Totale indicativo (10-15 mq)", "colonna": "Fascia media" },
+      { "dove": "prima", "voce": "Impianto elettrico, 80-100 mq", "slug": "impianto-elettrico-a-norma-cei-64-8", "riga": "Rifacimento appartamento 80-100 mq", "colonna": "Fascia di costo 2026" },
+      { "dove": "prima", "voce": "Impianto idrosanitario, 80-100 mq", "slug": "rifacimento-impianto-idraulico-costi", "riga": "Appartamento 80-100 mq (solo idrosanitario)", "colonna": "Fascia di costo 2026" },
+      { "dove": "sezione", "voce": "Piano cucina in laminato, al metro lineare", "slug": "ristrutturare-cucina-guida", "cifra": "80-200", "unita": "€", "frase": "Il laminato resta la scelta economica (80-200 euro al metro lineare)" },
+      { "dove": "sezione", "voce": "Piano cucina in quarzo, al metro", "slug": "ristrutturare-cucina-guida", "cifra": "300-600", "unita": "€", "frase": "Il quarzo (300-600 euro al metro)" },
+      { "dove": "sezione", "voce": "Punto luce o presa posato", "slug": "impianto-elettrico-a-norma-cei-64-8", "riga": "Punto luce / presa posato", "colonna": "Fascia di costo 2026" },
+      { "dove": "sezione", "voce": "Punto acqua, adduzione e scarico", "slug": "rifacimento-impianto-idraulico-costi", "riga": "Punto acqua (adduzione + scarico)", "colonna": "Fascia di costo 2026" },
+      { "dove": "sezione", "voce": "Domotica KNX, appartamento di 100 mq", "slug": "domotica-casa-intelligente-guida", "riga": "Bus cablato KNX", "colonna": "Costo indicativo (appartamento 100 mq)" }
+    ]
+  },
+  {
+    "gruppo": "Involucro e infissi",
+    "voci": [
+      { "dove": "prima", "voce": "Cappotto in EPS grafite, 12 cm", "slug": "cappotto-termico-esterno-guida", "riga": "EPS grafite", "colonna": "Costo fornitura e posa (euro/mq, 12 cm)" },
+      { "dove": "prima", "voce": "Cappotto in lana di roccia, 12 cm", "slug": "cappotto-termico-esterno-guida", "riga": "Lana di roccia", "colonna": "Costo fornitura e posa (euro/mq, 12 cm)" },
+      { "dove": "prima", "voce": "Finestra in PVC posata, 120x140", "slug": "sostituzione-infissi-costi-guida", "riga": "Finestra 2 ante 120x140 (fornitura+posa)", "colonna": "PVC" },
+      { "dove": "prima", "voce": "Triplo vetro con argon", "slug": "finestre-triplo-vetro-conviene", "riga": "Triplo vetro + argon", "colonna": "Costo indicativo vetrata" },
+      { "dove": "sezione", "voce": "Tapparella in PVC", "slug": "sostituzione-infissi-costi-guida", "riga": "Tapparella PVC", "colonna": "Costo indicativo" },
+      { "dove": "sezione", "voce": "Persiana in alluminio", "slug": "sostituzione-infissi-costi-guida", "riga": "Persiana alluminio", "colonna": "Costo indicativo" },
+      { "dove": "sezione", "voce": "Zanzariera a rullo verticale", "slug": "zanzariere-guida-scelta", "riga": "A rullo verticale", "colonna": "Prezzo indicativo" }
+    ]
+  },
+  {
+    "gruppo": "Energia",
+    "voci": [
+      { "dove": "prima", "voce": "Fotovoltaico da 6 kW", "slug": "pannelli-solari-fotovoltaico-guida-completa", "riga": "6 kW", "colonna": "Prezzo chiavi in mano (IVA inclusa)" },
+      { "dove": "prima", "voce": "Con accumulo da 10 kWh", "slug": "pannelli-solari-fotovoltaico-guida-completa", "riga": "6 kW + accumulo 10 kWh", "colonna": "Prezzo chiavi in mano (IVA inclusa)" },
+      { "dove": "prima", "voce": "Pompa di calore aria-acqua monoblocco", "slug": "pompa-di-calore-guida-completa", "riga": "Aria-acqua monoblocco", "colonna": "Costo installato indicativo" },
+      { "dove": "sezione", "voce": "Pompa di calore geotermica, installata", "slug": "pompa-di-calore-guida-completa", "riga": "Geotermica (sonde verticali)", "colonna": "Costo installato indicativo" },
+      { "dove": "sezione", "voce": "Pulizia dei moduli fotovoltaici", "slug": "manutenzione-pannelli-solari", "riga": "Pulizia moduli", "colonna": "Costo medio" },
+      { "dove": "sezione", "voce": "Termografia dei moduli", "slug": "manutenzione-pannelli-solari", "riga": "Termografia moduli", "colonna": "Costo medio" }
+    ]
+  },
+  {
+    "gruppo": "Strutture e materiali",
+    "voci": [
+      { "dove": "prima", "voce": "Legno lamellare, fornitura", "slug": "legno-lamellare-costruzioni-guida", "riga": "Lamellare GL24h-GL28c (fornitura)", "colonna": "Costo indicativo" },
+      { "dove": "prima", "voce": "Calcestruzzo con aggregati riciclati", "slug": "cemento-sostenibile-materiali-innovativi", "riga": "Cls con aggregati riciclati", "colonna": "Costo indicativo" },
+      { "dove": "sezione", "voce": "Lana di vetro, 10 cm", "slug": "migliori-isolanti-termici-confronto", "riga": "Lana di vetro", "colonna": "Costo 10 cm (€/mq)" },
+      { "dove": "sezione", "voce": "Fibra di legno, 10 cm", "slug": "migliori-isolanti-termici-confronto", "riga": "Fibra di legno", "colonna": "Costo 10 cm (€/mq)" },
+      { "dove": "sezione", "voce": "Blocchi porizzati rettificati, fornitura", "slug": "blocchi-termoisolanti-laterizi-guida", "cifra": "35-55", "unita": "€/mq", "frase": "blocchi porizzati rettificati 35-55 euro al mq" },
+      { "dove": "sezione", "voce": "Casa prefabbricata in legno, chiavi in mano", "slug": "case-prefabbricate-prezzi-guida", "riga": "Legno (telaio o X-Lam)", "colonna": "Prezzo indicativo chiavi in mano" },
+      { "dove": "sezione", "voce": "Casa prefabbricata in acciaio, chiavi in mano", "slug": "case-prefabbricate-prezzi-guida", "riga": "Acciaio (steel frame)", "colonna": "Prezzo indicativo chiavi in mano" },
+      { "dove": "sezione", "voce": "Licenza BIM, per postazione", "slug": "bim-edilizia-guida", "cifra": "1.000-4.000", "unita": "€/anno", "frase": "le licenze dei software di authoring pesano 1.000-4.000 euro l'anno per postazione" }
+    ]
+  }
+]

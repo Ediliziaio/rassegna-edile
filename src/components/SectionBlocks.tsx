@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { ArticleBlock } from "@/data/types";
+import TabellaArticolo from "./TabellaArticolo";
 
 // Sintassi minima nei testi: [testo](https://…) · [testo](https://… "sponsored") · **grassetto**
 const INLINE_RE = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)(?:\s+"([^"]*)")?\)|\*\*(.+?)\*\*/g;
@@ -24,7 +25,6 @@ export function renderInline(text: string): ReactNode {
           {...(external
             ? { target: "_blank", rel: m[3] === "sponsored" ? "sponsored nofollow noopener noreferrer" : "noopener" }
             : {})}
-          className="font-semibold text-accent underline underline-offset-2 hover:text-primary"
         >
           {m[1]}
         </a>
@@ -45,13 +45,11 @@ export default function SectionBlocks({ blocks }: { blocks: ArticleBlock[] }) {
             return <p key={i}>{renderInline(b.text)}</p>;
           case "h3":
             return (
-              <h3 key={i} className="font-display mb-2 mt-6 text-xl font-bold text-primary">
-                {b.text}
-              </h3>
+              <h3 key={i}>{b.text}</h3>
             );
           case "list":
             return b.ordered ? (
-              <ol key={i} className="list-decimal pl-6">
+              <ol key={i}>
                 {b.items.map((li, j) => (
                   <li key={j}>{renderInline(li)}</li>
                 ))}
@@ -65,26 +63,7 @@ export default function SectionBlocks({ blocks }: { blocks: ArticleBlock[] }) {
             );
           case "table":
             return (
-              <div key={i} className="overflow-x-auto">
-                <table>
-                  <thead>
-                    <tr>
-                      {b.headers.map((h, j) => (
-                        <th key={j}>{h}</th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {b.rows.map((r, j) => (
-                      <tr key={j}>
-                        {r.map((cell, k) => (
-                          <td key={k}>{renderInline(cell)}</td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+              <TabellaArticolo key={i} headers={b.headers} rows={b.rows} cella={renderInline} />
             );
         }
       })}

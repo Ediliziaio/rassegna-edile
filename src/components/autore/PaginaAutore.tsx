@@ -59,7 +59,7 @@ function Sezioni({ voci }: { voci: Sezione[] }) {
     const Elenco = passaggi ? "ol" : "ul";
     return (
       <section key={titolo}>
-        <h2 className="font-display font-bold">{titolo}</h2>
+        <h2>{titolo}</h2>
         {testo?.map((t) => <p key={t}>{t}</p>)}
         {elenco && <Elenco>{elenco.map((v) => <li key={v}>{v}</li>)}</Elenco>}
       </section>
@@ -69,17 +69,17 @@ function Sezioni({ voci }: { voci: Sezione[] }) {
 
 export default function PaginaAutore() {
   return (
-    <div className="da" style={{ "--ma-colore": "#163260" } as CSSProperties}>
+    <div className="da" style={{ "--ma-colore": "#ab1e05" } as CSSProperties}>
       <p className="da-intro">{INTRO}</p>
       <a className="da-salta" href="#candidatura">Vai al modulo</a>
       <Sezioni voci={PRIMA} />
-      <h2 className="font-display font-bold">Invia la candidatura</h2>
+      <h2>Invia la candidatura</h2>
       <ModuloAutore
         formId="b68b3924-672f-40f1-94e5-ec5a8e2931fc"
         argomenti={["Prezzi dei materiali","Prezzari e computi","Costi di ristrutturazione","Mercato immobiliare","Statistiche di settore"]}
         esempio="Es. Come è cambiato il prezzo del calcestruzzo in tre province negli ultimi 24 mesi, dai preventivi che ho raccolto."
         privacyHref="/privacy/"
-        colore="#163260"
+        colore="#ab1e05"
       />
       <Sezioni voci={DOPO} />
     </div>

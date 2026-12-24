@@ -1,9 +1,14 @@
-import { useParams } from "react-router-dom";
-import { articlesByCategory } from "@/data/articles";
+import { Fragment } from "react";
+import { Link, useParams } from "react-router-dom";
+import { articlesByCategory, articleUrl } from "@/data/articles";
 import { categoryBySlug, SITE } from "@/data/categories";
-import ArticleCard from "@/components/ArticleCard";
-import AdSlot from "@/components/AdSlot";
+import { haFoto, listinoCategoria } from "@/data/listino";
+import ArticleCard, { Data, EtichettaSponsor } from "@/components/ArticleCard";
+import ArticleVisual from "@/components/ArticleVisual";
+import AdSlot, { StrisciaPubblicitaria } from "@/components/AdSlot";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import Domande from "@/components/Domande";
+import { Righe } from "@/components/Listino";
 import { useSeo, breadcrumbJsonLd } from "@/lib/seo";
 import NotFoundPage from "./NotFoundPage";
 
@@ -60,27 +65,83 @@ export default function CategoryPage() {
 
   if (!cat) return <NotFoundPage />;
 
-  const [first, ...rest] = items;
+  // Apre il pezzo più recente non sponsorizzato; gli altri seguono per data.
+  const primo = items.find((a) => !a.sponsor) ?? items[0];
+  const altri = items.filter((a) => a !== primo);
+  // I primi stanno accanto alla colonna degli annunci e la riempiono; il resto
+  // corre su due colonne a tutta larghezza, senza una colonna laterale vuota.
+  const accanto = altri.length > 4 ? altri.slice(0, 3) : altri;
+  const seguito = altri.slice(accanto.length);
+  const righe = listinoCategoria(cat.slug);
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-8">
-      <Breadcrumbs
-        items={[{ name: "Home", path: "/" }, { name: cat.name }]}
-      />
+    <div className="foglio sezione">
+      <Breadcrumbs items={[{ name: "Home", path: "/" }, { name: cat.name }]} />
 
-      <header className="mt-4 border-b-2 border-primary pb-6">
-        <h1 className="font-display text-3xl font-black text-primary md:text-4xl">
-          {cat.name}
-        </h1>
-        <p className="mt-3 max-w-3xl leading-relaxed text-foreground/75">
-          {cat.description}
-        </p>
+      <header className={`sezione-testa${righe.length ? "" : " senza-righe"}`}>
+        <div>
+          <h1>{cat.name}</h1>
+          <p className="sommario">{cat.description}</p>
+        </div>
+        {righe.length > 0 && (
+          <div>
+            <Righe righe={righe} />
+            <p className="listino-nota">
+              Riferimenti di mercato, non preventivi. <Link to="/prezzi/">Tutte le voci nell'Osservatorio prezzi</Link>
+            </p>
+          </div>
+        )}
       </header>
 
+      <div className="sezione-corpo">
+        <div>
+          {primo && (
+            <article className={`sezione-primo${haFoto(primo) ? "" : " senza-foto"}`}>
+              {haFoto(primo) && (
+                <Link to={articleUrl(primo)} aria-hidden="true" tabIndex={-1}>
+                  <ArticleVisual category={primo.category} slug={primo.slug} title={primo.heroAlt} priority />
+                </Link>
+              )}
+              <div>
+                <EtichettaSponsor article={primo} />
+                <h2>
+                  <Link to={articleUrl(primo)}>{primo.title}</Link>
+                </h2>
+                <p className="sommario">{primo.metaDescription}</p>
+                <p className="data">
+                  <Data iso={primo.publishedAt} />
+                </p>
+              </div>
+            </article>
+          )}
+          {accanto.map((a, i) => (
+            <Fragment key={a.slug}>
+              <ArticleCard article={a} sezione={false} />
+              {i === 1 && <AdSlot id={`infeed-${cat.slug}`} format="infeed" />}
+            </Fragment>
+          ))}
+        </div>
+
+        <aside className="sezione-lato">
+          <AdSlot id={`ad-${cat.slug}-1`} format="halfpage" mobileFormat="rectangle" />
+          <AdSlot id={`ad-${cat.slug}-2`} format="box" />
+        </aside>
+      </div>
+
+      <StrisciaPubblicitaria />
+
+      {seguito.length > 0 && (
+        <div className="sezione-seguito">
+          {seguito.map((a) => (
+            <ArticleCard key={a.slug} article={a} sezione={false} />
+          ))}
+        </div>
+      )}
+
       {cat.intro && (
-        <section aria-labelledby="panoramica" className="mt-8 max-w-3xl">
+        <section aria-labelledby="panoramica" className="sezione-panoramica">
           <h2 id="panoramica" className="sr-only">Panoramica: {cat.name}</h2>
-          <div className="article-body">
+          <div className="testo">
             {cat.intro.map((t, i) => (
               <p key={i}>{t}</p>
             ))}
@@ -88,78 +149,30 @@ export default function CategoryPage() {
         </section>
       )}
 
-      {cat.covers && (
-        <section aria-labelledby="cosa-trovi" className="mt-10">
-          <h2
-            id="cosa-trovi"
-            className="font-display border-b-2 border-primary pb-2 text-2xl font-bold text-primary"
-          >
-            Cosa trovi in questa sezione
-          </h2>
-          <div className="mt-5 grid gap-6 md:grid-cols-3">
-            {cat.covers.map((c) => (
-              <div key={c.title} className="border-l-2 border-accent pl-4">
-                <h3 className="font-display text-lg font-bold text-foreground">{c.title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-foreground/75">{c.text}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-
-      <div className="grid gap-10 py-8 lg:grid-cols-[minmax(0,2fr)_1fr]">
-        <div>
-          {first && (
-            <div className="border-b border-border pb-8">
-              <ArticleCard article={first} variant="hero" priority />
-            </div>
+      {(cat.covers || cat.faq) && (
+        <div className="sezione-coda">
+          {cat.covers && (
+            <section aria-labelledby="cosa-trovi">
+              <h2 id="cosa-trovi" className="capo">
+                Cosa trovi in questa sezione
+              </h2>
+              {cat.covers.map((c) => (
+                <div key={c.title} className="voce-guida">
+                  <h3 className="titolo">{c.title}</h3>
+                  <p className="sommario">{c.text}</p>
+                </div>
+              ))}
+            </section>
           )}
-          <div className="mt-2">
-            {rest.map((a, i) => (
-              <div key={a.slug}>
-                <ArticleCard article={a} variant="compact" />
-                {i === 2 && (
-                  <AdSlot id={`infeed-${cat.slug}`} format="infeed" className="my-5" />
-                )}
-              </div>
-            ))}
-          </div>
+          {cat.faq && (
+            <section aria-labelledby="faq-sezione">
+              <h2 id="faq-sezione" className="capo">
+                Domande frequenti su {cat.name.toLowerCase()}
+              </h2>
+              <Domande voci={cat.faq} />
+            </section>
+          )}
         </div>
-
-        <aside className="min-w-0 lg:sticky lg:top-6 lg:self-start">
-          <AdSlot
-            id={`ad-${cat.slug}-1`}
-            format="halfpage"
-            mobileFormat="rectangle"
-            className="mx-auto"
-          />
-          <AdSlot id={`ad-${cat.slug}-2`} format="box" className="mx-auto mt-6" />
-        </aside>
-      </div>
-
-      {cat.faq && (
-        <section aria-labelledby="faq-sezione" className="mb-8 max-w-3xl">
-          <h2
-            id="faq-sezione"
-            className="font-display border-b-2 border-accent pb-2 text-2xl font-bold text-primary"
-          >
-            Domande frequenti su {cat.name.toLowerCase()}
-          </h2>
-          <div className="mt-4 space-y-4">
-            {cat.faq.map((f, i) => (
-              <details
-                key={i}
-                className="group rounded-sm border border-border bg-card p-4 open:bg-muted/40"
-              >
-                <summary className="font-sans cursor-pointer list-none text-[0.95rem] font-semibold text-foreground marker:hidden">
-                  <span className="mr-2 text-accent">?</span>
-                  {f.q}
-                </summary>
-                <p className="mt-3 leading-relaxed text-foreground/85">{f.a}</p>
-              </details>
-            ))}
-          </div>
-        </section>
       )}
     </div>
   );

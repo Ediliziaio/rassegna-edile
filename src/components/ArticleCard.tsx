@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import type { Article } from "@/data/types";
 import { articleUrl } from "@/data/articles";
 import { categoryBySlug } from "@/data/categories";
+import { haFoto } from "@/data/listino";
 import ArticleVisual from "./ArticleVisual";
 
 export function formatDate(iso: string) {
@@ -12,103 +13,84 @@ export function formatDate(iso: string) {
   });
 }
 
+export function Data({ iso }: { iso: string }) {
+  return <time dateTime={iso}>{formatDate(iso)}</time>;
+}
+
+/** Va in ogni elenco in cui compare un contenuto a pagamento. */
+export function EtichettaSponsor({ article }: { article: Article }) {
+  return article.sponsor ? <p className="sponsor">Contenuto sponsorizzato · {article.sponsor}</p> : null;
+}
+
+/**
+ * Le tre forme di un articolo negli elenchi:
+ * - registro: riga larga con data e sezione a sinistra, titolo e sommario, foto piccola;
+ * - titolo:   solo titolo e data, per i blocchi fitti;
+ * - guida:    titolo e sommario, senza data, per l'apertura delle sezioni.
+ */
 export default function ArticleCard({
   article,
-  variant = "standard",
-  priority = false,
+  variant = "registro",
+  sezione = true,
+  sommario = false,
+  livello = 3,
 }: {
   article: Article;
-  variant?: "hero" | "standard" | "compact" | "text";
-  priority?: boolean;
+  variant?: "registro" | "titolo" | "guida";
+  /** false dove la sezione è già detta dalla pagina. */
+  sezione?: boolean;
+  /** Il sommario anche nella forma «titolo» (solo da 640 px in su). */
+  sommario?: boolean;
+  livello?: 2 | 3;
 }) {
-  const cat = categoryBySlug(article.category);
   const url = articleUrl(article);
+  const Titolo = livello === 2 ? "h2" : "h3";
+  const titolo = (
+    <Titolo className="titolo">
+      <Link to={url}>{article.title}</Link>
+    </Titolo>
+  );
 
-  if (variant === "text") {
+  if (variant === "titolo") {
     return (
-      <article className="border-b border-border py-3 last:border-0">
-        <Link to={url} className="group">
-          {article.sponsor && <p className="mb-1 font-sans text-[10px] font-bold uppercase tracking-wide">Contenuto sponsorizzato · {article.sponsor}</p>}
-          <h3 className="font-display text-[1.05rem] font-bold leading-snug text-foreground group-hover:text-accent">
-            {article.title}
-          </h3>
-        </Link>
-        <p className="font-sans mt-1 text-[0.7rem] uppercase tracking-wide text-muted-foreground">
-          {formatDate(article.publishedAt)}
+      <article className="voce-titolo">
+        <EtichettaSponsor article={article} />
+        {titolo}
+        {sommario && <p className="sommario">{article.metaDescription}</p>}
+        <p className="data">
+          <Data iso={article.publishedAt} />
         </p>
       </article>
     );
   }
 
-  if (variant === "compact") {
+  if (variant === "guida") {
     return (
-      <article className="flex gap-4 border-b border-border py-4 last:border-0">
-        <Link to={url} className="w-28 shrink-0 sm:w-36" aria-hidden="true" tabIndex={-1}>
+      <article className="voce-guida">
+        <EtichettaSponsor article={article} />
+        {titolo}
+        <p className="sommario">{article.metaDescription}</p>
+      </article>
+    );
+  }
+
+  const foto = haFoto(article);
+  return (
+    <article className={`voce-registro${foto ? "" : " senza-foto"}`}>
+      <p className="data">
+        <Data iso={article.publishedAt} />
+        {sezione && <span>{categoryBySlug(article.category)?.name}</span>}
+      </p>
+      <div>
+        <EtichettaSponsor article={article} />
+        {titolo}
+        <p className="sommario">{article.metaDescription}</p>
+      </div>
+      {foto && (
+        <Link to={url} aria-hidden="true" tabIndex={-1}>
           <ArticleVisual category={article.category} slug={article.slug} title={article.heroAlt} />
         </Link>
-        <div className="min-w-0">
-          <p className="kicker">{cat?.name}</p>
-          <Link to={url} className="group">
-            {article.sponsor && <p className="mb-1 font-sans text-[10px] font-bold uppercase tracking-wide">Contenuto sponsorizzato · {article.sponsor}</p>}
-          <h3 className="font-display mt-1 text-lg font-bold leading-snug text-foreground group-hover:text-accent">
-              {article.title}
-            </h3>
-          </Link>
-          <p className="font-sans mt-1.5 text-[0.7rem] uppercase tracking-wide text-muted-foreground">
-            {article.author} · {formatDate(article.publishedAt)}
-          </p>
-        </div>
-      </article>
-    );
-  }
-
-  if (variant === "hero") {
-    return (
-      <article className="group relative">
-        <Link to={url} aria-hidden="true" tabIndex={-1}>
-          <ArticleVisual category={article.category} slug={article.slug}
-            title={article.heroAlt}
-            priority={priority}
-            className="rounded-sm"
-          />
-        </Link>
-        <div className="mt-4">
-          <p className="kicker">{cat?.name}</p>
-          <Link to={url}>
-            {article.sponsor && <p className="mb-1 font-sans text-[10px] font-bold uppercase tracking-wide">Contenuto sponsorizzato · {article.sponsor}</p>}
-          <h2 className="font-display mt-2 text-2xl font-black leading-tight text-foreground group-hover:text-accent md:text-4xl">
-              {article.title}
-            </h2>
-          </Link>
-          <p className="mt-3 line-clamp-3 max-w-3xl leading-relaxed text-foreground/75">
-            {article.answerBox}
-          </p>
-          <p className="font-sans mt-3 text-[0.72rem] uppercase tracking-wide text-muted-foreground">
-            di {article.author}, {article.authorRole} ·{" "}
-            {formatDate(article.publishedAt)}
-          </p>
-        </div>
-      </article>
-    );
-  }
-
-  return (
-    <article className="group">
-      <Link to={url} aria-hidden="true" tabIndex={-1}>
-        <ArticleVisual category={article.category} slug={article.slug} title={article.heroAlt} className="rounded-sm" />
-      </Link>
-      <div className="mt-3">
-        <p className="kicker">{cat?.name}</p>
-        <Link to={url}>
-          {article.sponsor && <p className="mb-1 font-sans text-[10px] font-bold uppercase tracking-wide">Contenuto sponsorizzato · {article.sponsor}</p>}
-          <h3 className="font-display mt-1 text-xl font-bold leading-snug text-foreground group-hover:text-accent">
-            {article.title}
-          </h3>
-        </Link>
-        <p className="font-sans mt-1.5 text-[0.7rem] uppercase tracking-wide text-muted-foreground">
-          {formatDate(article.publishedAt)}
-        </p>
-      </div>
+      )}
     </article>
   );
 }

@@ -20,9 +20,7 @@ export default function ArticleVisual({
 }) {
   const src = slug ? `/images/articles/${slug}.webp` : `/images/${category}.webp`;
   return (
-    <div
-      className={`relative aspect-[16/9] w-full overflow-hidden bg-muted ${className}`}
-    >
+    <div className={`foto ${className}`}>
       <img
         src={src}
         alt={title}
@@ -31,7 +29,6 @@ export default function ArticleVisual({
         loading={priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : "auto"}
         decoding="async"
-        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
       />
     </div>
   );

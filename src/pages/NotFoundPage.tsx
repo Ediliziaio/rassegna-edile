@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import ElencoSezioni from "@/components/ElencoSezioni";
 import { useSeo } from "@/lib/seo";
 
 export default function NotFoundPage() {
@@ -10,20 +11,16 @@ export default function NotFoundPage() {
   });
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-20 text-center">
-      <p className="font-display text-7xl font-black text-primary">404</p>
-      <h1 className="font-display mt-4 text-2xl font-bold">
-        Pagina non trovata
-      </h1>
-      <p className="mt-3 text-foreground/75">
-        La pagina che cerchi non esiste o è stata spostata.
+    <div className="foglio servizio introvabile">
+      <div className="riga">
+        <h1 className="riga-voce">Pagina non trovata</h1>
+        <span className="riga-cifra">404</span>
+      </div>
+      <p className="sommario">
+        La pagina che cerchi non esiste o è stata spostata.{" "}
+        <Link to="/">Torna alla home</Link>
       </p>
-      <Link
-        to="/"
-        className="font-sans mt-6 inline-block rounded-sm bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-accent"
-      >
-        Torna alla home
-      </Link>
+      <ElencoSezioni />
     </div>
   );
 }
