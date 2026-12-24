@@ -114,7 +114,7 @@ export default function HomePage() {
               </Fragment>
             ))}
             <p className="listino-nota">
-              Riferimenti di mercato, non preventivi. <Link to="/prezzi/">Tutte le voci nell'Osservatorio prezzi</Link>
+              Sono riferimenti, non preventivi. <Link to="/prezzi/">Tutte le voci nell'Osservatorio prezzi</Link>
             </p>
           </section>
         )}

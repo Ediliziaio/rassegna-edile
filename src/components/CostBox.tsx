@@ -28,7 +28,7 @@ export default function CostBox({ slug }: { slug: string }) {
       ))}
       <Righe righe={citate} collega={false} />
       <p className="listino-nota">
-        Riferimenti di mercato, non preventivi ·{" "}
+        {citate.length > 0 ? "Cifre citate nell'articolo, non preventivi" : "Riferimenti di mercato, non preventivi"} ·{" "}
         <Link to="/prezzi/">tutti i prezzi nell'Osservatorio</Link>
       </p>
     </aside>

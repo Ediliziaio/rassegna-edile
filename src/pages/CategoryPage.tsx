@@ -87,7 +87,7 @@ export default function CategoryPage() {
           <div>
             <Righe righe={righe} />
             <p className="listino-nota">
-              Riferimenti di mercato, non preventivi. <Link to="/prezzi/">Tutte le voci nell'Osservatorio prezzi</Link>
+              Cifre prese dagli articoli, non preventivi. <Link to="/prezzi/">Tutte le voci nell'Osservatorio prezzi</Link>
             </p>
           </div>
         )}
