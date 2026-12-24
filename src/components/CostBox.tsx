@@ -10,6 +10,9 @@ import { Righe } from "./Listino";
  * non introduce cifre nuove e non le somma. Prima mostrava anche un minimo e un
  * massimo calcolati fra voci diverse, un intervallo che l'articolo non dava.
  */
+export const haPrezzi = (slug: string) =>
+  listinoArticolo(slug).length > 0 || tabellePrezzi((r) => r.fonteSlug === slug).length > 0;
+
 export default function CostBox({ slug }: { slug: string }) {
   const tabelle = tabellePrezzi((r) => r.fonteSlug === slug);
   const citate = tabelle.length === 0 ? listinoArticolo(slug) : [];
@@ -17,20 +20,28 @@ export default function CostBox({ slug }: { slug: string }) {
 
   return (
     <aside className="costi" aria-labelledby="quanto-costa" data-cost-box>
-      <p id="quanto-costa" className="costi-titolo">
-        Quanto costa
-      </p>
-      {tabelle.map((t) => (
-        <div key={t.contesto + t.colonna}>
-          <p className="costi-colonna">{t.colonna}</p>
-          <Righe righe={t.righe} collega={false} />
-        </div>
-      ))}
-      <Righe righe={citate} collega={false} />
-      <p className="listino-nota">
-        {citate.length > 0 ? "Cifre citate nell'articolo, non preventivi" : "Riferimenti di mercato, non preventivi"} ·{" "}
-        <Link to="/prezzi/">tutti i prezzi nell'Osservatorio</Link>
-      </p>
+      <div>
+        <p id="quanto-costa" className="costi-titolo">
+          Quanto costa
+        </p>
+        <p className="listino-nota">
+          {citate.length > 0 ? "Cifre citate nell'articolo, non preventivi" : "Riferimenti di mercato, non preventivi"} ·{" "}
+          <Link to="/prezzi/">tutti i prezzi nell'Osservatorio</Link>
+        </p>
+      </div>
+      <div className="costi-corpo">
+        {tabelle.map((t) => (
+          <div key={t.contesto + t.colonna} className="costi-tabella">
+            <p className="costi-colonna">{t.colonna}</p>
+            <Righe righe={t.righe} collega={false} />
+          </div>
+        ))}
+        {citate.length > 0 && (
+          <div className="costi-citate">
+            <Righe righe={citate} collega={false} />
+          </div>
+        )}
+      </div>
     </aside>
   );
 }

@@ -15,7 +15,7 @@ export default function TabellaArticolo({
   const cifre = headers.map((_, i) => i > 0 && rows.length > 0 && rows.every((r) => CIFRA.test((r[i] ?? "").trim())));
   return (
     <div className="tabella" tabIndex={0} role="region" aria-label={`Tabella: ${headers.join(", ")}`}>
-      <table className={headers.length > 3 ? "larga" : undefined}>
+      <table className={headers.length > 2 ? "schede" : undefined}>
         <thead>
           <tr>
             {headers.map((h, i) => (
@@ -29,7 +29,7 @@ export default function TabellaArticolo({
           {rows.map((r, i) => (
             <tr key={i}>
               {r.map((c, j) => (
-                <td key={j} className={cifre[j] ? "cifre" : undefined}>
+                <td key={j} className={cifre[j] ? "cifre" : undefined} data-voce={j > 0 ? headers[j] : undefined}>
                   {cella(c)}
                 </td>
               ))}

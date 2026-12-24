@@ -1,18 +1,18 @@
 /* Modulo «Diventa autore»: regole chiuse in .ma, il resto lo dà il sito. */
-.ma { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 16px; margin: 20px 0 8px; padding: 24px; background: var(--paglia-scura); font-family: var(--servizio); color: var(--inchiostro); scroll-margin-top: 140px; }
+.ma { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 16px; margin: 20px 0 8px; padding: 24px; background: var(--giallo); font-family: var(--servizio); color: var(--inchiostro); scroll-margin-top: 140px; }
 .ma *, .ma *::before { box-sizing: border-box; }
 .ma .ma-campo { display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; margin: 0; }
 .ma .ma-largo { grid-column: 1 / -1; }
 .ma .ma-campo label { display: block; margin: 0 0 6px; font-size: 15px; font-weight: 600; line-height: 1.35; color: inherit; }
 .ma .ma-campo label span { font-weight: 400; color: var(--seppia); }
-.ma .ma-campo input, .ma .ma-campo select, .ma .ma-campo textarea { display: block; width: 100%; min-height: 46px; margin: 0; padding: 10px 12px; font: inherit; font-size: 16px; line-height: 1.45; color: inherit; background-color: var(--paglia-chiara); border: 1px solid var(--inchiostro); border-radius: 0; box-shadow: none; }
+.ma .ma-campo input, .ma .ma-campo select, .ma .ma-campo textarea { display: block; width: 100%; min-height: 46px; margin: 0; padding: 10px 12px; font: inherit; font-size: 16px; line-height: 1.45; color: inherit; background-color: var(--carta); border: 1px solid var(--inchiostro); border-radius: 0; box-shadow: none; }
 .ma .ma-campo textarea { resize: vertical; }
 .ma .ma-campo ::placeholder { color: var(--seppia); opacity: 1; }
 .ma .ma-campo input:focus-visible, .ma .ma-campo select:focus-visible, .ma .ma-campo textarea:focus-visible, .ma button:focus-visible, .ma .ma-spunta input:focus-visible { outline: 3px solid var(--inchiostro); outline-offset: 2px; }
 .ma .ma-spunta { display: flex; align-items: flex-start; gap: 10px; margin: 0; font-size: 15px; font-weight: 400; line-height: 1.5; color: inherit; cursor: pointer; }
 .ma .ma-spunta input { flex: none; width: 20px; height: 20px; min-height: 0; margin: 2px 0 0; padding: 0; accent-color: var(--ma-colore); }
 .ma .ma-spunta a { color: inherit; text-decoration: underline; }
-.ma button { min-height: 50px; margin: 0; padding: 12px 24px; font: inherit; font-size: 16px; font-weight: 600; color: var(--paglia-chiara); background: var(--inchiostro); border: 0; border-radius: 0; cursor: pointer; justify-self: start; }
+.ma button { min-height: 50px; margin: 0; padding: 12px 24px; font: inherit; font-size: 16px; font-weight: 600; color: var(--carta); background: var(--inchiostro); border: 0; border-radius: 0; cursor: pointer; justify-self: start; }
 .ma button:hover { background: var(--ma-colore); }
 .ma button:disabled { opacity: .65; cursor: default; }
 .ma .ma-errore { margin: 0; font-size: 15px; font-weight: 600; color: var(--ma-colore); }

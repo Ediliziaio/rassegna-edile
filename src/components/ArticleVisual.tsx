@@ -1,3 +1,5 @@
+import { ritaglioDi } from "@/data/listino";
+
 /**
  * Visual editoriale per articolo: copertina WebP dedicata (per slug),
  * con fallback all'immagine di categoria.
@@ -11,16 +13,20 @@ export default function ArticleVisual({
   title,
   className = "",
   priority = false,
+  verticale = false,
 }: {
   category: string;
   slug?: string;
   title: string;
   className?: string;
   priority?: boolean;
+  /** in verticale: delle copertine col titolo dentro si vede solo la foto accanto */
+  verticale?: boolean;
 }) {
   const src = slug ? `/images/articles/${slug}.webp` : `/images/${category}.webp`;
+  const lato = verticale && slug ? ritaglioDi(slug) : undefined;
   return (
-    <div className={`foto ${className}`}>
+    <div className={`foto${verticale ? " verticale" : ""}${lato ? ` da-${lato}` : ""} ${className}`}>
       <img
         src={src}
         alt={title}

@@ -3,6 +3,7 @@ import { articles } from "./articles";
 import { priceRows } from "./prices.generated";
 import gruppi from "./listino-voci.json";
 import copertineConTesto from "./copertine-con-testo.json";
+import ritagli from "./ritagli.json";
 
 /**
  * IL LISTINO
@@ -190,3 +191,15 @@ export const articoloApertura = (lista: Article[] = articles): Article | undefin
  */
 const conTesto = new Set<string>(copertineConTesto);
 export const haFoto = (a: Article) => !conTesto.has(a.slug);
+
+/**
+ * Molte copertine con il titolo dentro hanno accanto una bella foto: tagliata in
+ * verticale (3:4) sul lato libero, si vede solo quella. I lati stanno in ritagli.json.
+ */
+const lati = new Map<string, "destra" | "sinistra">([
+  ...ritagli.destra.map((s) => [s, "destra"] as const),
+  ...ritagli.sinistra.map((s) => [s, "sinistra"] as const),
+]);
+export const ritaglioDi = (slug: string) => lati.get(slug);
+/** C'è qualcosa da mostrare in verticale: una foto, o il ritaglio di una copertina. */
+export const haVerticale = (a: Article) => haFoto(a) || lati.has(a.slug);
