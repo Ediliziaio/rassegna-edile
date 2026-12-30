@@ -326,10 +326,19 @@
     "author": "Redazione Rassegna Edile",
     "authorRole": "Redazione tecnica",
     "publishedAt": "2026-06-15",
-    "updatedAt": "2026-06-15",
+    "updatedAt": "2026-12-25",
     "heroAlt": "Casa prefabbricata in legno in fase di montaggio con gru, prezzi e tipologie",
     "pillar": false,
     "sections": [
+      {
+        "id": "confronto-cemento-100",
+        "h2": "Due offerte per una casa prefabbricata in cemento di 100 m²",
+        "paragraphs": [
+          "Quanto cambia il prezzo chiavi in mano quando le fondazioni sono escluse? Consideriamo due preventivi ipotetici per la stessa superficie lorda, lo stesso terreno e le stesse finiture. Gli importi sono al netto IVA e servono a mostrare il calcolo.",
+          "Il primo costruttore propone 145.000 € per la casa. Aggiungendo 18.000 € per la platea e 7.000 € per trasporto e gru si arriva a 170.000 €. Il secondo chiede 166.000 € con platea, trasporto e gru compresi. Quello che sembrava il preventivo più caro costa 4.000 € in meno a parità di voci.",
+          "Il confronto riguarda solo queste opere. Prima di fissare il budget, aggiungi su righe separate terreno, indagini, progettazione, allacci, oneri, imposte e sistemazioni esterne. Chiedi a entrambi chi assorbe il costo di un secondo viaggio della gru se la strada non consente di scaricare tutti gli elementi il giorno previsto."
+        ]
+      },
       {
         "id": "tipologie",
         "h2": "Quali sono le principali tipologie di case prefabbricate?",
